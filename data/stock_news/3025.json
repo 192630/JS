@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-11-20T11:34:57.671643+08:00",
+  "updated_at": "2026-11-29T05:06:30.604310+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3025",
   "name": "星通",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "星通獲美國航管急單",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JbDAtN3FhX1UyUG9XUHVCajhLYWwtYlp1bzFIZFRNMDVJOUN0RkVldldENjMzSWd6dkktd0hkUER4eDBjY1VpLTgxNWxHY1l30gFWQVVfeXFMTWw0Y091enRBTjh0MEdzQ1lEdzFZaExiQlZnYjdwMzVlQmNxUHpmMWZLSnAzbXVBMGg4Y19yTDlSanBvSWtjNW1WaDY3UlNVY1Fual9sMlE?oc=5",
+      "source": "UDN",
+      "published_at": "2026-11-27T16:54:50+00:00"
+    },
+    {
+      "title": "星通資訊 | 3025.TW 股價走勢與即時報價",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HdWxuMHVHUXFoYjlYUUFvWUdGWVNZaGpjU1NJcWVSQ3hGeVVwZXQzOXNSbWpjTkJkMGN0dXM3R2Q3NUNJbG8zTUdOV3BFMWgwV2dZYw?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-11-26T21:22:19+00:00"
+    },
+    {
+      "title": "3025 星通 - 看起來今天準備收平盤 - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqY2dlVjBmQWxSWnUzWWh6emdlVEE4YXBZaTRTZGJRUDZJX0QzOXM0eGlXQnVIanQzY1lNcE9TYVE0Q0xJQUpIVWswc3dNaVF0YjRxUnBLdWg?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-24T05:01:02+00:00"
+    }
+  ]
 }

@@ -1,57 +1,39 @@
 {
-  "updated_at": "2026-11-20T11:34:27.997605+08:00",
+  "updated_at": "2026-11-29T05:06:03.333613+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2816",
   "name": "旺旺保",
-  "count": 8,
+  "count": 5,
   "news": [
+    {
+      "title": "【即時新聞】旺旺保前三季EPS達10.12元！投資收益年增997.6%挹注獲利",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHpHNGtGalBuUDVERGg1Z1RIOXpUc3BvN295YXUxNEJSUEhXNVhoOXBwMTBQN3VEbkI5Z0dERElyWVhlZUtNQmdDUWV4Z1hpdHRoQjZBbHRrTlh5UFNEV2pOamVZRUtCR2NUdGN1YjJRSUY1MGpnOHdyN0hoZU9uQ2szT3hlUmk3Qnh2UG1aSDE?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-11-25T03:53:56+00:00"
+    },
     {
       "title": "旺旺保 兩大引擎發威",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMVjQ2NUp4dldyWEVvNHhjWUVMQmpWQXhuOVA1S3plYVF4cG9KYXBQWUZkV1BiUHpsNi1hV0VBdHczdE85V2h4UzZkLU1nTVowajl6c0tjTXNTZHlOejRRbS1oZzMzN2VNZnZv?oc=5",
       "source": "中時新聞網",
-      "published_at": "2026-11-14T20:10:00+00:00"
+      "published_at": "2026-11-15T08:00:00+00:00"
     },
     {
-      "title": "旺旺保(2816) 個股概覽 | 個股 - 股市",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAydElOa09rcmdZR0RiaWNjcGw2RDNnanRhUEg2eHZrYV8zNDdlemdTMnNyVFRrV3VqaC1LNUxIRDBxbE5ybTZ1ZXJ0YUp0MjA2UXRN?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-13T11:48:26+00:00"
-    },
-    {
-      "title": "【即時新聞】最新輝達利空牽動資金避險，旺旺保今日盤中大漲逾6%！",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MX1VCaThaLUFFSkVOdU1Nck9nRVNUSEl2OUhMZzFqb1Y1LW9JWGdTYWlJQlRNdE1Lam5YMjR3bkZqNU53ZWs5Vy1GZXFQVEhsWEg2b29lbGo?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-13T06:07:42+00:00"
-    },
-    {
-      "title": "【即時新聞】旺旺保今日盤中強勢大漲逾6%，受惠避險資金湧入金融股！",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CTnpVUHZBTHNtQjRkaURsV0cyemJDVHBRT29uTk1pR3Z0VDY4ZzdVM1pLdGZXSGFpeE5XdTN5NUtRenR4REdXU09XeVkzYkVKOFlDT1Zjdng?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-13T05:08:16+00:00"
-    },
-    {
-      "title": "旺旺保前三季賺22.6億元創高 獲利飆增1.5倍",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WZlBScHRSQVVGTExscGlyUTJLSDVuMmlrUjlOMy1MTVh3X0NwNlBZRDlHd1FNMXQtblpLRFVpMG4xOGxKZHJNQUQ2TmtMNlFkMEo1djhmeEIxalNBUmE3cGhhYTg0cmpaZndzZmpR?oc=5",
-      "source": "中時新聞網",
-      "published_at": "2026-11-12T10:54:02+00:00"
+      "title": "旺旺保前3季賺22.6億元EPS 10.12元 超越歷年全年",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UZE92OVpycjE3Ri1kaS1zR01qbVNNOVBuNUVwNUJoZ0xMOTV1VnlfRkI2clBWU0xuOWp6XzJocXZoZVB1TXh3QUd3TXdoeWs?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-12T08:00:00+00:00"
     },
     {
       "title": "投資收益暴增近10倍 旺旺保前3季EPS10.12元",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QRDM1dFk3VGJtUDNfVUoxY2tWam9SeXF4WUFnbmhXd1lubncydnNaNEljWkhKcGRNcWEzV2JmM1N6VkFnM0JyTWJLd3IyanJFNEprMnQzRk9kNHROZkhz0gFkQVVfeXFMUERYd3RPQU5mYXM2czVEdkhDZUx6VEplaU04VXVrUmdVTFRMVGtsN2NhREl3eWVTc3NhcmdUV1JydFBIaWtLV203ZkhFSjhGQWdWVlNqd2VGcHllTmhiTmYweGtaVw?oc=5",
       "source": "自由財經",
-      "published_at": "2026-11-12T09:46:44+00:00"
-    },
-    {
-      "title": "旺旺保財報／前三季賺22.6億元、年增1.5倍 超越歷年全年水準",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xT1lkX0NXV2RFWDlzcW1BeHo5MlRwS3l6c3hJdDgydFA2VU91YUQwNjlaSnBNd0JSY2tsMXVFMFVNQVB3M3owb1BMNUJobUR0cFlkd1NKWFRoQdIBX0FVX3lxTE00ZGZRcE5YSTVXZ1R4ZHhjUE5WWXc4UDBsbWFqLV9SdjRqU3VDNkxwTk5nQVVzWkttOXh6MlBaT0hVb2d4SlpGbVV0UkUxbXdwXzJIdDJOanJPQ0Z1RVc4?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-12T09:11:28+00:00"
+      "published_at": "2026-11-12T08:00:00+00:00"
     },
     {
       "title": "旺旺保前三季賺逾1個資本額 累計EPS達10.12元、年增279% | 陳怡慈 | 新聞",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Nb0ktV0J5bERKdjVFYUwwd0x1eGRsQi1ZaWJxaGczTTJZcWZnakNlSFlvMk1zVmQ0OVVfWHNWMDltWlpvVDF5Ml9oakd2QQ?oc=5",
-      "source": "風傳媒",
-      "published_at": "2026-11-12T08:30:00+00:00"
+      "source": "Storm.mg",
+      "published_at": "2026-11-12T08:00:00+00:00"
     }
   ]
 }
