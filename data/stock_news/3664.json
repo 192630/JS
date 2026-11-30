@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-21T19:28:01.764647+08:00",
+  "updated_at": "2026-11-30T10:03:19.026442+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3664",
   "name": "安瑞-KY",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "盤中速報 - 安瑞-KY(3664)股價殺至跌停，跌停價7.07元，成交253張",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBra1RtWlZCUG9qMjFFWFpQSTVoZDRTZHRBLXNLN2VPd001Rk5KUVVRdjZTVDh5c2VZRHU1VE9zYVdhNVU4ai1tNG0weUM5dnIxNUk0eHJ1TzI5MjQtRndDS0cyRWE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-26T21:30:00+00:00"
+    },
+    {
+      "title": "《熱門族群》資安股成盤面紅星 安瑞-KY、中華資安4檔亮燈",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSklQMkY4NVpJazJkMGpBdFYtTWhqRE91aVc3TzZTWTNldnZ6cnYwS244SVhtQVpRMnlOVGdHaXpZaW5fdXA5RC13N1dqQ2Nkb2g4U25OVURHRDh1THdaZDFQMDc1Z1l6cV85eGhWbXEwSmJLSFJ1eVhmWVBvNmxTeWVlQi0yclZK?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-11-25T02:16:00+00:00"
+    }
+  ]
 }

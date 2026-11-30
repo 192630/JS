@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-21T19:28:18.100516+08:00",
+  "updated_at": "2026-11-30T10:03:35.874339+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4107",
   "name": "邦特",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "邦特(4107) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EdUhLZnFyZ01KaDZkUDF2YXpibHk5VHNnd3JOSW5lTUJ2MXh3QVdhZ2U1SXlZSTNCaEZKVHFuN2o1bnRrSFRMa1pVNnpUSXV5V2VV?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-25T16:09:08+00:00"
+    },
+    {
+      "title": "邦特（4107）2026Q3財報：北美訂單回溫，估值具吸引力",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SdGhkcnNIS2E0TEFkQ3JodHprbGpHaGJiOUlfcmdIaWpEQ3ptNWFvYjRsQmVwYlFDSFEtTjRMdUVJLVpPNVozWDVnZWV4MFVodnd6VzRIcVI?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-24T16:11:02+00:00"
+    }
+  ]
 }
