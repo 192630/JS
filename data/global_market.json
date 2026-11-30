@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T05:48:55.015532+08:00",
-  "taiwan_market_phase": "盤後",
+  "generated_at": "2026-11-30T11:30:55.195645+08:00",
+  "taiwan_market_phase": "盤中",
   "update_status": "更新完成（延遲行情）",
   "risk": {
     "score": 40,
     "status": "中性",
     "color": "yellow"
   },
-  "summary": "盤後整理：全球風險溫度 40／100（中性）。主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。",
+  "summary": "盤中追蹤：全球風險溫度 40／100（中性）。主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。",
   "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 59339.0,
-      "change_percent": 0.19772267480273792,
-      "data_time": "2026-11-30T05:48:14+08:00",
+      "price": 60332.0,
+      "change_percent": 1.7226787782751969,
+      "data_time": "2026-11-30T11:29:52+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1639.2,
-      "change_percent": -0.09285794641252948,
-      "data_time": "2026-11-30T05:48:31+08:00",
+      "price": 1669.65,
+      "change_percent": 1.5612921436412541,
+      "data_time": "2026-11-30T11:30:01+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -43,9 +43,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "NQ=F",
-      "price": 26765.0,
-      "change_percent": -0.16039988063264699,
-      "data_time": "2026-11-28T02:14:59+08:00",
+      "price": 27022.0,
+      "change_percent": 0.7982691733810802,
+      "data_time": "2026-11-30T11:20:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -56,9 +56,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "ES=F",
-      "price": 7308.25,
-      "change_percent": 0.7409194293197325,
-      "data_time": "2026-11-28T02:14:59+08:00",
+      "price": 7353.25,
+      "change_percent": 1.3612240678199738,
+      "data_time": "2026-11-30T11:20:52+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -95,9 +95,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "CL=F",
-      "price": 83.08,
-      "change_percent": 3.6297867032555775,
-      "data_time": "2026-11-28T03:44:59+08:00",
+      "price": 83.81,
+      "change_percent": 4.540351752525884,
+      "data_time": "2026-11-30T11:20:52+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -108,9 +108,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "GC=F",
-      "price": 3668.5,
-      "change_percent": 0.4683135235799942,
-      "data_time": "2026-11-28T03:44:58+08:00",
+      "price": 3703.0,
+      "change_percent": 1.413156597469461,
+      "data_time": "2026-11-30T11:20:51+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -121,9 +121,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "DX-Y.NYB",
-      "price": 104.035,
-      "change_percent": -0.27319785276073294,
-      "data_time": "2026-11-28T05:59:59+08:00",
+      "price": 104.177,
+      "change_percent": -0.13707822085888274,
+      "data_time": "2026-11-30T11:20:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,15 +143,15 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 59,339.00，漲跌幅 +0.20%",
-    "以太幣 1,639.20，漲跌幅 -0.09%",
-    "納斯達克100期貨 26,765.00，漲跌幅 -0.16%",
-    "標普500期貨 7,308.25，漲跌幅 +0.74%",
+    "比特幣 60,332.00，漲跌幅 +1.72%",
+    "以太幣 1,669.65，漲跌幅 +1.56%",
+    "納斯達克100期貨 27,022.00，漲跌幅 +0.80%",
+    "標普500期貨 7,353.25，漲跌幅 +1.36%",
     "費城半導體指數 9,186.71，漲跌幅 -2.47%",
     "VIX恐慌指數 23.81，漲跌幅 -10.56%",
-    "WTI原油 83.08，漲跌幅 +3.63%",
-    "黃金 3,668.50，漲跌幅 +0.47%",
-    "美元指數 104.03，漲跌幅 -0.27%",
+    "WTI原油 83.81，漲跌幅 +4.54%",
+    "黃金 3,703.00，漲跌幅 +1.41%",
+    "美元指數 104.18，漲跌幅 -0.14%",
     "美國10年期公債殖利率 4.94，漲跌幅 +0.49%"
   ],
   "rule_signals": [
@@ -264,8 +264,13 @@
       "generated_at": "2026-11-30T05:48:55.015532+08:00",
       "score": 40,
       "status": "中性"
+    },
+    {
+      "generated_at": "2026-11-30T11:30:55.195645+08:00",
+      "score": 40,
+      "status": "中性"
     }
   ],
   "risk_change": 0,
-  "risk_history_sample_count": 16
+  "risk_history_sample_count": 17
 }
