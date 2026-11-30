@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-22T03:32:18.562073+08:00",
+  "updated_at": "2026-11-30T19:55:44.300120+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4503",
   "name": "金雨",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "金雨(4503) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BdHh4anJHcEpReEJxRXZvSDhCQzZ3WFVJQ0pVODVpX01qcG56Xzc4Qzl0OHFUN0RzdnBiQWdKbUkzTVdwOThBWnA4UU44dEhrelhZ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-26T13:38:34+00:00"
+    },
+    {
+      "title": "金雨因業務大幅縮減 將取消越南子公司投資案並依法辦理大量解僱員工",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aEhTWEU3YmVGNTRVS1NHdnNiOW85WDFjLVFhRGpjbFFacUFJRWNjZjJjVEpkTmdSdDRTU1JCLVZCTDBnQ3M0SVJZUXR5NG5nQXZMWDdjaUpTQdIBX0FVX3lxTE5rb1oydy1xWnM5X3VjbzJraXk5WmdTZlFBTUF2Zy0yV3hERmVlMmxoVm1Jd3Vxb3F0c3l4ZGxZVGZYOFZwQnNDU2ZiQlVmT3VxOUt0b2xSNVg1aVplSDVn?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-11-09T08:00:00+00:00"
+    }
+  ]
 }
