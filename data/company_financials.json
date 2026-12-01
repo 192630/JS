@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T05:34:31.257650+08:00",
+  "updated_at": "2026-12-02T00:40:58.951760+08:00",
   "source": "臺灣證券交易所／公開資訊觀測站 Open Data",
   "source_urls": [
     "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -12571,7 +12571,14 @@
       "cumulative_revenue": 255443733.0,
       "last_year_cumulative_revenue": 210178277.0,
       "cumulative_yoy_percent": 21.536695726171548,
-      "revenue_note": "本月營收較去年本月營收減少主係投資相關淨收益減少。"
+      "revenue_note": "本月營收較去年本月營收減少主係投資相關淨收益減少。",
+      "profit_period": "115年第3季",
+      "quarter_revenue": null,
+      "gross_profit": null,
+      "operating_profit": null,
+      "net_profit": 127844919.0,
+      "parent_net_profit": null,
+      "eps": 8.8
     },
     "2882": {
       "code": "2882",
@@ -12587,7 +12594,14 @@
       "cumulative_revenue": 257862766.0,
       "last_year_cumulative_revenue": 230207311.0,
       "cumulative_yoy_percent": 12.013282671113776,
-      "revenue_note": "本月較去年同期減少，主係投資收益減少所致。"
+      "revenue_note": "本月較去年同期減少，主係投資收益減少所致。",
+      "profit_period": "115年第3季",
+      "quarter_revenue": null,
+      "gross_profit": null,
+      "operating_profit": null,
+      "net_profit": 105358387.0,
+      "parent_net_profit": null,
+      "eps": 6.94
     },
     "2883": {
       "code": "2883",
@@ -12695,7 +12709,14 @@
       "cumulative_revenue": 160334650.0,
       "last_year_cumulative_revenue": 123476346.0,
       "cumulative_yoy_percent": 29.85049784353029,
-      "revenue_note": "本年度新增新光子公司"
+      "revenue_note": "本年度新增新光子公司",
+      "profit_period": "115年第3季",
+      "quarter_revenue": null,
+      "gross_profit": null,
+      "operating_profit": null,
+      "net_profit": 64169576.0,
+      "parent_net_profit": null,
+      "eps": 2.47
     },
     "2889": {
       "code": "2889",
