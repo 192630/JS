@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-22T08:30:22.411435+08:00",
+  "updated_at": "2026-12-01T10:44:19.401350+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4952",
   "name": "凌通",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "營收速報 - 凌通(4952)10月營收2.03億元年增率高達30.83％｜新聞快訊｜豐雲學堂",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoSTNHRHM3RkkyUHlpQlM0ZlRVNEZ2NWlWN0lGZTI2X2xreGZfYzVaTFRZM1RJSGdCcWsyeXNxT2J3eEd4MVlmQVphd0gwUWhhVDFqcWI4UjlDSFZDaVVKRlBkTE1vSURlZU92TWRDai1zZEZjeXc?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-11-09T08:00:00+00:00"
+    },
+    {
+      "title": "凌通第3季 EPS 0.69元",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tWnVhQ3dhZXRwc3FJT3AwVjI0d0dEUUZSOEduRFJ3XzB2WlVJQ2Jma1RfcEZ6S1E4emJlTy12SGI5OFVydGlKcnBoQ1E4dXVzaWNWUm5PcHhNUdIBX0FVX3lxTE9TR2RYRTNfTm9CZFNLM2VkVGl4Y1d6UzloTlMzSzdKeExjYXl2UUhrWnRUdmowSTcxNmVNNXNrSVY2OGNLRmJtUmw0WVBVbHFPNk44eUZiX2tFdGVuT0dv?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-11-05T08:00:00+00:00"
+    }
+  ]
 }
