@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-11-23T06:36:46.098108+08:00",
+  "updated_at": "2026-12-04T03:44:21.369475+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6133",
   "name": "金橋",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "盤中速報 - 金橋(6133)股價拉至漲停，漲停價20.6元，成交917張",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xa09rOWk2alFkOGE4bEFOMnJOT0k1X0I4YWN3X3FRUU9ramltYjdsWXQ0T1BtbUpTSm15NndHYldRaFR6REc4ZDNYOWxZQ3hZcllFWl9FTVFHaGRHRHBQMURHeWQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-03T03:46:04+00:00"
+    },
+    {
+      "title": "《外資買超31-24》金橋(187)、全球AI(186)、台船(182)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWW13MW43QXZhc3pJbEFhNURFZjVIVnNlQ3dhWFoyc0dHeHVaeVR6M05CeE1UWDhXTExIdzM5QlNYVTNVcjlaYWhsUTVSOWhidkFaUWRfek43WHVBcHBFdFktR0lLOEY2VzJpSG1UbTRuU3BrS0RMNk5UdXdnTlJJaWttQ041ZzE3?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-11-26T23:35:00+00:00"
+    },
+    {
+      "title": "上海浦東新區區委書記李政調研康橋、唐鎮、金橋商品住宅項目",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCWjdkb2ZQTFJ2LVNiNnhGZW1uanhFQk83ejBPNUNselZRX1pOZS1ucncxSmRVNk1nVm1sUG1UVDhxb0lSR1UtZVlPdzU0WjdWMWExX0RPaDVUT2Jpak5zcFVoTjg?oc=5",
+      "source": "觀點網",
+      "published_at": "2026-11-09T08:00:00+00:00"
+    }
+  ]
 }
