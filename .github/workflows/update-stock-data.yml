@@ -7,8 +7,8 @@ on:
       - ".github/workflows/update-stock-data.yml"
   schedule:
     # GitHub Actions 使用 UTC
-    # 備援時段：排程曾延遲 8–10 小時，較早提交可增加收盤後更新機會
-    - cron: "45 0 * * 1-5"
+    # 備援時段：台灣時間週一～週五 18:17，補抓盤後較晚發布的資料
+    - cron: "17 10 * * 1-5"
     # 主要時段：台灣時間週一～週五 16:30
     - cron: "30 8 * * 1-5"
 
