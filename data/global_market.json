@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:00:15.595220+08:00",
-  "taiwan_market_phase": "盤後",
+  "generated_at": "2026-12-05T06:34:55.058374+08:00",
+  "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
-    "score": 42,
-    "status": "中性",
-    "color": "yellow"
+    "score": 61,
+    "status": "風險偏好降溫",
+    "color": "orange"
   },
-  "summary": "盤後整理：全球風險溫度 42／100（中性）。美元指數與美國10年期殖利率同步走升，成長股估值壓力可能增加。",
-  "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
+  "summary": "休市觀察：全球風險溫度 61／100（風險偏好降溫）。加密資產與科技股同步下跌，規則判定風險偏好下降。",
+  "taiwan_impact": "台股風險敏感族群宜留意波動擴大，這是規則推論，不是漲跌保證。",
   "indicators": [
     {
       "id": "BTC",
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 51560.0,
-      "change_percent": -2.3003610039176667,
-      "data_time": "2026-12-04T22:59:55+08:00",
+      "price": 48175.0,
+      "change_percent": -10.888954317711434,
+      "data_time": "2026-12-05T06:34:34+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1569.82,
-      "change_percent": 0.05174705695973833,
-      "data_time": "2026-12-04T22:59:44+08:00",
+      "price": 1501.8,
+      "change_percent": -8.623697737433417,
+      "data_time": "2026-12-05T06:34:23+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -43,9 +43,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "NQ=F",
-      "price": 26993.25,
-      "change_percent": -0.3957491559196325,
-      "data_time": "2026-12-04T22:50:16+08:00",
+      "price": 26925.0,
+      "change_percent": -0.6475895278684896,
+      "data_time": "2026-12-05T05:59:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -56,9 +56,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "ES=F",
-      "price": 7327.25,
-      "change_percent": -0.3230852945177527,
-      "data_time": "2026-12-04T22:50:14+08:00",
+      "price": 7300.25,
+      "change_percent": -0.690382260916882,
+      "data_time": "2026-12-05T05:59:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -69,9 +69,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "^SOX",
-      "price": 9401.65,
-      "change_percent": 2.3396841742038283,
-      "data_time": "2026-12-04T23:00:10+08:00",
+      "price": 9362.482,
+      "change_percent": 1.9133291461252273,
+      "data_time": "2026-12-05T06:15:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -82,9 +82,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "^VIX",
-      "price": 19.76,
-      "change_percent": -10.01821493624772,
-      "data_time": "2026-12-04T22:45:01+08:00",
+      "price": 21.67,
+      "change_percent": -1.3205828779599231,
+      "data_time": "2026-12-05T05:15:01+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -95,9 +95,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "CL=F",
-      "price": 82.2,
-      "change_percent": -0.2427184466019452,
-      "data_time": "2026-12-04T22:50:15+08:00",
+      "price": 83.07,
+      "change_percent": 0.8131067961164896,
+      "data_time": "2026-12-05T05:59:58+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -108,9 +108,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "GC=F",
-      "price": 3751.7,
-      "change_percent": 2.3432811391783415,
-      "data_time": "2026-12-04T22:50:14+08:00",
+      "price": 3820.1,
+      "change_percent": 4.209176714496146,
+      "data_time": "2026-12-05T05:59:58+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -121,9 +121,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "DX-Y.NYB",
-      "price": 104.843,
-      "change_percent": 0.4339496120318066,
-      "data_time": "2026-12-04T22:50:14+08:00",
+      "price": 104.945,
+      "change_percent": 0.5316601207012095,
+      "data_time": "2026-12-05T05:59:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -134,34 +134,47 @@
       "unit": "%",
       "source": "yahoo",
       "symbol": "^TNX",
-      "price": 5.014,
-      "change_percent": 1.8484663822872271,
-      "data_time": "2026-12-04T22:45:04+08:00",
+      "price": 5.0220003,
+      "change_percent": 2.0109750152346164,
+      "data_time": "2026-12-05T03:59:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
     }
   ],
   "confirmed_data": [
-    "比特幣 51,560.00，漲跌幅 -2.30%",
-    "以太幣 1,569.82，漲跌幅 +0.05%",
-    "納斯達克100期貨 26,993.25，漲跌幅 -0.40%",
-    "標普500期貨 7,327.25，漲跌幅 -0.32%",
-    "費城半導體指數 9,401.65，漲跌幅 +2.34%",
-    "VIX恐慌指數 19.76，漲跌幅 -10.02%",
-    "WTI原油 82.20，漲跌幅 -0.24%",
-    "黃金 3,751.70，漲跌幅 +2.34%",
-    "美元指數 104.84，漲跌幅 +0.43%",
-    "美國10年期公債殖利率 5.01，漲跌幅 +1.85%"
+    "比特幣 48,175.00，漲跌幅 -10.89%",
+    "以太幣 1,501.80，漲跌幅 -8.62%",
+    "納斯達克100期貨 26,925.00，漲跌幅 -0.65%",
+    "標普500期貨 7,300.25，漲跌幅 -0.69%",
+    "費城半導體指數 9,362.48，漲跌幅 +1.91%",
+    "VIX恐慌指數 21.67，漲跌幅 -1.32%",
+    "WTI原油 83.07，漲跌幅 +0.81%",
+    "黃金 3,820.10，漲跌幅 +4.21%",
+    "美元指數 104.94，漲跌幅 +0.53%",
+    "美國10年期公債殖利率 5.02，漲跌幅 +2.01%"
   ],
   "rule_signals": [
+    "加密資產與科技股同步下跌，規則判定風險偏好下降。",
     "美元指數與美國10年期殖利率同步走升，成長股估值壓力可能增加。"
   ],
   "inferences": [
-    "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
+    "台股風險敏感族群宜留意波動擴大，這是規則推論，不是漲跌保證。",
+    "AI與半導體：承壓（依據：科技與風險資產同步轉弱）",
+    "科技權值股：承壓（依據：納指期貨轉弱）",
     "科技權值股：留意（依據：美元與殖利率同步走升）"
   ],
   "affected_sectors": [
+    {
+      "name": "AI與半導體",
+      "direction": "承壓",
+      "basis": "科技與風險資產同步轉弱"
+    },
+    {
+      "name": "科技權值股",
+      "direction": "承壓",
+      "basis": "納指期貨轉弱"
+    },
     {
       "name": "科技權值股",
       "direction": "留意",
@@ -185,16 +198,6 @@
   ],
   "commercial_use_note": "目前免費來源僅供研究站原型驗證。正式會員制上線前，必須逐項確認商用展示、重分發及即時行情授權，必要時改接付費授權 API。",
   "risk_history": [
-    {
-      "generated_at": "2026-11-28T07:32:33.501081+08:00",
-      "score": 46,
-      "status": "中性"
-    },
-    {
-      "generated_at": "2026-11-28T15:59:36.806377+08:00",
-      "score": 52,
-      "status": "風險偏好降溫"
-    },
     {
       "generated_at": "2026-11-29T00:57:21.953652+08:00",
       "score": 46,
@@ -254,8 +257,13 @@
       "generated_at": "2026-12-04T23:00:15.595220+08:00",
       "score": 42,
       "status": "中性"
+    },
+    {
+      "generated_at": "2026-12-05T06:34:55.058374+08:00",
+      "score": 61,
+      "status": "風險偏好降溫"
     }
   ],
-  "risk_change": -6,
-  "risk_history_sample_count": 14
+  "risk_change": 19,
+  "risk_history_sample_count": 13
 }
