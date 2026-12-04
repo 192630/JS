@@ -2338,7 +2338,7 @@
       "code": "00982A",
       "name": "主動群益台灣強棒",
       "issuer": "群益投信",
-      "holdings_date": "2026-12-03",
+      "holdings_date": "2026-12-04",
       "source": "Capital Investment Trust",
       "status": "success",
       "holding_count": 56,
@@ -2347,241 +2347,247 @@
           "code": "3105",
           "name": "穩懋",
           "shares": 7059000,
-          "weight": 9.7374
+          "weight": 9.6656
         },
         {
           "code": "2454",
           "name": "聯發科",
           "shares": 957000,
-          "weight": 8.6174
+          "weight": 8.6386
         },
         {
           "code": "2330",
           "name": "台積電",
           "shares": 1609000,
-          "weight": 8.3957
+          "weight": 8.5258
         },
         {
           "code": "6531",
           "name": "愛普*",
           "shares": 4637000,
-          "weight": 6.1665
+          "weight": 6.0122
         },
         {
           "code": "6139",
           "name": "亞翔",
           "shares": 4018000,
-          "weight": 5.6512
+          "weight": 5.7277
         },
         {
           "code": "3491",
           "name": "昇達科",
           "shares": 1330000,
-          "weight": 5.381
+          "weight": 5.0517
         },
         {
           "code": "2383",
           "name": "台光電",
           "shares": 369000,
-          "weight": 3.8217
+          "weight": 3.8672
         },
         {
           "code": "6223",
           "name": "旺矽",
           "shares": 301000,
-          "weight": 3.4329
+          "weight": 3.4969
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "shares": 470000,
-          "weight": 3.2257
+          "weight": 3.1461
         },
         {
           "code": "3008",
           "name": "大立光",
           "shares": 270000,
-          "weight": 2.8298
-        },
-        {
-          "code": "2059",
-          "name": "川湖",
-          "shares": 151000,
-          "weight": 2.6173
+          "weight": 2.8012
         },
         {
           "code": "6672",
           "name": "騰輝電子-KY",
           "shares": 2484000,
-          "weight": 2.5334
+          "weight": 2.6994
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "shares": 1888000,
-          "weight": 2.5022
+          "weight": 2.563
         },
         {
-          "code": "2368",
-          "name": "金像電",
-          "shares": 972000,
-          "weight": 2.0988
+          "code": "2059",
+          "name": "川湖",
+          "shares": 151000,
+          "weight": 2.5526
         },
         {
           "code": "6239",
           "name": "力成",
           "shares": 4120000,
-          "weight": 2.094
+          "weight": 2.0961
         },
         {
           "code": "3044",
           "name": "健鼎",
           "shares": 1673000,
-          "weight": 2.0212
-        },
-        {
-          "code": "4958",
-          "name": "臻鼎-KY",
-          "shares": 2060000,
-          "weight": 1.9733
-        },
-        {
-          "code": "3231",
-          "name": "緯創",
-          "shares": 5096000,
-          "weight": 1.9182
+          "weight": 2.0201
         },
         {
           "code": "6213",
           "name": "聯茂",
           "shares": 1453000,
-          "weight": 1.8569
+          "weight": 1.9963
+        },
+        {
+          "code": "2368",
+          "name": "金像電",
+          "shares": 972000,
+          "weight": 1.9781
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY",
+          "shares": 2060000,
+          "weight": 1.9633
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "shares": 5096000,
+          "weight": 1.9595
         },
         {
           "code": "6274",
           "name": "台燿",
           "shares": 911000,
-          "weight": 1.77
-        },
-        {
-          "code": "7788",
-          "name": "松川精密",
-          "shares": 2810000,
-          "weight": 1.444
+          "weight": 1.7685
         },
         {
           "code": "2455",
           "name": "全新",
           "shares": 1734000,
-          "weight": 1.4109
+          "weight": 1.4148
+        },
+        {
+          "code": "7788",
+          "name": "松川精密",
+          "shares": 2810000,
+          "weight": 1.4099
         },
         {
           "code": "7828",
           "name": "創新服務",
           "shares": 418000,
-          "weight": 1.3708
+          "weight": 1.3622
         },
         {
           "code": "2395",
           "name": "研華",
           "shares": 919000,
-          "weight": 1.3215
+          "weight": 1.3273
         },
         {
           "code": "6285",
           "name": "啟碁",
           "shares": 2589000,
-          "weight": 1.2867
+          "weight": 1.2565
         },
         {
           "code": "8996",
           "name": "高力",
           "shares": 382000,
-          "weight": 1.1537
+          "weight": 1.1688
         },
         {
           "code": "3702",
           "name": "大聯大",
           "shares": 6034000,
-          "weight": 1.1111
+          "weight": 1.1402
         },
         {
           "code": "8016",
           "name": "矽創",
           "shares": 1972000,
-          "weight": 1.1089
+          "weight": 1.1281
         },
         {
           "code": "2376",
           "name": "技嘉",
           "shares": 1794000,
-          "weight": 1.0938
+          "weight": 1.0873
         },
         {
           "code": "6510",
           "name": "精測",
           "shares": 150000,
-          "weight": 0.9534
+          "weight": 0.9267
         },
         {
           "code": "5536",
           "name": "聖暉*",
           "shares": 560000,
-          "weight": 0.8961
+          "weight": 0.9112
         },
         {
           "code": "2441",
           "name": "超豐",
           "shares": 3391000,
-          "weight": 0.791
+          "weight": 0.795
         },
         {
           "code": "6691",
           "name": "洋基工程",
           "shares": 586000,
-          "weight": 0.7291
+          "weight": 0.7625
         },
         {
           "code": "6472",
           "name": "保瑞",
           "shares": 1046000,
-          "weight": 0.6813
+          "weight": 0.6842
         },
         {
           "code": "2377",
           "name": "微星",
           "shares": 2284000,
-          "weight": 0.6769
+          "weight": 0.672
         },
         {
           "code": "3028",
           "name": "增你強",
           "shares": 4982000,
-          "weight": 0.6209
+          "weight": 0.6436
         },
         {
           "code": "4749",
           "name": "新應材",
           "shares": 343000,
-          "weight": 0.5427
+          "weight": 0.5452
         },
         {
           "code": "2467",
           "name": "志聖",
           "shares": 791000,
-          "weight": 0.5116
+          "weight": 0.5127
         },
         {
           "code": "1785",
           "name": "光洋科",
           "shares": 2429000,
-          "weight": 0.4664
+          "weight": 0.4669
         },
         {
           "code": "2478",
           "name": "大毅",
           "shares": 1588000,
-          "weight": 0.3428
+          "weight": 0.3417
+        },
+        {
+          "code": "2451",
+          "name": "創見",
+          "shares": 584000,
+          "weight": 0.3306
         },
         {
           "code": "2327",
@@ -2593,61 +2599,55 @@
           "code": "2351",
           "name": "順德",
           "shares": 1112000,
-          "weight": 0.3295
-        },
-        {
-          "code": "2451",
-          "name": "創見",
-          "shares": 584000,
-          "weight": 0.3211
-        },
-        {
-          "code": "2316",
-          "name": "楠梓電",
-          "shares": 1032000,
-          "weight": 0.3128
+          "weight": 0.3272
         },
         {
           "code": "3661",
           "name": "世芯-KY",
           "shares": 33000,
-          "weight": 0.3124
+          "weight": 0.3265
+        },
+        {
+          "code": "2316",
+          "name": "楠梓電",
+          "shares": 1032000,
+          "weight": 0.3181
         },
         {
           "code": "6446",
           "name": "藥華藥",
           "shares": 42000,
-          "weight": 0.1221
+          "weight": 0.123
         },
         {
           "code": "7722",
           "name": "LINEPAY",
           "shares": 101000,
-          "weight": 0.0524
+          "weight": 0.0532
         },
         {
           "code": "2885",
           "name": "元大金",
           "shares": 200556,
-          "weight": 0.0298
+          "weight": 0.0299
         },
         {
           "code": "6177",
           "name": "達麗",
           "shares": 191350,
-          "weight": 0.0185
+          "weight": 0.0192
         },
         {
           "code": "3443",
           "name": "創意",
           "shares": 1000,
-          "weight": 0.0149
+          "weight": 0.0157
         },
         {
           "code": "3529",
           "name": "力旺",
           "shares": 1000,
-          "weight": 0.0053
+          "weight": 0.006
         },
         {
           "code": "4441",
@@ -2685,7 +2685,7 @@
       "code": "00992A",
       "name": "主動群益科技創新",
       "issuer": "群益投信",
-      "holdings_date": "2026-12-03",
+      "holdings_date": "2026-12-04",
       "source": "Capital Investment Trust",
       "status": "success",
       "holding_count": 45,
@@ -2694,271 +2694,271 @@
           "code": "3665",
           "name": "貿聯-KY",
           "shares": 1731000,
-          "weight": 6.7964
+          "weight": 6.5987
         },
         {
           "code": "2330",
           "name": "台積電",
           "shares": 1246000,
-          "weight": 6.327
+          "weight": 6.4473
         },
         {
           "code": "2383",
           "name": "台光電",
           "shares": 615000,
-          "weight": 6.1985
+          "weight": 6.2941
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "shares": 921000,
-          "weight": 6.1514
+          "weight": 6.0203
         },
         {
           "code": "3037",
           "name": "欣興",
           "shares": 3032000,
-          "weight": 5.4934
+          "weight": 5.4702
         },
         {
           "code": "8996",
           "name": "高力",
           "shares": 1743000,
-          "weight": 5.1231
+          "weight": 5.2078
         },
         {
           "code": "2345",
           "name": "智邦",
           "shares": 1355000,
-          "weight": 5.1121
+          "weight": 4.8551
         },
         {
           "code": "3008",
           "name": "大立光",
           "shares": 414000,
-          "weight": 4.2226
-        },
-        {
-          "code": "2059",
-          "name": "川湖",
-          "shares": 242000,
-          "weight": 4.082
+          "weight": 4.1943
         },
         {
           "code": "6223",
           "name": "旺矽",
           "shares": 364000,
-          "weight": 4.04
+          "weight": 4.1295
         },
         {
-          "code": "1815",
-          "name": "富喬",
-          "shares": 12620868,
-          "weight": 3.668
+          "code": "2059",
+          "name": "川湖",
+          "shares": 242000,
+          "weight": 3.9948
         },
         {
           "code": "3443",
           "name": "創意",
           "shares": 252000,
-          "weight": 3.6592
+          "weight": 3.883
+        },
+        {
+          "code": "1815",
+          "name": "富喬",
+          "shares": 12620868,
+          "weight": 3.6264
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "shares": 366000,
+          "weight": 3.5362
         },
         {
           "code": "2454",
           "name": "聯發科",
           "shares": 371000,
-          "weight": 3.251
+          "weight": 3.2702
         },
         {
           "code": "1303",
           "name": "南亞",
           "shares": 5245000,
-          "weight": 3.158
+          "weight": 3.1583
         },
         {
           "code": "2368",
           "name": "金像電",
           "shares": 1178000,
-          "weight": 2.4753
-        },
-        {
-          "code": "3661",
-          "name": "世芯-KY",
-          "shares": 266000,
-          "weight": 2.4505
+          "weight": 2.341
         },
         {
           "code": "8046",
           "name": "南電",
           "shares": 1157000,
-          "weight": 1.9972
-        },
-        {
-          "code": "1560",
-          "name": "中砂",
-          "shares": 1098000,
-          "weight": 1.8352
-        },
-        {
-          "code": "3189",
-          "name": "景碩",
-          "shares": 1334013,
-          "weight": 1.8141
+          "weight": 1.9867
         },
         {
           "code": "5274",
           "name": "信驊",
           "shares": 68000,
-          "weight": 1.719
+          "weight": 1.8893
+        },
+        {
+          "code": "1560",
+          "name": "中砂",
+          "shares": 1098000,
+          "weight": 1.8578
+        },
+        {
+          "code": "3189",
+          "name": "景碩",
+          "shares": 1334013,
+          "weight": 1.7623
         },
         {
           "code": "3653",
           "name": "健策",
           "shares": 141000,
-          "weight": 1.6747
+          "weight": 1.6464
         },
         {
           "code": "3491",
           "name": "昇達科",
           "shares": 360000,
-          "weight": 1.4174
+          "weight": 1.3352
         },
         {
           "code": "7769",
           "name": "鴻勁",
           "shares": 163000,
-          "weight": 1.2835
+          "weight": 1.2595
+        },
+        {
+          "code": "3026",
+          "name": "禾伸堂",
+          "shares": 1118000,
+          "weight": 1.1928
         },
         {
           "code": "3081",
           "name": "聯亞",
           "shares": 298000,
-          "weight": 1.1961
-        },
-        {
-          "code": "3026",
-          "name": "禾伸堂",
-          "shares": 1088000,
-          "weight": 1.0965
+          "weight": 1.1394
         },
         {
           "code": "2408",
           "name": "南亞科",
           "shares": 1296000,
-          "weight": 1.0489
+          "weight": 1.0637
         },
         {
           "code": "6274",
           "name": "台燿",
           "shares": 533000,
-          "weight": 1.0077
+          "weight": 1.0104
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "shares": 755000,
-          "weight": 0.9737
+          "weight": 1.0008
         },
         {
           "code": "2308",
           "name": "台達電",
           "shares": 350000,
-          "weight": 0.9481
+          "weight": 0.9616
         },
         {
           "code": "3264",
           "name": "欣銓",
           "shares": 2057000,
-          "weight": 0.8256
-        },
-        {
-          "code": "8210",
-          "name": "勤誠",
-          "shares": 650000,
-          "weight": 0.7299
+          "weight": 0.8194
         },
         {
           "code": "6213",
           "name": "聯茂",
           "shares": 579000,
-          "weight": 0.7201
+          "weight": 0.7768
+        },
+        {
+          "code": "8210",
+          "name": "勤誠",
+          "shares": 650000,
+          "weight": 0.7351
         },
         {
           "code": "8021",
           "name": "尖點",
           "shares": 870253,
-          "weight": 0.6194
+          "weight": 0.6037
         },
         {
           "code": "6669",
           "name": "緯穎",
           "shares": 140675,
-          "weight": 0.506
+          "weight": 0.4992
         },
         {
           "code": "6139",
           "name": "亞翔",
           "shares": 351000,
-          "weight": 0.4804
+          "weight": 0.4886
         },
         {
           "code": "2357",
           "name": "華碩",
           "shares": 206000,
-          "weight": 0.3696
-        },
-        {
-          "code": "2404",
-          "name": "漢唐",
-          "shares": 166000,
-          "weight": 0.3677
+          "weight": 0.3763
         },
         {
           "code": "3231",
           "name": "緯創",
           "shares": 1000000,
-          "weight": 0.3663
+          "weight": 0.3754
+        },
+        {
+          "code": "2404",
+          "name": "漢唐",
+          "shares": 166000,
+          "weight": 0.3705
         },
         {
           "code": "2455",
           "name": "全新",
           "shares": 419000,
-          "weight": 0.3317
-        },
-        {
-          "code": "2351",
-          "name": "順德",
-          "shares": 1075000,
-          "weight": 0.31
-        },
-        {
-          "code": "8299",
-          "name": "群聯",
-          "shares": 76000,
-          "weight": 0.3059
-        },
-        {
-          "code": "3044",
-          "name": "健鼎",
-          "shares": 260000,
-          "weight": 0.3056
+          "weight": 0.3338
         },
         {
           "code": "2344",
           "name": "華邦電",
           "shares": 1160000,
-          "weight": 0.3053
+          "weight": 0.3133
         },
         {
-          "code": "2376",
-          "name": "技嘉",
-          "shares": 505000,
-          "weight": 0.2996
+          "code": "2351",
+          "name": "順德",
+          "shares": 1075000,
+          "weight": 0.3088
+        },
+        {
+          "code": "3044",
+          "name": "健鼎",
+          "shares": 260000,
+          "weight": 0.3065
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "shares": 76000,
+          "weight": 0.3062
         },
         {
           "code": "2395",
           "name": "研華",
           "shares": 214000,
-          "weight": 0.2994
+          "weight": 0.3018
+        },
+        {
+          "code": "2376",
+          "name": "技嘉",
+          "shares": 505000,
+          "weight": 0.2988
         }
       ]
     },
@@ -2966,7 +2966,7 @@
       "code": "00991A",
       "name": "主動復華未來50",
       "issuer": "復華投信",
-      "holdings_date": "2026-12-03",
+      "holdings_date": "2026-12-04",
       "source": "Fuh Hwa Securities Investment Trust",
       "status": "success",
       "holding_count": 50,
@@ -2975,49 +2975,55 @@
           "code": "2330",
           "name": "台灣積體",
           "shares": 4200000,
-          "weight": 14.5
+          "weight": 14.852
         },
         {
           "code": "2383",
           "name": "台光電子",
           "shares": 1450000,
-          "weight": 9.936
+          "weight": 10.141
         },
         {
           "code": "3017",
           "name": "奇鋐科技",
           "shares": 1800000,
-          "weight": 8.174
+          "weight": 8.041
         },
         {
           "code": "2454",
           "name": "聯發科技",
           "shares": 1300000,
-          "weight": 7.745
+          "weight": 7.831
         },
         {
           "code": "3037",
           "name": "欣興電子",
           "shares": 5800000,
-          "weight": 7.144
+          "weight": 7.151
         },
         {
           "code": "2059",
           "name": "川湖科技",
           "shares": 550000,
-          "weight": 6.307
+          "weight": 6.205
         },
         {
           "code": "1303",
           "name": "南亞塑膠",
           "shares": 15000000,
-          "weight": 6.14
+          "weight": 6.173
         },
         {
           "code": "3189",
           "name": "景碩科技",
           "shares": 5000000,
-          "weight": 4.623
+          "weight": 4.514
+        },
+        {
+          "code": "3711",
+          "name": "日月光投",
+          "shares": 4800000,
+          "weight": 4.349
         },
         {
           "code": "8046",
@@ -3026,64 +3032,70 @@
           "weight": 4.225
         },
         {
-          "code": "3711",
-          "name": "日月光投",
-          "shares": 4800000,
-          "weight": 4.209
-        },
-        {
           "code": "3653",
           "name": "健策精密",
           "shares": 430000,
-          "weight": 3.472
-        },
-        {
-          "code": "6223",
-          "name": "旺矽科技",
-          "shares": 360000,
-          "weight": 2.717
+          "weight": 3.431
         },
         {
           "code": "5274",
           "name": "信驊科技",
           "shares": 155500,
-          "weight": 2.673
+          "weight": 2.953
         },
         {
-          "code": "2345",
-          "name": "智邦科技",
-          "shares": 870000,
-          "weight": 2.232
+          "code": "6223",
+          "name": "旺矽科技",
+          "shares": 360000,
+          "weight": 2.791
         },
         {
           "code": "2308",
           "name": "台達電子",
           "shares": 1200000,
-          "weight": 2.21
+          "weight": 2.253
+        },
+        {
+          "code": "2345",
+          "name": "智邦科技",
+          "shares": 870000,
+          "weight": 2.13
         },
         {
           "code": "3665",
           "name": "貿聯-KY",
           "shares": 810000,
-          "weight": 2.162
+          "weight": 2.11
         },
         {
           "code": "2368",
           "name": "金像電子",
           "shares": 1500000,
-          "weight": 2.143
+          "weight": 2.037
         },
         {
           "code": "4958",
           "name": "臻鼎-KY",
           "shares": 2400000,
-          "weight": 1.521
+          "weight": 1.527
         },
         {
           "code": "6669",
           "name": "緯穎科技",
           "shares": 400000,
-          "weight": 0.978
+          "weight": 0.97
+        },
+        {
+          "code": "3529",
+          "name": "力旺電子",
+          "shares": 70000,
+          "weight": 0.284
+        },
+        {
+          "code": "3026",
+          "name": "禾伸堂企",
+          "shares": 375000,
+          "weight": 0.273
         },
         {
           "code": "3105",
@@ -3092,100 +3104,88 @@
           "weight": 0.26
         },
         {
-          "code": "3026",
-          "name": "禾伸堂企",
-          "shares": 375000,
-          "weight": 0.257
-        },
-        {
-          "code": "3529",
-          "name": "力旺電子",
-          "shares": 70000,
-          "weight": 0.246
-        },
-        {
-          "code": "2313",
-          "name": "華通電腦",
-          "shares": 700000,
-          "weight": 0.246
-        },
-        {
           "code": "2603",
           "name": "長榮海運",
           "shares": 600000,
-          "weight": 0.241
+          "weight": 0.25
         },
         {
           "code": "2317",
           "name": "鴻海精密",
           "shares": 700000,
-          "weight": 0.238
-        },
-        {
-          "code": "2395",
-          "name": "研華股份",
-          "shares": 250000,
-          "weight": 0.238
-        },
-        {
-          "code": "2408",
-          "name": "南亞科技",
-          "shares": 430000,
-          "weight": 0.237
+          "weight": 0.244
         },
         {
           "code": "3231",
           "name": "緯創資通",
           "shares": 950000,
-          "weight": 0.237
+          "weight": 0.244
         },
         {
-          "code": "6805",
-          "name": "富世達股",
-          "shares": 80000,
-          "weight": 0.233
+          "code": "2408",
+          "name": "南亞科技",
+          "shares": 430000,
+          "weight": 0.241
         },
         {
-          "code": "8299",
-          "name": "群聯電子",
-          "shares": 85000,
-          "weight": 0.233
+          "code": "2395",
+          "name": "研華股份",
+          "shares": 250000,
+          "weight": 0.241
         },
         {
           "code": "3293",
           "name": "鈊象電子",
           "shares": 190000,
-          "weight": 0.231
+          "weight": 0.238
+        },
+        {
+          "code": "6805",
+          "name": "富世達股",
+          "shares": 80000,
+          "weight": 0.238
+        },
+        {
+          "code": "2313",
+          "name": "華通電腦",
+          "shares": 700000,
+          "weight": 0.238
+        },
+        {
+          "code": "8299",
+          "name": "群聯電子",
+          "shares": 85000,
+          "weight": 0.234
         },
         {
           "code": "2382",
           "name": "廣達電腦",
           "shares": 550000,
-          "weight": 0.228
+          "weight": 0.232
         },
         {
           "code": "2404",
           "name": "漢唐集成",
           "shares": 150000,
-          "weight": 0.226
+          "weight": 0.229
         },
         {
           "code": "2618",
           "name": "長榮航空",
           "shares": 3000000,
-          "weight": 0.209
+          "weight": 0.211
         },
         {
           "code": "1477",
           "name": "聚陽實業",
           "shares": 500000,
-          "weight": 0.198
+          "weight": 0.199
         },
         {
           "code": "1476",
           "name": "儒鴻企業",
           "shares": 320000,
-          "weight": 0.182
+          "weight": 0.188
         },
         {
           "code": "3008",
@@ -3916,7 +3916,7 @@
       "code": "00401A",
       "name": "主動摩根台灣鑫收",
       "issuer": "摩根投信",
-      "holdings_date": "2026-12-04",
+      "holdings_date": "2026-12-05",
       "source": "J.P. Morgan Asset Management Taiwan",
       "status": "success",
       "holding_count": 55,
@@ -3925,386 +3925,386 @@
           "code": "2330",
           "name": "TAIWAN SEMICONDUCTOR MFG CO. LTD",
           "shares": 388000,
-          "weight": 20.6635,
-          "market_value": 898220000.0
+          "weight": 20.6313,
+          "market_value": 876880000.0
         },
         {
           "code": "2454",
           "name": "MEDIATEK INC",
           "shares": 61700,
-          "weight": 5.6705,
-          "market_value": 246491500.0
+          "weight": 5.589,
+          "market_value": 237545000.0
         },
         {
           "code": "3711",
           "name": "ASE TECHNOLOGY HOLDING CO LTD ORD TWD10",
           "shares": 286000,
-          "weight": 3.8687,
-          "market_value": 168168000.0
+          "weight": 3.8961,
+          "market_value": 165594000.0
         },
         {
           "code": "1477",
           "name": "MAKALOT INDUSTRIAL CO LTD ORD TWD10",
           "shares": 450600,
-          "weight": 2.747,
-          "market_value": 119409000.0
+          "weight": 2.7034,
+          "market_value": 114903000.0
         },
         {
           "code": "2891",
           "name": "CTBC FINANCIAL HOLDING CO. LTD.",
           "shares": 1597000,
-          "weight": 2.3954,
-          "market_value": 104124400.0
+          "weight": 2.3897,
+          "market_value": 101569200.0
         },
         {
           "code": "1476",
           "name": "ECLAT TEXTILE CO LTD ORD TWD10",
           "shares": 264000,
-          "weight": 2.3109,
-          "market_value": 100452000.0
-        },
-        {
-          "code": "6669",
-          "name": "WIWYNN CORP ORD TWD 10",
-          "shares": 59600,
-          "weight": 2.2486,
-          "market_value": 97744000.0
-        },
-        {
-          "code": "2303",
-          "name": "UNITED MICROELECTRONICS CORP ORD TWD10",
-          "shares": 1003000,
-          "weight": 2.1851,
-          "market_value": 94984100.0
+          "weight": 2.3324,
+          "market_value": 99132000.0
         },
         {
           "code": "2603",
           "name": "EVERGREEN MARINE CORPORATION",
           "shares": 348000,
-          "weight": 2.1575,
-          "market_value": 93786000.0
+          "weight": 2.182,
+          "market_value": 92742000.0
+        },
+        {
+          "code": "6669",
+          "name": "WIWYNN CORP ORD TWD 10",
+          "shares": 59600,
+          "weight": 2.1735,
+          "market_value": 92380000.0
+        },
+        {
+          "code": "2303",
+          "name": "UNITED MICROELECTRONICS CORP ORD TWD10",
+          "shares": 1003000,
+          "weight": 2.1593,
+          "market_value": 91774500.0
         },
         {
           "code": "2886",
           "name": "MEGA FINANCIAL HLDGS CO LTD",
           "shares": 1906000,
-          "weight": 2.1047,
-          "market_value": 91488000.0
+          "weight": 2.1279,
+          "market_value": 90439700.0
         },
         {
           "code": "2379",
           "name": "REALTEK SEMICONDUCTOR CORP",
           "shares": 120000,
-          "weight": 1.9573,
-          "market_value": 85080000.0
+          "weight": 1.9651,
+          "market_value": 83520000.0
         },
         {
           "code": "6223",
           "name": "MPI CORP ORD TWD10",
           "shares": 16800,
-          "weight": 1.9556,
-          "market_value": 85008000.0
-        },
-        {
-          "code": "5347",
-          "name": "VANGUARD INTERNATIONAL SEMICONDUCTOR CORPORATION ORD TWD10",
-          "shares": 637000,
-          "weight": 1.8611,
-          "market_value": 80899000.0
-        },
-        {
-          "code": "3491",
-          "name": "UNIVERSAL MICROWAVE TECHNOLOGY ORD TWD10",
-          "shares": 44960,
-          "weight": 1.8566,
-          "market_value": 80703200.0
+          "weight": 1.9586,
+          "market_value": 83244000.0
         },
         {
           "code": "2884",
           "name": "E. SUN FINANCIAL HOLDING COMPANY LIMITED",
           "shares": 2057000,
-          "weight": 1.8503,
-          "market_value": 80428700.0
+          "weight": 1.9262,
+          "market_value": 81868600.0
         },
         {
           "code": "3443",
           "name": "GLOBAL UNICHIP CORP ORD TWD10",
           "shares": 12000,
-          "weight": 1.8275,
-          "market_value": 79440000.0
+          "weight": 1.9001,
+          "market_value": 80760000.0
+        },
+        {
+          "code": "5347",
+          "name": "VANGUARD INTERNATIONAL SEMICONDUCTOR CORPORATION ORD TWD10",
+          "shares": 637000,
+          "weight": 1.8509,
+          "market_value": 78669500.0
         },
         {
           "code": "3231",
           "name": "WISTRON CORPORATION",
           "shares": 475000,
-          "weight": 1.8249,
-          "market_value": 79325000.0
+          "weight": 1.8328,
+          "market_value": 77900000.0
         },
         {
           "code": "5904",
           "name": "POYA CO LTD ORD TWD10",
           "shares": 1096000,
-          "weight": 1.775,
-          "market_value": 77158400.0
+          "weight": 1.7999,
+          "market_value": 76500800.0
+        },
+        {
+          "code": "3491",
+          "name": "UNIVERSAL MICROWAVE TECHNOLOGY ORD TWD10",
+          "shares": 44960,
+          "weight": 1.7137,
+          "market_value": 72835200.0
         },
         {
           "code": "2382",
           "name": "QUANTA COMPUTER INC",
           "shares": 266000,
-          "weight": 1.7012,
-          "market_value": 73948000.0
+          "weight": 1.6898,
+          "market_value": 71820000.0
         },
         {
           "code": "2059",
           "name": "KING SLIDE WORKS CO LTD",
           "shares": 9600,
-          "weight": 1.6983,
-          "market_value": 73824000.0
-        },
-        {
-          "code": "3008",
-          "name": "LARGAN PRECISION COMPANY LIMITED",
-          "shares": 15200,
-          "weight": 1.626,
-          "market_value": 70680000.0
+          "weight": 1.6285,
+          "market_value": 69216000.0
         },
         {
           "code": "2881",
           "name": "FUBON FINANCIAL HOLDING COMPANY LIMITED",
           "shares": 519000,
-          "weight": 1.6238,
-          "market_value": 70584000.0
+          "weight": 1.5935,
+          "market_value": 67729500.0
         },
         {
           "code": "2308",
           "name": "DELTA ELECTRONICS INC TWD10",
           "shares": 56190,
-          "weight": 1.5964,
-          "market_value": 69394650.0
+          "weight": 1.5865,
+          "market_value": 67428000.0
+        },
+        {
+          "code": "3008",
+          "name": "LARGAN PRECISION COMPANY LIMITED",
+          "shares": 15200,
+          "weight": 1.5825,
+          "market_value": 67260000.0
         },
         {
           "code": "2357",
           "name": "ASUSTEK COMPUTER INC",
           "shares": 79000,
-          "weight": 1.4866,
-          "market_value": 64622000.0
+          "weight": 1.4833,
+          "market_value": 63042000.0
         },
         {
           "code": "2360",
           "name": "CHROMA ATE INC ORD TWD10",
           "shares": 47800,
-          "weight": 1.4845,
-          "market_value": 64530000.0
+          "weight": 1.4452,
+          "market_value": 61423000.0
         },
         {
           "code": "8464",
           "name": "NIEN MADE ENTERPRISE CO LTD ORD TWD10",
           "shares": 163000,
-          "weight": 1.3837,
-          "market_value": 60147000.0
-        },
-        {
-          "code": "2313",
-          "name": "COMPEQ MANUFACTURING CO LTD ORD TWD10",
-          "shares": 253000,
-          "weight": 1.3707,
-          "market_value": 59581500.0
-        },
-        {
-          "code": "7828",
-          "name": "INNOSTAR SERVICE INC ORD TWD 10",
-          "shares": 39070,
-          "weight": 1.3078,
-          "market_value": 56846850.0
+          "weight": 1.3998,
+          "market_value": 59495000.0
         },
         {
           "code": "2890",
           "name": "SINOPAC HOLDINGS COMPANY",
           "shares": 1443000,
-          "weight": 1.2947,
-          "market_value": 56277000.0
+          "weight": 1.358,
+          "market_value": 57720000.0
+        },
+        {
+          "code": "2313",
+          "name": "COMPEQ MANUFACTURING CO LTD ORD TWD10",
+          "shares": 253000,
+          "weight": 1.2917,
+          "market_value": 54901000.0
+        },
+        {
+          "code": "7828",
+          "name": "INNOSTAR SERVICE INC ORD TWD 10",
+          "shares": 39070,
+          "weight": 1.2777,
+          "market_value": 54307300.0
         },
         {
           "code": "2883",
           "name": "KGI FINANCIAL HOLDING CO LTD",
           "shares": 1786000,
-          "weight": 1.2449,
-          "market_value": 54115800.0
-        },
-        {
-          "code": "6187",
-          "name": "ALL RING TECH CO LTD ORD TWD10",
-          "shares": 61000,
-          "weight": 1.2026,
-          "market_value": 52277000.0
-        },
-        {
-          "code": "6285",
-          "name": "WNC CORP /TAIWAN",
-          "shares": 234000,
-          "weight": 1.187,
-          "market_value": 51597000.0
-        },
-        {
-          "code": "3653",
-          "name": "JENTECH PRECISION INDUSTRIAL",
-          "shares": 9300,
-          "weight": 1.1585,
-          "market_value": 50359500.0
+          "weight": 1.2459,
+          "market_value": 52954900.0
         },
         {
           "code": "5274",
           "name": "ASPEED TECHNOLOGY INC ORD TWD10",
           "shares": 4300,
-          "weight": 1.1401,
-          "market_value": 49557500.0
+          "weight": 1.2277,
+          "market_value": 52180500.0
+        },
+        {
+          "code": "6187",
+          "name": "ALL RING TECH CO LTD ORD TWD10",
+          "shares": 61000,
+          "weight": 1.1625,
+          "market_value": 49410000.0
+        },
+        {
+          "code": "6285",
+          "name": "WNC CORP /TAIWAN",
+          "shares": 234000,
+          "weight": 1.1397,
+          "market_value": 48438000.0
+        },
+        {
+          "code": "3653",
+          "name": "JENTECH PRECISION INDUSTRIAL",
+          "shares": 9300,
+          "weight": 1.1159,
+          "market_value": 47430000.0
         },
         {
           "code": "4958",
           "name": "ZHEN DING TECHNOLOGY HOLDING ORD TWD10",
           "shares": 105000,
-          "weight": 1.0266,
-          "market_value": 44625000.0
-        },
-        {
-          "code": "6147",
-          "name": "CHIPBOND TECHNOLOGY CORP ORD TWD10",
-          "shares": 265000,
-          "weight": 0.9144,
-          "market_value": 39750000.0
+          "weight": 1.0042,
+          "market_value": 42682500.0
         },
         {
           "code": "2455",
           "name": "VISUAL PHOTONICS EPITAXY CO LT ORD TWD10",
           "shares": 108000,
-          "weight": 0.8969,
-          "market_value": 38988000.0
+          "weight": 0.8843,
+          "market_value": 37584000.0
         },
         {
-          "code": "2383",
-          "name": "ELITE MATERIAL CO LTD ORD TWD 10",
-          "shares": 8300,
-          "weight": 0.8774,
-          "market_value": 38138500.0
+          "code": "6147",
+          "name": "CHIPBOND TECHNOLOGY CORP ORD TWD10",
+          "shares": 265000,
+          "weight": 0.8822,
+          "market_value": 37497500.0
         },
         {
           "code": "2412",
           "name": "CHUNGHWA TELECOM CO LTD ORD TWD10",
           "shares": 232000,
-          "weight": 0.8513,
-          "market_value": 37004000.0
+          "weight": 0.8788,
+          "market_value": 37352000.0
         },
         {
-          "code": "2882",
-          "name": "CATHAY FINANCIAL HOLDING CO. LTD.",
-          "shares": 366000,
-          "weight": 0.8462,
-          "market_value": 36783000.0
+          "code": "2383",
+          "name": "ELITE MATERIAL CO LTD ORD TWD 10",
+          "shares": 8300,
+          "weight": 0.8729,
+          "market_value": 37101000.0
         },
         {
           "code": "2887",
           "name": "TS FINANCIAL HOLDING CO LTD ORD TWD10",
           "shares": 1059000,
-          "weight": 0.8247,
-          "market_value": 35847150.0
+          "weight": 0.8334,
+          "market_value": 35423550.0
         },
         {
-          "code": "6515",
-          "name": "WINWAY TECHNOLOGY CO LTD ORD TWD10.000000000",
-          "shares": 7600,
-          "weight": 0.7002,
-          "market_value": 30438000.0
+          "code": "2882",
+          "name": "CATHAY FINANCIAL HOLDING CO. LTD.",
+          "shares": 366000,
+          "weight": 0.8318,
+          "market_value": 35355600.0
         },
         {
           "code": "4904",
           "name": "FAR EASTONE TELECOMMUNICATIONS COMPANY LIMITED TWD10",
           "shares": 292000,
-          "weight": 0.6885,
-          "market_value": 29930000.0
+          "weight": 0.7076,
+          "market_value": 30076000.0
+        },
+        {
+          "code": "6515",
+          "name": "WINWAY TECHNOLOGY CO LTD ORD TWD10.000000000",
+          "shares": 7600,
+          "weight": 0.6983,
+          "market_value": 29678000.0
         },
         {
           "code": "1303",
           "name": "NAN YA PLASTIC CORPORATION",
           "shares": 95000,
-          "weight": 0.5999,
-          "market_value": 26077500.0
+          "weight": 0.5878,
+          "market_value": 24985000.0
         },
         {
           "code": "3037",
           "name": "UNIMICRON TECHNOLOGY CORPORATION",
           "shares": 27600,
-          "weight": 0.5245,
-          "market_value": 22797600.0
+          "weight": 0.5117,
+          "market_value": 21748800.0
         },
         {
           "code": "7769",
           "name": "Hon.Precision  Inc.",
           "shares": 6300,
-          "weight": 0.5203,
-          "market_value": 22617000.0
+          "weight": 0.5003,
+          "market_value": 21262500.0
         },
         {
           "code": "2317",
           "name": "HON HAI PRECISION IND CO LTD ORD TWD10",
           "shares": 94000,
-          "weight": 0.493,
-          "market_value": 21432000.0
+          "weight": 0.4932,
+          "market_value": 20962000.0
         },
         {
           "code": "2327",
           "name": "YAGEO CORP ORD TWD 10",
           "shares": 46000,
-          "weight": 0.4228,
-          "market_value": 18377000.0
+          "weight": 0.4156,
+          "market_value": 17664000.0
         },
         {
           "code": "4938",
           "name": "PEGATRON CORP ORD TWD10",
           "shares": 136000,
-          "weight": 0.2709,
-          "market_value": 11777600.0
+          "weight": 0.2694,
+          "market_value": 11451200.0
         },
         {
           "code": "1216",
           "name": "UNI-PRESIDENT ENTERPRISES CORPORATION",
           "shares": 148000,
-          "weight": 0.2611,
-          "market_value": 11351600.0
+          "weight": 0.2636,
+          "market_value": 11203600.0
         },
         {
           "code": "2912",
           "name": "PRESIDENT CHAIN STORE CORPORATION",
           "shares": 48000,
-          "weight": 0.2258,
-          "market_value": 9816000.0
+          "weight": 0.227,
+          "market_value": 9648000.0
         },
         {
           "code": "3034",
           "name": "NOVATEK MICROELECTRONICS CORP LTD",
           "shares": 16000,
-          "weight": 0.1678,
-          "market_value": 7296000.0
+          "weight": 0.169,
+          "market_value": 7184000.0
         },
         {
           "code": "5871",
           "name": "CHAILEASE HOLDINGS CO LTD ORD TWD10",
           "shares": 49920,
-          "weight": 0.1127,
-          "market_value": 4897152.0
+          "weight": 0.1133,
+          "market_value": 4817280.0
         },
         {
           "code": "2345",
           "name": "ACCTON TECHNOLOGY CORP ORD TWD 10",
           "shares": 2523,
-          "weight": 0.0998,
-          "market_value": 4339560.0
+          "weight": 0.0929,
+          "market_value": 3948495.0
         },
         {
           "code": "2885",
           "name": "YUANTA FINANCIAL HOLDING CO LTD ORD TWD10",
           "shares": 10040,
-          "weight": 0.0152,
-          "market_value": 662640.0
+          "weight": 0.015,
+          "market_value": 639548.0
         }
       ]
     },
@@ -6536,10 +6536,11 @@
     }
   },
   "_meta": {
-    "updated_at": "2026-12-05T06:05:06.859157+08:00",
-    "database_version": 5,
+    "updated_at": "2026-12-05T06:17:45.514712+08:00",
+    "database_version": 6,
     "description": "Taiwan active ETF daily holdings database",
     "history_enabled": true,
-    "successful_fetches": 5
+    "successful_fetches": 5,
+    "batch2_successful_fetches": 7
   }
 }
