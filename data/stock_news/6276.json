@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-23T11:50:13.582057+08:00",
+  "updated_at": "2026-12-04T18:23:00.700389+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6276",
   "name": "安鈦克",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "安鈦克:本公司董事會決議辦理現金增資發行新股",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TUG85TldtOXBLWkRQUVdOU1UzemdpZ25HSHVIVjhuSXc0SE9SR0g3c3hXRjF1OEFNYXJhUmNEb2s1c0VpdkliVm5tSjN1Znc?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-01T06:46:00+00:00"
+    },
+    {
+      "title": "安鈦克:本公司受邀參加德信證券舉辦之法人說明會",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PaVZvbFBmUndabjBOYXhqVXMySnBxR05PbmJKX3hPdFVFUWFOSU1zcE9oZmc3dGI2eEtrcHBqYURHcUdMUG1DakRQODlSbTg?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-23T08:00:00+00:00"
+    }
+  ]
 }
