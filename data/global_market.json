@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T06:34:55.058374+08:00",
+  "generated_at": "2026-12-05T12:26:56.126390+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 48175.0,
-      "change_percent": -10.888954317711434,
-      "data_time": "2026-12-05T06:34:34+08:00",
+      "price": 44469.0,
+      "change_percent": -14.438300024811554,
+      "data_time": "2026-12-05T12:26:36+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1501.8,
-      "change_percent": -8.623697737433417,
-      "data_time": "2026-12-05T06:34:23+08:00",
+      "price": 1398.27,
+      "change_percent": -11.820105008698171,
+      "data_time": "2026-12-05T12:26:25+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -84,7 +84,7 @@
       "symbol": "^VIX",
       "price": 21.67,
       "change_percent": -1.3205828779599231,
-      "data_time": "2026-12-05T05:15:01+08:00",
+      "data_time": "2026-12-05T05:15:00+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -121,8 +121,8 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "DX-Y.NYB",
-      "price": 104.945,
-      "change_percent": 0.5316601207012095,
+      "price": 104.898,
+      "change_percent": 0.4866366510202084,
       "data_time": "2026-12-05T05:59:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
@@ -134,8 +134,8 @@
       "unit": "%",
       "source": "yahoo",
       "symbol": "^TNX",
-      "price": 5.0220003,
-      "change_percent": 2.0109750152346164,
+      "price": 5.022,
+      "change_percent": 2.010968921389401,
       "data_time": "2026-12-05T03:59:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
@@ -143,15 +143,15 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 48,175.00，漲跌幅 -10.89%",
-    "以太幣 1,501.80，漲跌幅 -8.62%",
+    "比特幣 44,469.00，漲跌幅 -14.44%",
+    "以太幣 1,398.27，漲跌幅 -11.82%",
     "納斯達克100期貨 26,925.00，漲跌幅 -0.65%",
     "標普500期貨 7,300.25，漲跌幅 -0.69%",
     "費城半導體指數 9,362.48，漲跌幅 +1.91%",
     "VIX恐慌指數 21.67，漲跌幅 -1.32%",
     "WTI原油 83.07，漲跌幅 +0.81%",
     "黃金 3,820.10，漲跌幅 +4.21%",
-    "美元指數 104.94，漲跌幅 +0.53%",
+    "美元指數 104.90，漲跌幅 +0.49%",
     "美國10年期公債殖利率 5.02，漲跌幅 +2.01%"
   ],
   "rule_signals": [
@@ -262,8 +262,13 @@
       "generated_at": "2026-12-05T06:34:55.058374+08:00",
       "score": 61,
       "status": "風險偏好降溫"
+    },
+    {
+      "generated_at": "2026-12-05T12:26:56.126390+08:00",
+      "score": 61,
+      "status": "風險偏好降溫"
     }
   ],
-  "risk_change": 19,
-  "risk_history_sample_count": 13
+  "risk_change": 0,
+  "risk_history_sample_count": 14
 }
