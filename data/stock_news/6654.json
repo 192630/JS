@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-24T10:24:12.648775+08:00",
+  "updated_at": "2026-12-05T09:56:27.891619+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6654",
   "name": "天正國際",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "營收速報 - 天正國際(6654)11月營收1.22億元年增率高達181.3％",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlV0hNX3JXVXQ4cV95LWVJUzhQX2JkQUZkR3Fidk5tT210RG80UE5uM3Rab19mZVNKaTU5R2RTenBTbm1wSlV1S0w1Rk5sZzN6ZFA1cnE5cVRab01NNW9MMVFsd2I?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-04T09:50:48+00:00"
+    },
+    {
+      "title": "營收速報 - 天正國際(6654)10月營收1.11億元年增率高達249.52％",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYZHR1cldwb0psdHhacnVFeTRmbWNYZ1VvSmp4Sm1ONXBGcW5LOFJuRUFxSVB2aFJsd0I4VUdqaUZHX2hEQmpZcUV3TUpXcTE4ZmpJTVBwRkM1Y0FSSU9VTklXWlhhZw?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-05T08:00:00+00:00"
+    }
+  ]
 }

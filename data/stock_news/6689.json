@@ -1,39 +1,81 @@
 {
-  "updated_at": "2026-11-24T10:24:21.314518+08:00",
+  "updated_at": "2026-12-05T09:56:36.959211+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6689",
   "name": "伊雲谷",
-  "count": 5,
+  "count": 12,
   "news": [
+    {
+      "title": "【11:24 即時新聞】伊雲谷(6689)股價走強，盤面聚焦AI布局與海外合作",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWs3VHNjaFVwbkdtald4c2tGNXJtd2Y4Uzgzb203b2Y1MHkwYk5VS2t3SVlLV1RIVnljTjZXWWp2cjF4V1MxZGl5WHpVMjVZM0trVkRpMlZ3bEF5LVQzMy1TYnFFNl85YThKNkhja3FadDNUc1FORUZwMkJWVTVoaGtRVVZWcGdkR1VLZ1FB?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-04T03:24:25+00:00"
+    },
+    {
+      "title": "伊雲谷深化三大服務，拓企業應用商機",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNZGtoNDZjOEx6MEJIT1o2bXVqV1Exa0M3QXF3OHlodXVXWkdnTlpFSlJJYWs1SnQ4WEVhR1Rtby10ZmlaLXpQYUxzNlU4VFpGU3RUcVZYZnR5clFHMmtlVE92NWk4eGVvY3o5YV90MG94d3BwbkNfTHdwejZERE1TZmJCcjBuNTBJYzBoUGhOOEVZaEVtTlJQNW1aVkNJT2c0OXVkczVoZFMxemcyRWtfVzBncUlFU3ZGa1o1SUdaZmJhZlQxM1VYbHFuaTJobkV2Q0hoNU9peWNpaGNUVFB0SV9HR3h4VnlDb1p5N2R0NU9QTmhiWFE4ZjdYVVBqMlZGRnBKUFBiTkYyX29IOGFGUHpyWkZWaFRsaF9IcA?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-04T03:14:24+00:00"
+    },
+    {
+      "title": "伊雲谷:本公司受邀參加台新證券舉辦之法人說明會",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wLUE2SG01NmdUNXMyMzMzSjdpZFR6a25hNmZBajNpY1d5WnNtOURkbWNuekVQNXA0ZE1rUTN0X3BjWTZKRVQ2UWZYWVNLb0E?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-02T09:13:12+00:00"
+    },
+    {
+      "title": "【12:43 即時新聞】伊雲谷(6689)亮燈漲停，AI佈局題材獲市場關注",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTdaX1kxbW40V2lIeVYtM01xa0pxWDdIQlBlSWpUMWpzMUhfV0lhVVBxUGwyTE5rWnQ5NmVUbTR2NnRQbXJMNXlUSnlUcXdILUpyLVFQdm5xVzdXbzVBdV8zTHlEbjRWTDBSVHZGMzJkZTlsekNoc0premNvVURiYjB2YzVCZDVWUnVMN0xB?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-01T04:43:41+00:00"
+    },
+    {
+      "title": "盤中速報 - 伊雲谷(6689)股價拉至漲停，漲停價66.5元，成交786張",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GY25PTlFad210UHVuUkZwTm0tY2lCaVYzN2UtNWVTbzNEdVZFLXRkZDVERGVoS2hYU3pLT1N3TUxMZ0hfWEpKc0xyZDJ6czA?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-01T03:04:20+00:00"
+    },
+    {
+      "title": "伊雲谷(6689) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lOU15WTA5Tnc5YWdrMGp6UzRFMm93TEY1bV90akRlTk9JLUJGNm5hbmdlZndtemRpcmhGRUpzcUVqM3BSNGRnZzlkS0h5OGk2aFIw?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-26T19:50:50+00:00"
+    },
+    {
+      "title": "上詮上月 EPS 0.07元 伊雲谷-0.03元",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iZkRTOF9ndWZBQzNnOXNXdHJsQncwdlNOaDJHWmQ4bllHRXl6a0xBX2RqNnZSNE9UUVJzWnNNdmNMUHRVbjhqNlNDTUZMV0xBa0FlWmlkRUZJQdIBX0FVX3lxTE1sdFJrNTZEMFdjdkNkdldaX29iU0xhNk1BVmFBYXlnOXc2bGE2OUpmblptV0NQc2hVVEROdldTc3VERXpCcUoyLU41OWo0NkpRRGI3WmlPcDM3OXBIZWI0?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-11-24T16:34:04+00:00"
+    },
+    {
+      "title": "盤中速報 - 伊雲谷(6689)股價殺至跌停，跌停價58.0元，成交769張",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WYjdaT1p6LVdkRWZYTjFiMXdVUUhsYUZ5MldpNnJxelladUZCc3VFU283UDFpNF9MTDdVYU95azFxUXBVQWxOanBWMVdhQ1k?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-20T08:00:00+00:00"
+    },
+    {
+      "title": "伊雲谷拓日本市場，鎖定各產業指標客戶",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNEZkcVMyZkQwZS1WVVNWQVlqN29DYWVzaEhUcmJvSlVnT2laVjVlOXpqNkhNc3JjbTlUNm93U2RaekF3UmU1U19QZnBkS0ppU0Y0a3VxUWpidm1INVFNZ2xYMlhmRS1ZWEplZThNd0phUENhVmtmYVhyb2RrQy1OeThiQ2lidTdCNGFaS0xjemMzdG9CbnFDb205X3lVeWJvOGVMM0k1djRDdEVNOG5kMUhrNzBFREQ5QVp0SE1pZnZvazNVMmlkeHluYWtvcVRLQ29NQ2tUbVJkazV3RXNXM2wxS1dWUGtvdGNWSUI1Y0Ezb09TRkNHZzY5NGVRcHRaWTJHNG9HZ1duNXp6al80bTRWMDludzJ0OHg2VmtIZExBTW1vZ1FpTA?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-11-17T08:00:00+00:00"
+    },
     {
       "title": "【10:34 即時新聞】伊雲谷(6689)股價走強，資安與雲端題材同時受關注",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamJxNGlvMjlDMkZJaWdIQnNoQmkzYlE4ZTFraHVpdk1jaF9iV1NfVHlqalc0Ty1jN1R5YlgtdEUwUGk1bTh1bFNFeElXYUFFbXkxSDNnT2k2azQ1S1FubTc4dWVqZ3B5RGpveEVJakptRmR0Y01nQkd4QTdvR3JXT3pNYTlOQkRiOElfdnl3?oc=5",
       "source": "CMoney投資網誌",
-      "published_at": "2026-11-16T02:34:50+00:00"
+      "published_at": "2026-11-16T08:00:00+00:00"
+    },
+    {
+      "title": "盤中速報 - 伊雲谷(6689)股價拉至漲停，漲停價82.0元，成交1,791張",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55Um1FTVdVNlpDTGtfYmFCVVhFNFFGdUpfbnRqTEJYektEcWVZbHpjOExfYjdrTUdWcWI4enU0LXJleE5KTTZya3o0VXZ2d1U?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-13T08:00:00+00:00"
     },
     {
       "title": "【11:19 即時新聞】伊雲谷(6689)亮燈漲停，資安與雲端題材獲資金追捧",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWZHMUFhMFZhQklpVDZHcDdOY3ljT0dBeFlPQUZKLWN4blo0REdCQXhBV2VrVnRRSl9tRldKZ1ZHdzNIckxDOHNrZXgwTDVjWlI0dll2X0U3Zm1hc0kyYTRPcmtJN3dUaU5OMHRjQ2JoTHh4S1VGNE82aFkzc2txeHo5aTMzMndKcEJzZExB?oc=5",
       "source": "CMoney投資網誌",
       "published_at": "2026-11-13T08:00:00+00:00"
-    },
-    {
-      "title": "伊雲谷攜C&R拓日本市場，Atlas攻雲端AI專案",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0x6cWFrWHBEVHlkZmI1cG13TW51V1hSQUF2aUFPZWZLWmFTUjVFWkV6MmhUR1JoSERfM1REZEo3TEV3Tm1JQVN2U2taMmVzdFpZUmhNVWE?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-13T02:18:08+00:00"
-    },
-    {
-      "title": "【10:50 即時新聞】伊雲谷(6689)股價走強，資安與雲端題材續成盤中焦點",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEM3aXFOZGVWTFExMnl3MXl6UmNUSGZyNkk2ZnY5Sk9JZC00T2Ezb2xfSzkwTEdQMTdybHhCWmI2Tm53WHV5dWNnSU5lWTJiMzF2YVRoRkdfaWtITTZ5TC1BR3lUTnhaUloxUzBqMHdNbC1ESk94REtVTFA5RjRjaXowLVBFbDZjV0dqSUd3?oc=5",
-      "source": "CMoney投資網誌",
-      "published_at": "2026-11-04T08:00:00+00:00"
-    },
-    {
-      "title": "【11:05 即時新聞】伊雲谷(6689)股價續強，AI資安與雲端服務成盤中焦點",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDhhZUlHVnZuLVNKRnJKSWxRRXNvVGlCVlVBcnZDQ0I4bHR6VXlnM3dKaUM5RE5ScE43dHMzNTJNY1puV0hWOHYzYnh4ckE2MEM1X2xQRHg2aGprMUhhU2dsTWdoQnVkalBQcmQxcW9TMkp6ZTJ5VDZKSFBLWmNPNmg0RGdFdWItT1ZnUmpB?oc=5",
-      "source": "CMoney投資網誌",
-      "published_at": "2026-11-02T08:00:00+00:00"
     }
   ]
 }

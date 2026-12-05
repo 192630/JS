@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-24T10:24:13.094545+08:00",
+  "updated_at": "2026-12-05T09:56:28.510042+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6655",
   "name": "科定",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "(6655) 最新新聞稿和企業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iUmxjNlNwOXQ3N1N0U2ZBb1drVVd6TDVlSFVSUWY0MlhkcHJNNnRXM1d1dXhIcUdiT2FfQUN0cUNYUXJLNnM4MzNKRmFiNVNQdWlaM2NrU3ViSjZ3a0kzQ0lWLURYdw?oc=5",
+      "source": "Yahoo 財經",
+      "published_at": "2026-12-02T12:19:50+00:00"
+    },
+    {
+      "title": "科定:公告本公司董事會決議註銷庫藏股及訂定減資基準日",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hcUZYVnVWX2VvRXlOQlJ3bldzWXUzcVVqSHB3S1d0dVk0THZwcTNXMWVwbldENXBrT1BYSmJ0b1lGVmNQYmRlMWJCZmtHRjQ?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-09T08:00:00+00:00"
+    }
+  ]
 }
