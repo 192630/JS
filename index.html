@@ -2913,10 +2913,10 @@ button:active{transform:translateY(1px) scale(.98)}
 
 <section class="card page-section" data-pages="etf" data-etf-subpage="changes">
 
-  <h2>🛒 各檔 ETF 今日調倉</h2>
+  <h2>🛒 各檔 ETF 持股變動</h2>
 
   <div class="heat-subtitle">
-    比較最近兩個有效交易日的官方投資組合快照，整理今日加碼、減碼、新建倉與清倉
+    比較最近兩個已公開的官方投資組合快照，整理持股增加、減少、新出現與退出
   </div>
 
   <select id="etfChangeSelect" class="etf-change-picker" aria-label="選擇主動 ETF">
@@ -2927,7 +2927,7 @@ button:active{transform:translateY(1px) scale(.98)}
   <div id="etfChangeContent"></div>
 
   <div class="heat-note">
-    <strong>資料定義：</strong>本站以日終持股增加／減少作為「買進／賣出」線索；新出現為「新建倉」，歸零為「清倉」。這是兩次公開快照差額，不是基金公司公布的逐筆成交紀錄。
+    <strong>資料定義：</strong>以下變化是兩次公開持股快照的差額；新增與退出持股也不等於當日逐筆買賣紀錄。請以各檔顯示的持股日期為準。
   </div>
 
 </section>
@@ -4654,10 +4654,10 @@ function renderSelectedEtfChanges(){
   status.textContent = `${change.previous_date || "前次"} → ${change.current_date || "本次"}｜${change.issuer || holding.issuer || ""}`;
 
   const categories = [
-    {key:"increased",label:"🔴 今日加碼（持股增加）",empty:"今日沒有加碼項目"},
-    {key:"decreased",label:"🟢 今日減碼（持股減少）",empty:"今日沒有減碼項目"},
-    {key:"new",label:"🆕 今日新建倉",empty:"今日沒有新建倉"},
-    {key:"removed",label:"❌ 今日清倉",empty:"今日沒有清倉"}
+    {key:"increased",label:"🔴 持股增加",empty:"本次沒有增加項目"},
+    {key:"decreased",label:"🟢 持股減少",empty:"本次沒有減少項目"},
+    {key:"new",label:"🆕 新出現持股",empty:"本次沒有新出現持股"},
+    {key:"removed",label:"❌ 已退出持股",empty:"本次沒有退出持股"}
   ];
 
   const summary = document.createElement("div");
