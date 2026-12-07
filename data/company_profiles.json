@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T11:40:00.955416+08:00",
+  "updated_at": "2026-12-07T11:45:17.362216+08:00",
   "source": "TWSE OpenAPI / TPEx OpenAPI",
-  "count": 1997,
+  "count": 1998,
   "sources": [
     {
       "market": "上市",
@@ -11,7 +11,7 @@
     {
       "market": "上櫃",
       "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-      "count": 899
+      "count": 900
     }
   ],
   "profiles": {
@@ -1428,7 +1428,7 @@
       "industry": "其他",
       "founded_date": "1986-02-20",
       "listed_date": "1995-04-01",
-      "address": "台北市信義區光復南路495號6樓之5",
+      "address": "台北市信義區基隆路一段333號12樓1213室",
       "phone": "02-27200095",
       "website": ""
     },
@@ -24483,6 +24483,19 @@
     },
     "7869": {
       "code": "7869",
+      "market": "上櫃",
+      "company_name": "",
+      "short_name": "",
+      "industry_code": "",
+      "industry": "",
+      "founded_date": "",
+      "listed_date": "",
+      "address": "",
+      "phone": "",
+      "website": ""
+    },
+    "7889": {
+      "code": "7889",
       "market": "上櫃",
       "company_name": "",
       "short_name": "",
