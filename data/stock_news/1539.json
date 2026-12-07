@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-27T10:58:31.388055+08:00",
+  "updated_at": "2026-12-08T07:03:35.931096+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1539",
   "name": "巨庭",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "巨庭:本公司自辦法人說明會",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01bGZNeGZ4TWZ1YXBFOThOc3RaNk01MGJhdk5nTmt5eFJNblhxYVNtRlFlRkVGd0xSOUUtajZLbGpFbnNRc1g2TlpmQzZ3dUU?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-07T06:58:43+00:00"
+    },
+    {
+      "title": "營收：巨庭(1539)11月營收6966萬元，月增率-11.34%，年增率-27.59%",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdzhxRXJXQU1xSDFZeXR4SnExdFBhWUxycEJvQ19Vb1JXUkRIT1lpQ2NFUlhDUmNPNWdPMU5wdEdOWUxwLWY3MzIxcjczTnZRLXh2QTRORUlaMmNiWVF5a3VCdUJ6b0lzb1FXX090Sjl2blBITmxUaWM0TTY3aXVITTFHQmVXdjJa?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-07T06:21:00+00:00"
+    }
+  ]
 }

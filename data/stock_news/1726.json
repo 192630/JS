@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-11-27T20:49:29.998806+08:00",
+  "updated_at": "2026-12-08T07:04:00.989050+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1726",
   "name": "永記",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "「這一票的重量」讓劉建國發文永記逾3萬人按讚- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lYUhQVW9YSnRteTFkWTNYSnpEQnpCR3REdndycFFnQ01WS21PX1A3OGx3T29fY0xON19HQi1vX01CblE3WFZDUWN1bHpVbFhMeERsbnpxSE0?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-04T07:15:14+00:00"
+    },
+    {
+      "title": "永記10月營收7.94億元年減4.49% 1—10月達83.83億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1V2tYcjM0cFN0YUNkOWNreHZpekZWejFYX0RIcmNjZVhPM3hRY3NFN1Uxb0dvOWExazdndXNzTWd5ajliZXRvajhYLTZobjg?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-30T12:02:46+00:00"
+    },
+    {
+      "title": "永記蓄勢收復月線- 日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fUXIya2NiRTNmZi1CREo2dVhMTTFfMnVkbExUSnFjN1NKQlZ0ZUR1dFZ4YW9wSDYzbzJ1bUROdmhtMUZJOC1qWmFRSDJScEJ5aVZlYzFVU1NQWG0zbEJN?oc=5",
+      "source": "工商時報",
+      "published_at": "2026-11-28T19:00:00+00:00"
+    }
+  ]
 }
