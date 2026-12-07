@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-11-27T04:19:12.801173+08:00",
+  "updated_at": "2026-12-07T16:45:52.285653+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1437",
   "name": "勤益控",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "勤益控 GAP Total Return Fund I",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vSFA2MjVkdDJaUkxNUDZCY2Fjd25fa1dyck5pelQwaEhCTmRWa3dIQ0VXdExaWFhfa2FxcFczRUp2YU1xbGh6QUg1UWtPYXF3aXlpakdJSE0?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-05T22:14:26+00:00"
+    },
+    {
+      "title": "勤益控 115年11月營收6841萬、年減18.12%",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13V3NPSHBudFFySDU4Z0NBcUotSkhqVnhkNFYtWTljU1dOYVh6LTBKUnVkM2N1Y3Z0YWZtaktpYjAyMjg0U0kzcnU2WS1RZkU2amV6Q19ORjI?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-03T07:00:51+00:00"
+    },
+    {
+      "title": "盤後速報 - 勤益控(1437)次交易(3)日除息0.62元，參考價29.43元",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pRWFlb3ZxSFB0YW8ydjhyaWlQQ1FQR1VMbTNxV283QnBsbE5nMjR4bkMtYjBBVTk1NUFDck5aWXlMYTgyQmw4NlRmc0NMcEVhVzh4RlNHVmVFdEZQaWdtQkE2Wk1qQQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-02T09:05:21+00:00"
+    }
+  ]
 }
