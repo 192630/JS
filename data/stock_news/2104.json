@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-28T06:09:05.289450+08:00",
+  "updated_at": "2026-12-09T04:38:09.928429+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2104",
   "name": "國際中橡",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "2104 國際中橡- 舊聞 - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJUXRuMHoyZEE1OGRuSXgzb19rWFFiSzBucTZvZTNVM3dUSVpsWnRXbzhIWmRGTTZrX25oSGtWaVBSQlp3N0NBdy0yRDlPSHNBcTBraWZfa2M?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-30T06:56:34+00:00"
+    },
+    {
+      "title": "2104 國際中橡- 奈米碳管- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FM0pDX2lyQ2V2a0IxN1VQVDEyMTY2SlQzMzFCR2sxZ3ZkU3pfdXJxaFpBZjd5ZmdUX0xUMEd2N0ZlYVJGN01BZmNkTEhhSE83OTJ5NXpEZnQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-25T05:50:33+00:00"
+    }
+  ]
 }
