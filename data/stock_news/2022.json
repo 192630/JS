@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-27T20:49:54.534966+08:00",
+  "updated_at": "2026-12-08T16:20:57.168454+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2022",
   "name": "聚亨",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "2022 聚亨 - 什麼時候下市 - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pc3I1TW9yOXlQT1U0NmJMOFVQWHd3NHRpTm9hWUh4Wll0SXp0ZG05S0ltTlBGRFZqdG43ZUx4Z19IR29TMVJ4bjAydlVPQm9EcUpjd2JWNTU?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-01T03:55:59+00:00"
+    },
+    {
+      "title": "聚亨(2022) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjNXBwNkdDcDMyTEF3bllTazRadlMxekt0SU1FVmFFWE9xbXE1NFNsVlZMRXhwVHBsSGJVVDlBbDF2NkdJVUdDbmctTUdpRzhyZ0R3?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-25T00:59:08+00:00"
+    }
+  ]
 }
