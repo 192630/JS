@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:08:02.647904+08:00",
-  "taiwan_market_phase": "盤中",
+  "generated_at": "2026-12-09T00:51:08.151819+08:00",
+  "taiwan_market_phase": "盤後",
   "update_status": "更新完成（延遲行情）",
   "risk": {
     "score": 84,
     "status": "高風險警報",
     "color": "red"
   },
-  "summary": "盤中追蹤：全球風險溫度 84／100（高風險警報）。加密資產與科技股同步下跌，規則判定風險偏好下降。",
+  "summary": "盤後整理：全球風險溫度 84／100（高風險警報）。加密資產與科技股同步下跌，規則判定風險偏好下降。",
   "taiwan_impact": "台股風險敏感族群宜留意波動擴大，這是規則推論，不是漲跌保證。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 47222.0,
-      "change_percent": -0.5995983538008486,
-      "data_time": "2026-12-08T13:07:24+08:00",
+      "price": 46468.0,
+      "change_percent": -1.976816982775562,
+      "data_time": "2026-12-09T00:50:10+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1443.51,
-      "change_percent": -2.748075894586077,
-      "data_time": "2026-12-08T13:07:45+08:00",
+      "price": 1412.76,
+      "change_percent": -2.554573774824065,
+      "data_time": "2026-12-09T00:50:10+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -43,9 +43,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "NQ=F",
-      "price": 26651.25,
-      "change_percent": -3.634769403214434,
-      "data_time": "2026-12-08T12:57:52+08:00",
+      "price": 26560.5,
+      "change_percent": -3.962902030264133,
+      "data_time": "2026-12-09T00:41:08+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -56,9 +56,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "ES=F",
-      "price": 7252.0,
-      "change_percent": -2.2048412109770075,
-      "data_time": "2026-12-08T12:58:01+08:00",
+      "price": 7225.5,
+      "change_percent": -2.5622007956307735,
+      "data_time": "2026-12-09T00:41:05+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -69,9 +69,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "^SOX",
-      "price": 8991.846,
-      "change_percent": -4.734375778045936,
-      "data_time": "2026-12-08T06:15:59+08:00",
+      "price": 8903.909,
+      "change_percent": -9.90855179349988,
+      "data_time": "2026-12-09T00:51:04+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -82,9 +82,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "^VIX",
-      "price": 23.26,
-      "change_percent": 20.768431983385252,
-      "data_time": "2026-12-08T05:15:01+08:00",
+      "price": 23.15,
+      "change_percent": 25.952121871599566,
+      "data_time": "2026-12-09T00:36:01+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -95,9 +95,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "CL=F",
-      "price": 81.2,
-      "change_percent": -3.7458511142721624,
-      "data_time": "2026-12-08T12:57:47+08:00",
+      "price": 81.56,
+      "change_percent": -3.3191085822664737,
+      "data_time": "2026-12-09T00:41:06+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -108,9 +108,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "GC=F",
-      "price": 3797.5,
-      "change_percent": 0.7054018934471853,
-      "data_time": "2026-12-08T12:57:48+08:00",
+      "price": 3799.5,
+      "change_percent": 0.7584396297965978,
+      "data_time": "2026-12-09T00:41:02+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -121,9 +121,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "DX-Y.NYB",
-      "price": 104.759,
-      "change_percent": -0.26751713632902313,
-      "data_time": "2026-12-08T12:58:01+08:00",
+      "price": 104.696,
+      "change_percent": -0.32749428789033536,
+      "data_time": "2026-12-09T00:41:03+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -134,28 +134,29 @@
       "unit": "%",
       "source": "yahoo",
       "symbol": "^TNX",
-      "price": 5.004,
-      "change_percent": -0.9893153937475406,
-      "data_time": "2026-12-08T03:59:52+08:00",
+      "price": 4.975,
+      "change_percent": -1.9897557131599681,
+      "data_time": "2026-12-09T00:36:05+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
     }
   ],
   "confirmed_data": [
-    "比特幣 47,222.00，漲跌幅 -0.60%",
-    "以太幣 1,443.51，漲跌幅 -2.75%",
-    "納斯達克100期貨 26,651.25，漲跌幅 -3.63%",
-    "標普500期貨 7,252.00，漲跌幅 -2.20%",
-    "費城半導體指數 8,991.85，漲跌幅 -4.73%",
-    "VIX恐慌指數 23.26，漲跌幅 +20.77%",
-    "WTI原油 81.20，漲跌幅 -3.75%",
-    "黃金 3,797.50，漲跌幅 +0.71%",
-    "美元指數 104.76，漲跌幅 -0.27%",
-    "美國10年期公債殖利率 5.00，漲跌幅 -0.99%"
+    "比特幣 46,468.00，漲跌幅 -1.98%",
+    "以太幣 1,412.76，漲跌幅 -2.55%",
+    "納斯達克100期貨 26,560.50，漲跌幅 -3.96%",
+    "標普500期貨 7,225.50，漲跌幅 -2.56%",
+    "費城半導體指數 8,903.91，漲跌幅 -9.91%",
+    "VIX恐慌指數 23.15，漲跌幅 +25.95%",
+    "WTI原油 81.56，漲跌幅 -3.32%",
+    "黃金 3,799.50，漲跌幅 +0.76%",
+    "美元指數 104.70，漲跌幅 -0.33%",
+    "美國10年期公債殖利率 4.97，漲跌幅 -1.99%"
   ],
   "rule_signals": [
-    "加密資產與科技股同步下跌，規則判定風險偏好下降。"
+    "加密資產與科技股同步下跌，規則判定風險偏好下降。",
+    "幣、科技股同步下跌且VIX明顯上升，需留意恐慌或去槓桿風險。"
   ],
   "inferences": [
     "台股風險敏感族群宜留意波動擴大，這是規則推論，不是漲跌保證。",
@@ -197,11 +198,6 @@
   ],
   "commercial_use_note": "目前免費來源僅供研究站原型驗證。正式會員制上線前，必須逐項確認商用展示、重分發及即時行情授權，必要時改接付費授權 API。",
   "risk_history": [
-    {
-      "generated_at": "2026-12-02T12:38:26.934053+08:00",
-      "score": 34,
-      "status": "中性"
-    },
     {
       "generated_at": "2026-12-03T13:12:11.938598+08:00",
       "score": 34,
@@ -266,8 +262,13 @@
       "generated_at": "2026-12-08T13:08:02.647904+08:00",
       "score": 84,
       "status": "高風險警報"
+    },
+    {
+      "generated_at": "2026-12-09T00:51:08.151819+08:00",
+      "score": 84,
+      "status": "高風險警報"
     }
   ],
-  "risk_change": 6,
+  "risk_change": 0,
   "risk_history_sample_count": 14
 }
