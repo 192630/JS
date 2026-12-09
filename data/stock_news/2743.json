@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-29T05:05:57.893977+08:00",
+  "updated_at": "2026-12-10T05:25:59.235012+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2743",
   "name": "山富",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "鳳凰山富輸了！全台最賺錢旅行社吸276億，遊客讚行程豐富優惠多、 領隊專業很安心",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tdGFuRDNFR0drRGo0bkEtYTBJVVRJQTJmRS1KYmJGWDluMnpkQnExaTh5Wk9pekVkMnVPWXhfR0Q5TW9acUFLejduOFJxc3pX?oc=5",
+      "source": "風傳媒",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "title": "【廣編】演算法給不了的感動！山富旅遊搶攻ITF展現品牌實力",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IMkRIQnhiNERrWGVoSjdDeTJYZWNNNi1SYzZRQ0dhS2k0ZmdQSXFNVnJNQVVWUDJOdHF3M1V1V3JFODdrSnd2VVRYVUFzYlFMTGlPSUN6U0Q1Z9IBT0FVX3lxTE5HUWJrUk8zSEZDc0hDVzZXemhFU09kSjd3ZUgwQVZiNmk3ZmhTNGlSY01nU0VlZFdWNUpTclE0ZmJGVlNmUHJ6MklpZjVILVU?oc=5",
+      "source": "ETtoday旅遊雲",
+      "published_at": "2026-11-10T08:00:00+00:00"
+    }
+  ]
 }
