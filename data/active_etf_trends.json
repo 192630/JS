@@ -1,10 +1,10 @@
 {
   "_meta": {
     "status": "success",
-    "updated_at": "2026-12-09T09:49:42.294772+08:00",
-    "snapshot_count": 57,
-    "comparison_days": 56,
-    "latest_date": "2026-12-09",
+    "updated_at": "2026-12-10T14:14:10.169931+08:00",
+    "snapshot_count": 58,
+    "comparison_days": 57,
+    "latest_date": "2026-12-10",
     "description": "依每日官方投資組合快照計算跨 ETF 持股股數方向與連續交易日"
   },
   "positive": [
@@ -16,30 +16,30 @@
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
-      "streak_days": 3,
-      "latest_date": "2026-12-09"
+      "streak_days": 4,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "3443",
       "name": "創意",
-      "increased_count": 1,
+      "increased_count": 3,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
-      "net_etf_count": 1,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
+      "net_etf_count": 3,
+      "streak_days": 3,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "2379",
-      "name": "瑞昱",
+      "name": "REALTEK SEMICONDUCTOR CORP",
       "increased_count": 1,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
+      "streak_days": 3,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "6691",
@@ -49,30 +49,19 @@
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
-    },
-    {
-      "code": "3491",
-      "name": "昇達科",
-      "increased_count": 1,
-      "decreased_count": 0,
-      "new_count": 2,
-      "removed_count": 0,
-      "net_etf_count": 3,
-      "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "streak_days": 3,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "3008",
       "name": "大立光",
-      "increased_count": 1,
+      "increased_count": 2,
       "decreased_count": 0,
-      "new_count": 1,
+      "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 2,
-      "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "streak_days": 2,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "2395",
@@ -82,107 +71,217 @@
       "new_count": 1,
       "removed_count": 0,
       "net_etf_count": 2,
-      "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "streak_days": 2,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "6285",
+      "name": "WNC CORP /TAIWAN",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 2,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "3529",
       "name": "力旺",
       "increased_count": 1,
       "decreased_count": 0,
-      "new_count": 1,
+      "new_count": 0,
       "removed_count": 0,
-      "net_etf_count": 2,
-      "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "net_etf_count": 1,
+      "streak_days": 2,
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "1476",
-      "name": "儒鴻",
-      "increased_count": 0,
+      "code": "2345",
+      "name": "智邦",
+      "increased_count": 3,
       "decreased_count": 0,
-      "new_count": 2,
+      "new_count": 0,
       "removed_count": 0,
-      "net_etf_count": 2,
+      "net_etf_count": 3,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "2455",
-      "name": "全新",
-      "increased_count": 0,
+      "code": "3105",
+      "name": "穩懋",
+      "increased_count": 3,
       "decreased_count": 0,
-      "new_count": 2,
+      "new_count": 0,
       "removed_count": 0,
-      "net_etf_count": 2,
+      "net_etf_count": 3,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "5434",
-      "name": "崇越",
+      "code": "3081",
+      "name": "聯亞",
       "increased_count": 2,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 2,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "1477",
-      "name": "聚 陽",
+      "code": "6805",
+      "name": "富世達",
       "increased_count": 1,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
+      "code": "2884",
+      "name": "E. SUN FINANCIAL HOLDING COMPANY LIMITED",
       "increased_count": 1,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "6187",
-      "name": "萬潤",
+      "code": "2891",
+      "name": "CTBC FINANCIAL HOLDING CO. LTD.",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "2603",
+      "name": "EVERGREEN MARINE CORPORATION",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "2360",
+      "name": "CHROMA ATE INC ORD TWD10",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "5904",
+      "name": "POYA CO LTD ORD TWD10",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "6271",
+      "name": "同欣電",
       "increased_count": 0,
       "decreased_count": 0,
       "new_count": 1,
       "removed_count": 0,
       "net_etf_count": 1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "6531",
-      "name": "愛普科技",
+      "code": "1303",
+      "name": "南亞",
       "increased_count": 1,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "6285",
-      "name": "啟碁科技",
+      "code": "7722",
+      "name": "LINEPAY",
       "increased_count": 1,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": 1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "5536",
+      "name": "聖暉*",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "6446",
+      "name": "藥華醫藥",
+      "increased_count": 0,
+      "decreased_count": 0,
+      "new_count": 1,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "9958",
+      "name": "世紀鋼鐵結構",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "6781",
+      "name": "AES Holding Co Ltd",
+      "increased_count": 1,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": 1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
     }
   ],
   "negative": [
@@ -194,8 +293,8 @@
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": -1,
-      "streak_days": 5,
-      "latest_date": "2026-12-09"
+      "streak_days": 6,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "6510",
@@ -205,85 +304,30 @@
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": -2,
-      "streak_days": 3,
-      "latest_date": "2026-12-09"
-    },
-    {
-      "code": "6805",
-      "name": "富世達",
-      "increased_count": 0,
-      "decreased_count": 3,
-      "new_count": 0,
-      "removed_count": 0,
-      "net_etf_count": -3,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "increased_count": 0,
-      "decreased_count": 3,
-      "new_count": 0,
-      "removed_count": 0,
-      "net_etf_count": -3,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
-    },
-    {
-      "code": "3665",
-      "name": "貿聯-KY",
-      "increased_count": 0,
-      "decreased_count": 2,
-      "new_count": 0,
-      "removed_count": 0,
-      "net_etf_count": -2,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
-    },
-    {
-      "code": "8046",
-      "name": "南電",
-      "increased_count": 0,
-      "decreased_count": 1,
-      "new_count": 0,
-      "removed_count": 1,
-      "net_etf_count": -2,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
-    },
-    {
-      "code": "1303",
-      "name": "南亞",
-      "increased_count": 0,
-      "decreased_count": 1,
-      "new_count": 0,
-      "removed_count": 0,
-      "net_etf_count": -1,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
+      "streak_days": 4,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "2308",
       "name": "台達電",
       "increased_count": 0,
-      "decreased_count": 1,
+      "decreased_count": 0,
       "new_count": 0,
-      "removed_count": 0,
+      "removed_count": 1,
       "net_etf_count": -1,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
+      "streak_days": 3,
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "4958",
-      "name": "臻鼎-KY",
+      "code": "3665",
+      "name": "貿聯-KY",
       "increased_count": 0,
       "decreased_count": 1,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": -1,
-      "streak_days": 2,
-      "latest_date": "2026-12-09"
+      "streak_days": 3,
+      "latest_date": "2026-12-10"
     },
     {
       "code": "6274",
@@ -291,65 +335,120 @@
       "increased_count": 0,
       "decreased_count": 2,
       "new_count": 0,
-      "removed_count": 1,
-      "net_etf_count": -3,
-      "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "removed_count": 0,
+      "net_etf_count": -2,
+      "streak_days": 2,
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "3450",
-      "name": "聯鈞",
+      "code": "2449",
+      "name": "京元電子",
+      "increased_count": 0,
+      "decreased_count": 1,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": -1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "increased_count": 0,
+      "decreased_count": 1,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": -1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "6531",
+      "name": "愛普*",
+      "increased_count": 0,
+      "decreased_count": 1,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": -1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
       "increased_count": 0,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 1,
       "net_etf_count": -1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "6442",
-      "name": "光聖",
+      "code": "2408",
+      "name": "南亞科技",
       "increased_count": 0,
       "decreased_count": 1,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": -1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "2481",
-      "name": "強茂",
+      "code": "8299",
+      "name": "群聯電子",
+      "increased_count": 0,
+      "decreased_count": 1,
+      "new_count": 0,
+      "removed_count": 0,
+      "net_etf_count": -1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "3026",
+      "name": "禾伸堂企",
       "increased_count": 0,
       "decreased_count": 0,
       "new_count": 0,
       "removed_count": 1,
       "net_etf_count": -1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "5904",
-      "name": "寶雅國際",
+      "code": "4746",
+      "name": "台耀化學",
       "increased_count": 0,
       "decreased_count": 1,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": -1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     },
     {
-      "code": "1560",
-      "name": "中砂",
+      "code": "6138",
+      "name": "茂達電子",
+      "increased_count": 0,
+      "decreased_count": 0,
+      "new_count": 0,
+      "removed_count": 1,
+      "net_etf_count": -1,
+      "streak_days": 1,
+      "latest_date": "2026-12-10"
+    },
+    {
+      "code": "3293",
+      "name": "鈊象電子",
       "increased_count": 0,
       "decreased_count": 1,
       "new_count": 0,
       "removed_count": 0,
       "net_etf_count": -1,
       "streak_days": 1,
-      "latest_date": "2026-12-09"
+      "latest_date": "2026-12-10"
     }
   ],
   "etfs": {
@@ -358,6 +457,26 @@
       "name": "主動國泰動能高息",
       "issuer": "國泰投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "6805",
+          "name": "富世達",
+          "previous_shares": 107000.0,
+          "current_shares": 124000.0,
+          "change_shares": 17000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3008",
+          "name": "大立光",
+          "previous_shares": 62000.0,
+          "current_shares": 67000.0,
+          "change_shares": 5000.0
+        },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
@@ -1137,26 +1256,6 @@
           "previous_shares": 4167000.0,
           "current_shares": 3667000.0,
           "change_shares": -500000.0
-        },
-        {
-          "date": "2026-11-14",
-          "previous_date": "2026-11-13",
-          "type": "increased",
-          "code": "3017",
-          "name": "奇鋐",
-          "previous_shares": 432000.0,
-          "current_shares": 532000.0,
-          "change_shares": 100000.0
-        },
-        {
-          "date": "2026-11-14",
-          "previous_date": "2026-11-13",
-          "type": "increased",
-          "code": "2383",
-          "name": "台光電",
-          "previous_shares": 361000.0,
-          "current_shares": 428000.0,
-          "change_shares": 67000.0
         }
       ]
     },
@@ -1165,6 +1264,76 @@
       "name": "主動摩根台灣鑫收",
       "issuer": "摩根投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2884",
+          "name": "E. SUN FINANCIAL HOLDING COMPANY LIMITED",
+          "previous_shares": 2057000.0,
+          "current_shares": 2361000.0,
+          "change_shares": 304000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2891",
+          "name": "CTBC FINANCIAL HOLDING CO. LTD.",
+          "previous_shares": 1597000.0,
+          "current_shares": 1787000.0,
+          "change_shares": 190000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "5904",
+          "name": "POYA CO LTD ORD TWD10",
+          "previous_shares": 1096000.0,
+          "current_shares": 1208000.0,
+          "change_shares": 112000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "6285",
+          "name": "WNC CORP /TAIWAN",
+          "previous_shares": 234000.0,
+          "current_shares": 331000.0,
+          "change_shares": 97000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2603",
+          "name": "EVERGREEN MARINE CORPORATION",
+          "previous_shares": 348000.0,
+          "current_shares": 378000.0,
+          "change_shares": 30000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2379",
+          "name": "REALTEK SEMICONDUCTOR CORP",
+          "previous_shares": 137000.0,
+          "current_shares": 153000.0,
+          "change_shares": 16000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2360",
+          "name": "CHROMA ATE INC ORD TWD10",
+          "previous_shares": 47800.0,
+          "current_shares": 54800.0,
+          "change_shares": 7000.0
+        },
         {
           "date": "2026-12-08",
           "previous_date": "2026-12-05",
@@ -1409,20 +1578,20 @@
           "date": "2026-11-26",
           "previous_date": "2026-11-25",
           "type": "increased",
-          "code": "1476",
-          "name": "ECLAT TEXTILE CO LTD ORD TWD10",
-          "previous_shares": 252000.0,
-          "current_shares": 264000.0,
+          "code": "2382",
+          "name": "QUANTA COMPUTER INC",
+          "previous_shares": 254000.0,
+          "current_shares": 266000.0,
           "change_shares": 12000.0
         },
         {
           "date": "2026-11-26",
           "previous_date": "2026-11-25",
           "type": "increased",
-          "code": "2382",
-          "name": "QUANTA COMPUTER INC",
-          "previous_shares": 254000.0,
-          "current_shares": 266000.0,
+          "code": "1476",
+          "name": "ECLAT TEXTILE CO LTD ORD TWD10",
+          "previous_shares": 252000.0,
+          "current_shares": 264000.0,
           "change_shares": 12000.0
         },
         {
@@ -1469,20 +1638,20 @@
           "date": "2026-11-26",
           "previous_date": "2026-11-25",
           "type": "increased",
-          "code": "2455",
-          "name": "VISUAL PHOTONICS EPITAXY CO LT ORD TWD10",
-          "previous_shares": 167000.0,
-          "current_shares": 175000.0,
+          "code": "8464",
+          "name": "NIEN MADE ENTERPRISE CO LTD ORD TWD10",
+          "previous_shares": 155000.0,
+          "current_shares": 163000.0,
           "change_shares": 8000.0
         },
         {
           "date": "2026-11-26",
           "previous_date": "2026-11-25",
           "type": "increased",
-          "code": "8464",
-          "name": "NIEN MADE ENTERPRISE CO LTD ORD TWD10",
-          "previous_shares": 155000.0,
-          "current_shares": 163000.0,
+          "code": "2455",
+          "name": "VISUAL PHOTONICS EPITAXY CO LT ORD TWD10",
+          "previous_shares": 167000.0,
+          "current_shares": 175000.0,
           "change_shares": 8000.0
         },
         {
@@ -1619,10 +1788,10 @@
           "date": "2026-11-26",
           "previous_date": "2026-11-25",
           "type": "increased",
-          "code": "3034",
-          "name": "NOVATEK MICROELECTRONICS CORP LTD",
-          "previous_shares": 15000.0,
-          "current_shares": 16000.0,
+          "code": "6223",
+          "name": "MPI CORP ORD TWD10",
+          "previous_shares": 20800.0,
+          "current_shares": 21800.0,
           "change_shares": 1000.0
         },
         {
@@ -1639,10 +1808,10 @@
           "date": "2026-11-26",
           "previous_date": "2026-11-25",
           "type": "increased",
-          "code": "6223",
-          "name": "MPI CORP ORD TWD10",
-          "previous_shares": 20800.0,
-          "current_shares": 21800.0,
+          "code": "3034",
+          "name": "NOVATEK MICROELECTRONICS CORP LTD",
+          "previous_shares": 15000.0,
+          "current_shares": 16000.0,
           "change_shares": 1000.0
         },
         {
@@ -1894,76 +2063,6 @@
           "previous_shares": 14100.0,
           "current_shares": 17500.0,
           "change_shares": 3400.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "increased",
-          "code": "2886",
-          "name": "MEGA FINANCIAL HLDGS CO LTD",
-          "previous_shares": 1049000.0,
-          "current_shares": 1292000.0,
-          "change_shares": 243000.0
-        },
-        {
-          "date": "2026-11-13",
-          "previous_date": "2026-11-12",
-          "type": "decreased",
-          "code": "3037",
-          "name": "UNIMICRON TECHNOLOGY CORPORATION",
-          "previous_shares": 44600.0,
-          "current_shares": 26600.0,
-          "change_shares": -18000.0
-        },
-        {
-          "date": "2026-11-13",
-          "previous_date": "2026-11-12",
-          "type": "increased",
-          "code": "2330",
-          "name": "TAIWAN SEMICONDUCTOR MFG CO. LTD",
-          "previous_shares": 358400.0,
-          "current_shares": 369823.0,
-          "change_shares": 11423.0
-        },
-        {
-          "date": "2026-11-13",
-          "previous_date": "2026-11-12",
-          "type": "decreased",
-          "code": "3008",
-          "name": "LARGAN PRECISION COMPANY LIMITED",
-          "previous_shares": 17500.0,
-          "current_shares": 14500.0,
-          "change_shares": -3000.0
-        },
-        {
-          "date": "2026-11-12",
-          "previous_date": "2026-11-11",
-          "type": "removed",
-          "code": "4991",
-          "name": "GCS HOLDINGS INC.",
-          "previous_shares": 52000.0,
-          "current_shares": 0,
-          "change_shares": -52000.0
-        },
-        {
-          "date": "2026-11-12",
-          "previous_date": "2026-11-11",
-          "type": "decreased",
-          "code": "3037",
-          "name": "UNIMICRON TECHNOLOGY CORPORATION",
-          "previous_shares": 62600.0,
-          "current_shares": 44600.0,
-          "change_shares": -18000.0
-        },
-        {
-          "date": "2026-11-12",
-          "previous_date": "2026-11-11",
-          "type": "increased",
-          "code": "2330",
-          "name": "TAIWAN SEMICONDUCTOR MFG CO. LTD",
-          "previous_shares": 345400.0,
-          "current_shares": 358400.0,
-          "change_shares": 13000.0
         }
       ]
     },
@@ -1972,6 +2071,76 @@
       "name": "主動統一升級50",
       "issuer": "統一投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "2449",
+          "name": "京元電子",
+          "previous_shares": 4000000.0,
+          "current_shares": 3650000.0,
+          "change_shares": -350000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "removed",
+          "code": "2308",
+          "name": "台達電",
+          "previous_shares": 200000.0,
+          "current_shares": 0,
+          "change_shares": -200000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "new",
+          "code": "6271",
+          "name": "同欣電",
+          "previous_shares": 0,
+          "current_shares": 100000.0,
+          "change_shares": 100000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2383",
+          "name": "台光電",
+          "previous_shares": 1460000.0,
+          "current_shares": 1510000.0,
+          "change_shares": 50000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3008",
+          "name": "大立光",
+          "previous_shares": 375000.0,
+          "current_shares": 415000.0,
+          "change_shares": 40000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3661",
+          "name": "世芯-KY",
+          "previous_shares": 255000.0,
+          "current_shares": 285000.0,
+          "change_shares": 30000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3443",
+          "name": "創意",
+          "previous_shares": 820000.0,
+          "current_shares": 845000.0,
+          "change_shares": 25000.0
+        },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
@@ -2006,20 +2175,20 @@
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
           "type": "increased",
-          "code": "2379",
-          "name": "瑞昱",
-          "previous_shares": 100000.0,
-          "current_shares": 170000.0,
+          "code": "3017",
+          "name": "奇鋐",
+          "previous_shares": 2830000.0,
+          "current_shares": 2900000.0,
           "change_shares": 70000.0
         },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
           "type": "increased",
-          "code": "3017",
-          "name": "奇鋐",
-          "previous_shares": 2830000.0,
-          "current_shares": 2900000.0,
+          "code": "2379",
+          "name": "瑞昱",
+          "previous_shares": 100000.0,
+          "current_shares": 170000.0,
           "change_shares": 70000.0
         },
         {
@@ -2056,8 +2225,8 @@
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
           "type": "removed",
-          "code": "3450",
-          "name": "聯鈞",
+          "code": "2481",
+          "name": "強茂",
           "previous_shares": 1000.0,
           "current_shares": 0,
           "change_shares": -1000.0
@@ -2066,8 +2235,8 @@
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
           "type": "removed",
-          "code": "2481",
-          "name": "強茂",
+          "code": "3450",
+          "name": "聯鈞",
           "previous_shares": 1000.0,
           "current_shares": 0,
           "change_shares": -1000.0
@@ -2216,16 +2385,6 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "increased",
-          "code": "2330",
-          "name": "台積電",
-          "previous_shares": 8750000.0,
-          "current_shares": 8850000.0,
-          "change_shares": 100000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "increased",
           "code": "3037",
           "name": "欣興",
           "previous_shares": 7200000.0,
@@ -2240,6 +2399,16 @@
           "name": "致茂",
           "previous_shares": 120000.0,
           "current_shares": 220000.0,
+          "change_shares": 100000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "increased",
+          "code": "2330",
+          "name": "台積電",
+          "previous_shares": 8750000.0,
+          "current_shares": 8850000.0,
           "change_shares": 100000.0
         },
         {
@@ -2305,22 +2474,22 @@
         {
           "date": "2026-12-02",
           "previous_date": "2026-12-01",
-          "type": "decreased",
-          "code": "3450",
-          "name": "聯鈞",
-          "previous_shares": 820000.0,
-          "current_shares": 620000.0,
-          "change_shares": -200000.0
-        },
-        {
-          "date": "2026-12-02",
-          "previous_date": "2026-12-01",
           "type": "increased",
           "code": "1560",
           "name": "中砂",
           "previous_shares": 800000.0,
           "current_shares": 1000000.0,
           "change_shares": 200000.0
+        },
+        {
+          "date": "2026-12-02",
+          "previous_date": "2026-12-01",
+          "type": "decreased",
+          "code": "3450",
+          "name": "聯鈞",
+          "previous_shares": 820000.0,
+          "current_shares": 620000.0,
+          "change_shares": -200000.0
         },
         {
           "date": "2026-12-02",
@@ -2636,20 +2805,20 @@
           "date": "2026-11-24",
           "previous_date": "2026-11-21",
           "type": "decreased",
-          "code": "2059",
-          "name": "川湖",
-          "previous_shares": 100000.0,
-          "current_shares": 75000.0,
+          "code": "6442",
+          "name": "光聖",
+          "previous_shares": 255000.0,
+          "current_shares": 230000.0,
           "change_shares": -25000.0
         },
         {
           "date": "2026-11-24",
           "previous_date": "2026-11-21",
           "type": "decreased",
-          "code": "6442",
-          "name": "光聖",
-          "previous_shares": 255000.0,
-          "current_shares": 230000.0,
+          "code": "2059",
+          "name": "川湖",
+          "previous_shares": 100000.0,
+          "current_shares": 75000.0,
           "change_shares": -25000.0
         },
         {
@@ -2701,76 +2870,6 @@
           "previous_shares": 500000.0,
           "current_shares": 0,
           "change_shares": -500000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "increased",
-          "code": "3711",
-          "name": "日月光投控",
-          "previous_shares": 2850000.0,
-          "current_shares": 3300000.0,
-          "change_shares": 450000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "removed",
-          "code": "3211",
-          "name": "順達",
-          "previous_shares": 350000.0,
-          "current_shares": 0,
-          "change_shares": -350000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "new",
-          "code": "2379",
-          "name": "瑞昱",
-          "previous_shares": 0,
-          "current_shares": 100000.0,
-          "change_shares": 100000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "decreased",
-          "code": "2481",
-          "name": "強茂",
-          "previous_shares": 350000.0,
-          "current_shares": 280000.0,
-          "change_shares": -70000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "increased",
-          "code": "3661",
-          "name": "世芯-KY",
-          "previous_shares": 50000.0,
-          "current_shares": 71000.0,
-          "change_shares": 21000.0
-        },
-        {
-          "date": "2026-11-18",
-          "previous_date": "2026-11-17",
-          "type": "increased",
-          "code": "2882",
-          "name": "國泰金",
-          "previous_shares": 6000000.0,
-          "current_shares": 6800000.0,
-          "change_shares": 800000.0
-        },
-        {
-          "date": "2026-11-18",
-          "previous_date": "2026-11-17",
-          "type": "decreased",
-          "code": "3211",
-          "name": "順達",
-          "previous_shares": 1030000.0,
-          "current_shares": 350000.0,
-          "change_shares": -680000.0
         }
       ]
     },
@@ -2982,22 +3081,22 @@
         {
           "date": "2026-11-24",
           "previous_date": "2026-11-21",
-          "type": "increased",
-          "code": "2330",
-          "name": "台積電",
-          "previous_shares": 589000.0,
-          "current_shares": 669000.0,
-          "change_shares": 80000.0
-        },
-        {
-          "date": "2026-11-24",
-          "previous_date": "2026-11-21",
           "type": "decreased",
           "code": "6223",
           "name": "旺矽",
           "previous_shares": 323000.0,
           "current_shares": 243000.0,
           "change_shares": -80000.0
+        },
+        {
+          "date": "2026-11-24",
+          "previous_date": "2026-11-21",
+          "type": "increased",
+          "code": "2330",
+          "name": "台積電",
+          "previous_shares": 589000.0,
+          "current_shares": 669000.0,
+          "change_shares": 80000.0
         },
         {
           "date": "2026-11-24",
@@ -3023,8 +3122,8 @@
           "date": "2026-11-24",
           "previous_date": "2026-11-21",
           "type": "removed",
-          "code": "3605",
-          "name": "宏致",
+          "code": "6278",
+          "name": "台表科",
           "previous_shares": 10000.0,
           "current_shares": 0,
           "change_shares": -10000.0
@@ -3033,8 +3132,8 @@
           "date": "2026-11-24",
           "previous_date": "2026-11-21",
           "type": "removed",
-          "code": "6278",
-          "name": "台表科",
+          "code": "3605",
+          "name": "宏致",
           "previous_shares": 10000.0,
           "current_shares": 0,
           "change_shares": -10000.0
@@ -3353,20 +3452,20 @@
           "date": "2026-10-07",
           "previous_date": "2026-10-06",
           "type": "decreased",
-          "code": "3443",
-          "name": "創意",
-          "previous_shares": 213000.0,
-          "current_shares": 183000.0,
+          "code": "6805",
+          "name": "富世達",
+          "previous_shares": 371000.0,
+          "current_shares": 341000.0,
           "change_shares": -30000.0
         },
         {
           "date": "2026-10-07",
           "previous_date": "2026-10-06",
           "type": "decreased",
-          "code": "6805",
-          "name": "富世達",
-          "previous_shares": 371000.0,
-          "current_shares": 341000.0,
+          "code": "3443",
+          "name": "創意",
+          "previous_shares": 213000.0,
+          "current_shares": 183000.0,
           "change_shares": -30000.0
         },
         {
@@ -3600,20 +3699,20 @@
           "date": "2026-11-04",
           "previous_date": "2026-11-03",
           "type": "increased",
-          "code": "2881",
-          "name": "富邦金融控股",
-          "previous_shares": 3200000.0,
-          "current_shares": 6200000.0,
+          "code": "2884",
+          "name": "玉山金融控股",
+          "previous_shares": 6000000.0,
+          "current_shares": 9000000.0,
           "change_shares": 3000000.0
         },
         {
           "date": "2026-11-04",
           "previous_date": "2026-11-03",
           "type": "increased",
-          "code": "2884",
-          "name": "玉山金融控股",
-          "previous_shares": 6000000.0,
-          "current_shares": 9000000.0,
+          "code": "2881",
+          "name": "富邦金融控股",
+          "previous_shares": 3200000.0,
+          "current_shares": 6200000.0,
           "change_shares": 3000000.0
         },
         {
@@ -3990,6 +4089,16 @@
           "date": "2026-10-31",
           "previous_date": "2026-10-30",
           "type": "increased",
+          "code": "6274",
+          "name": "台燿科技",
+          "previous_shares": 1028000.0,
+          "current_shares": 1828000.0,
+          "change_shares": 800000.0
+        },
+        {
+          "date": "2026-10-31",
+          "previous_date": "2026-10-30",
+          "type": "increased",
           "code": "1303",
           "name": "南亞塑膠工業",
           "previous_shares": 9695000.0,
@@ -4004,16 +4113,6 @@
           "name": "穩懋半導體",
           "previous_shares": 216000.0,
           "current_shares": 1016000.0,
-          "change_shares": 800000.0
-        },
-        {
-          "date": "2026-10-31",
-          "previous_date": "2026-10-30",
-          "type": "increased",
-          "code": "6274",
-          "name": "台燿科技",
-          "previous_shares": 1028000.0,
-          "current_shares": 1828000.0,
           "change_shares": 800000.0
         },
         {
@@ -4050,16 +4149,6 @@
           "date": "2026-10-31",
           "previous_date": "2026-10-30",
           "type": "increased",
-          "code": "3167",
-          "name": "大量科技",
-          "previous_shares": 650000.0,
-          "current_shares": 950000.0,
-          "change_shares": 300000.0
-        },
-        {
-          "date": "2026-10-31",
-          "previous_date": "2026-10-30",
-          "type": "increased",
           "code": "2368",
           "name": "金像電子",
           "previous_shares": 2538000.0,
@@ -4080,11 +4169,11 @@
           "date": "2026-10-31",
           "previous_date": "2026-10-30",
           "type": "increased",
-          "code": "4958",
-          "name": "臻鼎科技控股",
-          "previous_shares": 2697000.0,
-          "current_shares": 2977000.0,
-          "change_shares": 280000.0
+          "code": "3167",
+          "name": "大量科技",
+          "previous_shares": 650000.0,
+          "current_shares": 950000.0,
+          "change_shares": 300000.0
         },
         {
           "date": "2026-10-31",
@@ -4094,6 +4183,16 @@
           "name": "嘉基科技",
           "previous_shares": 2025000.0,
           "current_shares": 2305000.0,
+          "change_shares": 280000.0
+        },
+        {
+          "date": "2026-10-31",
+          "previous_date": "2026-10-30",
+          "type": "increased",
+          "code": "4958",
+          "name": "臻鼎科技控股",
+          "previous_shares": 2697000.0,
+          "current_shares": 2977000.0,
           "change_shares": 280000.0
         },
         {
@@ -4330,20 +4429,20 @@
           "date": "2026-10-30",
           "previous_date": "2026-10-29",
           "type": "increased",
-          "code": "3653",
-          "name": "健策精密工業",
-          "previous_shares": 805000.0,
-          "current_shares": 865000.0,
+          "code": "2383",
+          "name": "台光電子材料",
+          "previous_shares": 1500000.0,
+          "current_shares": 1560000.0,
           "change_shares": 60000.0
         },
         {
           "date": "2026-10-30",
           "previous_date": "2026-10-29",
           "type": "increased",
-          "code": "2383",
-          "name": "台光電子材料",
-          "previous_shares": 1500000.0,
-          "current_shares": 1560000.0,
+          "code": "3653",
+          "name": "健策精密工業",
+          "previous_shares": 805000.0,
+          "current_shares": 865000.0,
           "change_shares": 60000.0
         },
         {
@@ -4393,6 +4492,16 @@
       "name": "主動凱基台灣",
       "issuer": "凱基投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2345",
+          "name": "智邦",
+          "previous_shares": 325000.0,
+          "current_shares": 382000.0,
+          "change_shares": 57000.0
+        },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
@@ -4887,20 +4996,20 @@
           "date": "2026-11-20",
           "previous_date": "2026-11-19",
           "type": "increased",
-          "code": "2454",
-          "name": "聯發科",
-          "previous_shares": 321000.0,
-          "current_shares": 334000.0,
+          "code": "3017",
+          "name": "奇鋐",
+          "previous_shares": 384000.0,
+          "current_shares": 397000.0,
           "change_shares": 13000.0
         },
         {
           "date": "2026-11-20",
           "previous_date": "2026-11-19",
           "type": "increased",
-          "code": "3017",
-          "name": "奇鋐",
-          "previous_shares": 384000.0,
-          "current_shares": 397000.0,
+          "code": "2454",
+          "name": "聯發科",
+          "previous_shares": 321000.0,
+          "current_shares": 334000.0,
           "change_shares": 13000.0
         },
         {
@@ -5182,16 +5291,6 @@
           "previous_shares": 2045000.0,
           "current_shares": 2245000.0,
           "change_shares": 200000.0
-        },
-        {
-          "date": "2026-11-03",
-          "previous_date": "2026-10-31",
-          "type": "increased",
-          "code": "3711",
-          "name": "日月光投控",
-          "previous_shares": 976000.0,
-          "current_shares": 1066000.0,
-          "change_shares": 90000.0
         }
       ]
     },
@@ -5200,6 +5299,56 @@
       "name": "主動第一金優股息",
       "issuer": "第一金投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "6274",
+          "name": "台燿",
+          "previous_shares": 31000.0,
+          "current_shares": 15000.0,
+          "change_shares": -16000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2395",
+          "name": "研華",
+          "previous_shares": 34000.0,
+          "current_shares": 41000.0,
+          "change_shares": 7000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3081",
+          "name": "聯亞",
+          "previous_shares": 3000.0,
+          "current_shares": 6000.0,
+          "change_shares": 3000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "6510",
+          "name": "精測",
+          "previous_shares": 4000.0,
+          "current_shares": 2000.0,
+          "change_shares": -2000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3105",
+          "name": "穩懋",
+          "previous_shares": 16000.0,
+          "current_shares": 17000.0,
+          "change_shares": 1000.0
+        },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
@@ -5383,21 +5532,21 @@
         {
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
-          "type": "new",
-          "code": "3167",
-          "name": "大量",
-          "previous_shares": 0,
-          "current_shares": 7000.0,
-          "change_shares": 7000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
           "type": "increased",
           "code": "2308",
           "name": "台達電",
           "previous_shares": 10000.0,
           "current_shares": 17000.0,
+          "change_shares": 7000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "new",
+          "code": "3167",
+          "name": "大量",
+          "previous_shares": 0,
+          "current_shares": 7000.0,
           "change_shares": 7000.0
         },
         {
@@ -5424,20 +5573,20 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "2330",
-          "name": "台積電",
-          "previous_shares": 34500.0,
-          "current_shares": 33500.0,
+          "code": "2382",
+          "name": "廣達",
+          "previous_shares": 50000.0,
+          "current_shares": 49000.0,
           "change_shares": -1000.0
         },
         {
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "2382",
-          "name": "廣達",
-          "previous_shares": 50000.0,
-          "current_shares": 49000.0,
+          "code": "2330",
+          "name": "台積電",
+          "previous_shares": 34500.0,
+          "current_shares": 33500.0,
           "change_shares": -1000.0
         },
         {
@@ -5584,20 +5733,20 @@
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "increased",
-          "code": "2345",
-          "name": "智邦",
-          "previous_shares": 15000.0,
-          "current_shares": 18000.0,
+          "code": "6669",
+          "name": "緯穎",
+          "previous_shares": 8000.0,
+          "current_shares": 11000.0,
           "change_shares": 3000.0
         },
         {
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "increased",
-          "code": "6669",
-          "name": "緯穎",
-          "previous_shares": 8000.0,
-          "current_shares": 11000.0,
+          "code": "2345",
+          "name": "智邦",
+          "previous_shares": 15000.0,
+          "current_shares": 18000.0,
           "change_shares": 3000.0
         },
         {
@@ -5903,21 +6052,21 @@
         {
           "date": "2026-11-19",
           "previous_date": "2026-11-18",
-          "type": "increased",
-          "code": "3017",
-          "name": "奇鋐",
-          "previous_shares": 16900.0,
-          "current_shares": 20900.0,
-          "change_shares": 4000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
           "type": "new",
           "code": "6223",
           "name": "旺矽",
           "previous_shares": 0,
           "current_shares": 4000.0,
+          "change_shares": 4000.0
+        },
+        {
+          "date": "2026-11-19",
+          "previous_date": "2026-11-18",
+          "type": "increased",
+          "code": "3017",
+          "name": "奇鋐",
+          "previous_shares": 16900.0,
+          "current_shares": 20900.0,
           "change_shares": 4000.0
         },
         {
@@ -5949,56 +6098,6 @@
           "previous_shares": 390000.0,
           "current_shares": 490000.0,
           "change_shares": 100000.0
-        },
-        {
-          "date": "2026-11-18",
-          "previous_date": "2026-11-17",
-          "type": "removed",
-          "code": "2449",
-          "name": "京元電子",
-          "previous_shares": 47000.0,
-          "current_shares": 0,
-          "change_shares": -47000.0
-        },
-        {
-          "date": "2026-11-18",
-          "previous_date": "2026-11-17",
-          "type": "removed",
-          "code": "3711",
-          "name": "日月光投控",
-          "previous_shares": 40999.0,
-          "current_shares": 0,
-          "change_shares": -40999.0
-        },
-        {
-          "date": "2026-11-18",
-          "previous_date": "2026-11-17",
-          "type": "removed",
-          "code": "8021",
-          "name": "尖點",
-          "previous_shares": 20000.0,
-          "current_shares": 0,
-          "change_shares": -20000.0
-        },
-        {
-          "date": "2026-11-18",
-          "previous_date": "2026-11-17",
-          "type": "removed",
-          "code": "2059",
-          "name": "川湖",
-          "previous_shares": 1399.0,
-          "current_shares": 0,
-          "change_shares": -1399.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "removed",
-          "code": "2344",
-          "name": "華邦電",
-          "previous_shares": 40000.0,
-          "current_shares": 0,
-          "change_shares": -40000.0
         }
       ]
     },
@@ -6007,6 +6106,46 @@
       "name": "主動永豐科技趨勢",
       "issuer": "永豐投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "1303",
+          "name": "南亞",
+          "previous_shares": 300000.0,
+          "current_shares": 360000.0,
+          "change_shares": 60000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3105",
+          "name": "穩懋",
+          "previous_shares": 150000.0,
+          "current_shares": 180000.0,
+          "change_shares": 30000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "2383",
+          "name": "台光電",
+          "previous_shares": 40000.0,
+          "current_shares": 30000.0,
+          "change_shares": -10000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3529",
+          "name": "力旺",
+          "previous_shares": 40000.0,
+          "current_shares": 50000.0,
+          "change_shares": 10000.0
+        },
         {
           "date": "2026-12-08",
           "previous_date": "2026-12-05",
@@ -6671,8 +6810,8 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "increased",
-          "code": "2486",
-          "name": "一詮",
+          "code": "2408",
+          "name": "南亞科",
           "previous_shares": 100000.0,
           "current_shares": 111000.0,
           "change_shares": 11000.0
@@ -6691,8 +6830,8 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "increased",
-          "code": "2408",
-          "name": "南亞科",
+          "code": "2486",
+          "name": "一詮",
           "previous_shares": 100000.0,
           "current_shares": 111000.0,
           "change_shares": 11000.0
@@ -6711,8 +6850,8 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "increased",
-          "code": "8996",
-          "name": "高力",
+          "code": "3711",
+          "name": "日月光投控",
           "previous_shares": 60000.0,
           "current_shares": 67000.0,
           "change_shares": 7000.0
@@ -6731,8 +6870,8 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "increased",
-          "code": "3711",
-          "name": "日月光投控",
+          "code": "8996",
+          "name": "高力",
           "previous_shares": 60000.0,
           "current_shares": 67000.0,
           "change_shares": 7000.0
@@ -6766,46 +6905,6 @@
           "previous_shares": 45000.0,
           "current_shares": 50000.0,
           "change_shares": 5000.0
-        },
-        {
-          "date": "2026-10-17",
-          "previous_date": "2026-10-16",
-          "type": "increased",
-          "code": "2330",
-          "name": "台積電",
-          "previous_shares": 45000.0,
-          "current_shares": 50000.0,
-          "change_shares": 5000.0
-        },
-        {
-          "date": "2026-10-17",
-          "previous_date": "2026-10-16",
-          "type": "increased",
-          "code": "8046",
-          "name": "南電",
-          "previous_shares": 36000.0,
-          "current_shares": 40000.0,
-          "change_shares": 4000.0
-        },
-        {
-          "date": "2026-10-17",
-          "previous_date": "2026-10-16",
-          "type": "increased",
-          "code": "3665",
-          "name": "貿聯-KY",
-          "previous_shares": 35000.0,
-          "current_shares": 39000.0,
-          "change_shares": 4000.0
-        },
-        {
-          "date": "2026-10-17",
-          "previous_date": "2026-10-16",
-          "type": "increased",
-          "code": "3529",
-          "name": "力旺",
-          "previous_shares": 30000.0,
-          "current_shares": 33000.0,
-          "change_shares": 3000.0
         }
       ]
     },
@@ -7622,6 +7721,36 @@
       "issuer": "統一投信",
       "events": [
         {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "2454",
+          "name": "聯發科",
+          "previous_shares": 6576000.0,
+          "current_shares": 6012000.0,
+          "change_shares": -564000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2345",
+          "name": "智邦",
+          "previous_shares": 8056000.0,
+          "current_shares": 8363000.0,
+          "change_shares": 307000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3443",
+          "name": "創意",
+          "previous_shares": 1177000.0,
+          "current_shares": 1224000.0,
+          "change_shares": 47000.0
+        },
+        {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
           "type": "decreased",
@@ -8154,22 +8283,22 @@
         {
           "date": "2026-11-27",
           "previous_date": "2026-11-26",
-          "type": "increased",
-          "code": "3008",
-          "name": "大立光",
-          "previous_shares": 1000.0,
-          "current_shares": 2000.0,
-          "change_shares": 1000.0
-        },
-        {
-          "date": "2026-11-27",
-          "previous_date": "2026-11-26",
           "type": "removed",
           "code": "8150",
           "name": "南茂",
           "previous_shares": 1000.0,
           "current_shares": 0,
           "change_shares": -1000.0
+        },
+        {
+          "date": "2026-11-27",
+          "previous_date": "2026-11-26",
+          "type": "increased",
+          "code": "3008",
+          "name": "大立光",
+          "previous_shares": 1000.0,
+          "current_shares": 2000.0,
+          "change_shares": 1000.0
         },
         {
           "date": "2026-11-26",
@@ -8390,36 +8519,6 @@
           "previous_shares": 238900.0,
           "current_shares": 206900.0,
           "change_shares": -32000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "increased",
-          "code": "3711",
-          "name": "日月光投控",
-          "previous_shares": 17522000.0,
-          "current_shares": 17940000.0,
-          "change_shares": 418000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "increased",
-          "code": "3665",
-          "name": "貿聯-KY",
-          "previous_shares": 3067848.0,
-          "current_shares": 3223848.0,
-          "change_shares": 156000.0
-        },
-        {
-          "date": "2026-11-19",
-          "previous_date": "2026-11-18",
-          "type": "increased",
-          "code": "3017",
-          "name": "奇鋐",
-          "previous_shares": 6965000.0,
-          "current_shares": 7078000.0,
-          "change_shares": 113000.0
         }
       ]
     },
@@ -8428,6 +8527,56 @@
       "name": "主動群益台灣強棒",
       "issuer": "群益投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "2316",
+          "name": "楠梓電",
+          "previous_shares": 1032000.0,
+          "current_shares": 2206000.0,
+          "change_shares": 1174000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "6531",
+          "name": "愛普*",
+          "previous_shares": 4637000.0,
+          "current_shares": 4144000.0,
+          "change_shares": -493000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "6691",
+          "name": "洋基工程",
+          "previous_shares": 680000.0,
+          "current_shares": 1001000.0,
+          "change_shares": 321000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "5536",
+          "name": "聖暉*",
+          "previous_shares": 560000.0,
+          "current_shares": 630000.0,
+          "change_shares": 70000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "7722",
+          "name": "LINEPAY",
+          "previous_shares": 101000.0,
+          "current_shares": 106000.0,
+          "change_shares": 5000.0
+        },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
@@ -9011,22 +9160,22 @@
         {
           "date": "2026-11-21",
           "previous_date": "2026-11-20",
-          "type": "increased",
-          "code": "6213",
-          "name": "聯茂",
-          "previous_shares": 1383000.0,
-          "current_shares": 1453000.0,
-          "change_shares": 70000.0
-        },
-        {
-          "date": "2026-11-21",
-          "previous_date": "2026-11-20",
           "type": "decreased",
           "code": "2395",
           "name": "研華",
           "previous_shares": 989000.0,
           "current_shares": 919000.0,
           "change_shares": -70000.0
+        },
+        {
+          "date": "2026-11-21",
+          "previous_date": "2026-11-20",
+          "type": "increased",
+          "code": "6213",
+          "name": "聯茂",
+          "previous_shares": 1383000.0,
+          "current_shares": 1453000.0,
+          "change_shares": 70000.0
         },
         {
           "date": "2026-11-21",
@@ -9071,22 +9220,22 @@
         {
           "date": "2026-11-21",
           "previous_date": "2026-11-20",
-          "type": "decreased",
-          "code": "5274",
-          "name": "信驊",
-          "previous_shares": 32900.0,
-          "current_shares": 1900.0,
-          "change_shares": -31000.0
-        },
-        {
-          "date": "2026-11-21",
-          "previous_date": "2026-11-20",
           "type": "increased",
           "code": "2383",
           "name": "台光電",
           "previous_shares": 338000.0,
           "current_shares": 369000.0,
           "change_shares": 31000.0
+        },
+        {
+          "date": "2026-11-21",
+          "previous_date": "2026-11-20",
+          "type": "decreased",
+          "code": "5274",
+          "name": "信驊",
+          "previous_shares": 32900.0,
+          "current_shares": 1900.0,
+          "change_shares": -31000.0
         },
         {
           "date": "2026-11-21",
@@ -9177,56 +9326,6 @@
           "previous_shares": 0,
           "current_shares": 4446000.0,
           "change_shares": 4446000.0
-        },
-        {
-          "date": "2026-11-20",
-          "previous_date": "2026-11-19",
-          "type": "decreased",
-          "code": "5425",
-          "name": "台半",
-          "previous_shares": 6618000.0,
-          "current_shares": 2648000.0,
-          "change_shares": -3970000.0
-        },
-        {
-          "date": "2026-11-20",
-          "previous_date": "2026-11-19",
-          "type": "new",
-          "code": "3702",
-          "name": "大聯大",
-          "previous_shares": 0,
-          "current_shares": 3930000.0,
-          "change_shares": 3930000.0
-        },
-        {
-          "date": "2026-11-20",
-          "previous_date": "2026-11-19",
-          "type": "decreased",
-          "code": "2303",
-          "name": "聯電",
-          "previous_shares": 5575000.0,
-          "current_shares": 2229000.0,
-          "change_shares": -3346000.0
-        },
-        {
-          "date": "2026-11-20",
-          "previous_date": "2026-11-19",
-          "type": "new",
-          "code": "2441",
-          "name": "超豐",
-          "previous_shares": 0,
-          "current_shares": 3290000.0,
-          "change_shares": 3290000.0
-        },
-        {
-          "date": "2026-11-20",
-          "previous_date": "2026-11-19",
-          "type": "decreased",
-          "code": "3045",
-          "name": "台灣大",
-          "previous_shares": 2856000.0,
-          "current_shares": 95000.0,
-          "change_shares": -2761000.0
         }
       ]
     },
@@ -9439,8 +9538,8 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "increased",
-          "code": "3443",
-          "name": "創意電子",
+          "code": "5903",
+          "name": "全家商店",
           "previous_shares": 48000.0,
           "current_shares": 50000.0,
           "change_shares": 2000.0
@@ -9449,8 +9548,8 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "increased",
-          "code": "5903",
-          "name": "全家商店",
+          "code": "3443",
+          "name": "創意電子",
           "previous_shares": 48000.0,
           "current_shares": 50000.0,
           "change_shares": 2000.0
@@ -10850,6 +10949,16 @@
       "issuer": "台新投信",
       "events": [
         {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "removed",
+          "code": "6515",
+          "name": "穎崴",
+          "previous_shares": 12000.0,
+          "current_shares": 0,
+          "change_shares": -12000.0
+        },
+        {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
           "type": "removed",
@@ -10942,21 +11051,21 @@
         {
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
-          "type": "new",
-          "code": "2059",
-          "name": "川湖",
-          "previous_shares": 0,
-          "current_shares": 4000.0,
-          "change_shares": 4000.0
-        },
-        {
-          "date": "2026-12-01",
-          "previous_date": "2026-11-28",
           "type": "increased",
           "code": "6223",
           "name": "旺矽",
           "previous_shares": 17000.0,
           "current_shares": 21000.0,
+          "change_shares": 4000.0
+        },
+        {
+          "date": "2026-12-01",
+          "previous_date": "2026-11-28",
+          "type": "new",
+          "code": "2059",
+          "name": "川湖",
+          "previous_shares": 0,
+          "current_shares": 4000.0,
           "change_shares": 4000.0
         },
         {
@@ -11527,14 +11636,64 @@
       "issuer": "復華投信",
       "events": [
         {
-          "date": "2026-12-09",
-          "previous_date": "2026-12-08",
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "2408",
+          "name": "南亞科技",
+          "previous_shares": 350000.0,
+          "current_shares": 1000.0,
+          "change_shares": -349000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "removed",
+          "code": "3026",
+          "name": "禾伸堂企",
+          "previous_shares": 280000.0,
+          "current_shares": 0,
+          "change_shares": -280000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
           "type": "increased",
-          "code": "3529",
-          "name": "力旺電子",
+          "code": "2345",
+          "name": "智邦科技",
+          "previous_shares": 870000.0,
+          "current_shares": 1150000.0,
+          "change_shares": 280000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "3665",
+          "name": "貿聯-KY",
+          "previous_shares": 580000.0,
+          "current_shares": 380000.0,
+          "change_shares": -200000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "8299",
+          "name": "群聯電子",
           "previous_shares": 70000.0,
-          "current_shares": 300000.0,
-          "change_shares": 230000.0
+          "current_shares": 1000.0,
+          "change_shares": -69000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "new",
+          "code": "6446",
+          "name": "藥華醫藥",
+          "previous_shares": 0,
+          "current_shares": 1000.0,
+          "change_shares": 1000.0
         },
         {
           "date": "2026-12-09",
@@ -11545,6 +11704,16 @@
           "previous_shares": 810000.0,
           "current_shares": 580000.0,
           "change_shares": -230000.0
+        },
+        {
+          "date": "2026-12-09",
+          "previous_date": "2026-12-08",
+          "type": "increased",
+          "code": "3529",
+          "name": "力旺電子",
+          "previous_shares": 70000.0,
+          "current_shares": 300000.0,
+          "change_shares": 230000.0
         },
         {
           "date": "2026-12-09",
@@ -11610,6 +11779,16 @@
           "date": "2026-12-08",
           "previous_date": "2026-12-05",
           "type": "decreased",
+          "code": "2382",
+          "name": "廣達電腦",
+          "previous_shares": 550000.0,
+          "current_shares": 450000.0,
+          "change_shares": -100000.0
+        },
+        {
+          "date": "2026-12-08",
+          "previous_date": "2026-12-05",
+          "type": "decreased",
           "code": "2330",
           "name": "台灣積體",
           "previous_shares": 4200000.0,
@@ -11620,11 +11799,11 @@
           "date": "2026-12-08",
           "previous_date": "2026-12-05",
           "type": "decreased",
-          "code": "2382",
-          "name": "廣達電腦",
-          "previous_shares": 550000.0,
-          "current_shares": 450000.0,
-          "change_shares": -100000.0
+          "code": "2408",
+          "name": "南亞科技",
+          "previous_shares": 430000.0,
+          "current_shares": 350000.0,
+          "change_shares": -80000.0
         },
         {
           "date": "2026-12-08",
@@ -11634,16 +11813,6 @@
           "name": "富世達股",
           "previous_shares": 80000.0,
           "current_shares": 0,
-          "change_shares": -80000.0
-        },
-        {
-          "date": "2026-12-08",
-          "previous_date": "2026-12-05",
-          "type": "decreased",
-          "code": "2408",
-          "name": "南亞科技",
-          "previous_shares": 430000.0,
-          "current_shares": 350000.0,
           "change_shares": -80000.0
         },
         {
@@ -11690,8 +11859,8 @@
           "date": "2026-12-08",
           "previous_date": "2026-12-05",
           "type": "new",
-          "code": "4904",
-          "name": "遠傳電信",
+          "code": "3045",
+          "name": "台灣大哥",
           "previous_shares": 0,
           "current_shares": 1000.0,
           "change_shares": 1000.0
@@ -11700,8 +11869,8 @@
           "date": "2026-12-08",
           "previous_date": "2026-12-05",
           "type": "new",
-          "code": "3045",
-          "name": "台灣大哥",
+          "code": "4904",
+          "name": "遠傳電信",
           "previous_shares": 0,
           "current_shares": 1000.0,
           "change_shares": 1000.0
@@ -12120,46 +12289,6 @@
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "decreased",
-          "code": "2880",
-          "name": "華南金融",
-          "previous_shares": 9090.0,
-          "current_shares": 8090.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-01",
-          "previous_date": "2026-11-28",
-          "type": "decreased",
-          "code": "3008",
-          "name": "大立光電",
-          "previous_shares": 31000.0,
-          "current_shares": 30000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-01",
-          "previous_date": "2026-11-28",
-          "type": "decreased",
-          "code": "2890",
-          "name": "永豐金融",
-          "previous_shares": 9311.0,
-          "current_shares": 8311.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-01",
-          "previous_date": "2026-11-28",
-          "type": "decreased",
-          "code": "2883",
-          "name": "凱基金融",
-          "previous_shares": 9000.0,
-          "current_shares": 8000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-01",
-          "previous_date": "2026-11-28",
-          "type": "decreased",
           "code": "2884",
           "name": "玉山金融",
           "previous_shares": 9000.0,
@@ -12170,20 +12299,10 @@
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "decreased",
-          "code": "5347",
-          "name": "世界先進",
-          "previous_shares": 9000.0,
-          "current_shares": 8000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-01",
-          "previous_date": "2026-11-28",
-          "type": "decreased",
-          "code": "2887",
-          "name": "台新新光",
-          "previous_shares": 9000.0,
-          "current_shares": 8000.0,
+          "code": "2880",
+          "name": "華南金融",
+          "previous_shares": 9090.0,
+          "current_shares": 8090.0,
           "change_shares": -1000.0
         },
         {
@@ -12210,6 +12329,26 @@
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "decreased",
+          "code": "2890",
+          "name": "永豐金融",
+          "previous_shares": 9311.0,
+          "current_shares": 8311.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-01",
+          "previous_date": "2026-11-28",
+          "type": "decreased",
+          "code": "3008",
+          "name": "大立光電",
+          "previous_shares": 31000.0,
+          "current_shares": 30000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-01",
+          "previous_date": "2026-11-28",
+          "type": "decreased",
           "code": "2892",
           "name": "第一金融",
           "previous_shares": 9000.0,
@@ -12220,8 +12359,38 @@
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "decreased",
+          "code": "2883",
+          "name": "凱基金融",
+          "previous_shares": 9000.0,
+          "current_shares": 8000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-01",
+          "previous_date": "2026-11-28",
+          "type": "decreased",
           "code": "6505",
           "name": "台塑石化",
+          "previous_shares": 9000.0,
+          "current_shares": 8000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-01",
+          "previous_date": "2026-11-28",
+          "type": "decreased",
+          "code": "2887",
+          "name": "台新新光",
+          "previous_shares": 9000.0,
+          "current_shares": 8000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-01",
+          "previous_date": "2026-11-28",
+          "type": "decreased",
+          "code": "5347",
+          "name": "世界先進",
           "previous_shares": 9000.0,
           "current_shares": 8000.0,
           "change_shares": -1000.0
@@ -12239,16 +12408,6 @@
         {
           "date": "2026-11-28",
           "previous_date": "2026-11-27",
-          "type": "decreased",
-          "code": "3026",
-          "name": "禾伸堂企",
-          "previous_shares": 2700000.0,
-          "current_shares": 2200000.0,
-          "change_shares": -500000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
           "type": "new",
           "code": "1477",
           "name": "聚陽實業",
@@ -12259,72 +12418,22 @@
         {
           "date": "2026-11-28",
           "previous_date": "2026-11-27",
+          "type": "decreased",
+          "code": "3026",
+          "name": "禾伸堂企",
+          "previous_shares": 2700000.0,
+          "current_shares": 2200000.0,
+          "change_shares": -500000.0
+        },
+        {
+          "date": "2026-11-28",
+          "previous_date": "2026-11-27",
           "type": "removed",
           "code": "2327",
           "name": "國巨股份",
           "previous_shares": 300000.0,
           "current_shares": 0,
           "change_shares": -300000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
-          "type": "new",
-          "code": "2404",
-          "name": "漢唐集成",
-          "previous_shares": 0,
-          "current_shares": 150000.0,
-          "change_shares": 150000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
-          "type": "increased",
-          "code": "3665",
-          "name": "貿聯-KY",
-          "previous_shares": 676000.0,
-          "current_shares": 810000.0,
-          "change_shares": 134000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
-          "type": "increased",
-          "code": "2368",
-          "name": "金像電子",
-          "previous_shares": 1350000.0,
-          "current_shares": 1450000.0,
-          "change_shares": 100000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
-          "type": "removed",
-          "code": "7769",
-          "name": "鴻勁精密",
-          "previous_shares": 40000.0,
-          "current_shares": 0,
-          "change_shares": -40000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
-          "type": "removed",
-          "code": "3443",
-          "name": "創意電子",
-          "previous_shares": 30000.0,
-          "current_shares": 0,
-          "change_shares": -30000.0
-        },
-        {
-          "date": "2026-11-28",
-          "previous_date": "2026-11-27",
-          "type": "increased",
-          "code": "5274",
-          "name": "信驊科技",
-          "previous_shares": 140500.0,
-          "current_shares": 155500.0,
-          "change_shares": 15000.0
         }
       ]
     },
@@ -12406,22 +12515,22 @@
         {
           "date": "2026-12-02",
           "previous_date": "2026-12-01",
-          "type": "increased",
-          "code": "3264",
-          "name": "欣銓",
-          "previous_shares": 57000.0,
-          "current_shares": 2057000.0,
-          "change_shares": 2000000.0
-        },
-        {
-          "date": "2026-12-02",
-          "previous_date": "2026-12-01",
           "type": "decreased",
           "code": "3231",
           "name": "緯創",
           "previous_shares": 4454000.0,
           "current_shares": 2454000.0,
           "change_shares": -2000000.0
+        },
+        {
+          "date": "2026-12-02",
+          "previous_date": "2026-12-01",
+          "type": "increased",
+          "code": "3264",
+          "name": "欣銓",
+          "previous_shares": 57000.0,
+          "current_shares": 2057000.0,
+          "change_shares": 2000000.0
         },
         {
           "date": "2026-12-02",
@@ -13007,20 +13116,20 @@
           "date": "2026-11-10",
           "previous_date": "2026-11-07",
           "type": "increased",
-          "code": "3443",
-          "name": "創意",
-          "previous_shares": 202000.0,
-          "current_shares": 252000.0,
+          "code": "2383",
+          "name": "台光電",
+          "previous_shares": 560000.0,
+          "current_shares": 610000.0,
           "change_shares": 50000.0
         },
         {
           "date": "2026-11-10",
           "previous_date": "2026-11-07",
           "type": "increased",
-          "code": "2383",
-          "name": "台光電",
-          "previous_shares": 560000.0,
-          "current_shares": 610000.0,
+          "code": "3443",
+          "name": "創意",
+          "previous_shares": 202000.0,
+          "current_shares": 252000.0,
           "change_shares": 50000.0
         },
         {
@@ -13174,16 +13283,6 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "2883",
-          "name": "凱基金控",
-          "previous_shares": 649000.0,
-          "current_shares": 644000.0,
-          "change_shares": -5000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
           "code": "2408",
           "name": "南亞科",
           "previous_shares": 614000.0,
@@ -13194,11 +13293,11 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "2885",
-          "name": "元大金",
-          "previous_shares": 443000.0,
-          "current_shares": 439000.0,
-          "change_shares": -4000.0
+          "code": "2883",
+          "name": "凱基金控",
+          "previous_shares": 649000.0,
+          "current_shares": 644000.0,
+          "change_shares": -5000.0
         },
         {
           "date": "2026-12-04",
@@ -13208,6 +13307,16 @@
           "name": "景碩科技",
           "previous_shares": 584000.0,
           "current_shares": 580000.0,
+          "change_shares": -4000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2885",
+          "name": "元大金",
+          "previous_shares": 443000.0,
+          "current_shares": 439000.0,
           "change_shares": -4000.0
         },
         {
@@ -13224,10 +13333,10 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "2330",
-          "name": "台積電",
-          "previous_shares": 408000.0,
-          "current_shares": 405000.0,
+          "code": "3702",
+          "name": "大聯大",
+          "previous_shares": 337000.0,
+          "current_shares": 334000.0,
           "change_shares": -3000.0
         },
         {
@@ -13244,21 +13353,11 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "3702",
-          "name": "大聯大",
-          "previous_shares": 337000.0,
-          "current_shares": 334000.0,
+          "code": "2330",
+          "name": "台積電",
+          "previous_shares": 408000.0,
+          "current_shares": 405000.0,
           "change_shares": -3000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "3491",
-          "name": "昇達科技",
-          "previous_shares": 287000.0,
-          "current_shares": 285000.0,
-          "change_shares": -2000.0
         },
         {
           "date": "2026-12-04",
@@ -13274,11 +13373,131 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
+          "code": "3491",
+          "name": "昇達科技",
+          "previous_shares": 287000.0,
+          "current_shares": 285000.0,
+          "change_shares": -2000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
           "code": "6285",
           "name": "啟碁科技",
           "previous_shares": 170000.0,
           "current_shares": 168000.0,
           "change_shares": -2000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "8299",
+          "name": "群聯電子",
+          "previous_shares": 64000.0,
+          "current_shares": 63000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "3406",
+          "name": "玉晶光",
+          "previous_shares": 90000.0,
+          "current_shares": 89000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2308",
+          "name": "台達電子",
+          "previous_shares": 24000.0,
+          "current_shares": 23000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "8021",
+          "name": "尖點",
+          "previous_shares": 65000.0,
+          "current_shares": 64000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2603",
+          "name": "長榮海運",
+          "previous_shares": 47000.0,
+          "current_shares": 46000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2454",
+          "name": "聯發科",
+          "previous_shares": 40000.0,
+          "current_shares": 39000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2368",
+          "name": "金像電子",
+          "previous_shares": 112000.0,
+          "current_shares": 111000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "7750",
+          "name": "新代",
+          "previous_shares": 8000.0,
+          "current_shares": 7000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "5274",
+          "name": "信驊科技",
+          "previous_shares": 12600.0,
+          "current_shares": 11600.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2455",
+          "name": "全新",
+          "previous_shares": 75000.0,
+          "current_shares": 74000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2059",
+          "name": "川湖",
+          "previous_shares": 26000.0,
+          "current_shares": 25000.0,
+          "change_shares": -1000.0
         },
         {
           "date": "2026-12-04",
@@ -13304,50 +13523,10 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "2603",
-          "name": "長榮海運",
-          "previous_shares": 47000.0,
-          "current_shares": 46000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "2059",
-          "name": "川湖",
-          "previous_shares": 26000.0,
-          "current_shares": 25000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "2049",
-          "name": "上銀科技",
-          "previous_shares": 78000.0,
-          "current_shares": 77000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "2308",
-          "name": "台達電子",
-          "previous_shares": 24000.0,
-          "current_shares": 23000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "2455",
-          "name": "全新",
-          "previous_shares": 75000.0,
-          "current_shares": 74000.0,
+          "code": "3044",
+          "name": "健鼎科技",
+          "previous_shares": 48000.0,
+          "current_shares": 47000.0,
           "change_shares": -1000.0
         },
         {
@@ -13364,90 +13543,20 @@
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
           "type": "decreased",
-          "code": "5274",
-          "name": "信驊科技",
-          "previous_shares": 12600.0,
-          "current_shares": 11600.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "2454",
-          "name": "聯發科",
-          "previous_shares": 40000.0,
-          "current_shares": 39000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "3044",
-          "name": "健鼎科技",
-          "previous_shares": 48000.0,
-          "current_shares": 47000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "3406",
-          "name": "玉晶光",
-          "previous_shares": 90000.0,
-          "current_shares": 89000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "2368",
-          "name": "金像電子",
-          "previous_shares": 112000.0,
-          "current_shares": 111000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "8021",
-          "name": "尖點",
-          "previous_shares": 65000.0,
-          "current_shares": 64000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "7750",
-          "name": "新代",
-          "previous_shares": 8000.0,
-          "current_shares": 7000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
-          "code": "8299",
-          "name": "群聯電子",
-          "previous_shares": 64000.0,
-          "current_shares": 63000.0,
-          "change_shares": -1000.0
-        },
-        {
-          "date": "2026-12-04",
-          "previous_date": "2026-12-02",
-          "type": "decreased",
           "code": "2395",
           "name": "研華",
           "previous_shares": 91000.0,
           "current_shares": 90000.0,
+          "change_shares": -1000.0
+        },
+        {
+          "date": "2026-12-04",
+          "previous_date": "2026-12-02",
+          "type": "decreased",
+          "code": "2049",
+          "name": "上銀科技",
+          "previous_shares": 78000.0,
+          "current_shares": 77000.0,
           "change_shares": -1000.0
         },
         {
@@ -13733,16 +13842,6 @@
         {
           "date": "2026-12-02",
           "previous_date": "2026-12-01",
-          "type": "removed",
-          "code": "2404",
-          "name": "漢唐",
-          "previous_shares": 34000.0,
-          "current_shares": 0,
-          "change_shares": -34000.0
-        },
-        {
-          "date": "2026-12-02",
-          "previous_date": "2026-12-01",
           "type": "increased",
           "code": "3491",
           "name": "昇達科技",
@@ -13753,12 +13852,12 @@
         {
           "date": "2026-12-02",
           "previous_date": "2026-12-01",
-          "type": "increased",
-          "code": "2330",
-          "name": "台積電",
-          "previous_shares": 376000.0,
-          "current_shares": 408000.0,
-          "change_shares": 32000.0
+          "type": "removed",
+          "code": "2404",
+          "name": "漢唐",
+          "previous_shares": 34000.0,
+          "current_shares": 0,
+          "change_shares": -34000.0
         },
         {
           "date": "2026-12-02",
@@ -13769,6 +13868,16 @@
           "previous_shares": 32000.0,
           "current_shares": 0,
           "change_shares": -32000.0
+        },
+        {
+          "date": "2026-12-02",
+          "previous_date": "2026-12-01",
+          "type": "increased",
+          "code": "2330",
+          "name": "台積電",
+          "previous_shares": 376000.0,
+          "current_shares": 408000.0,
+          "change_shares": 32000.0
         },
         {
           "date": "2026-12-02",
@@ -13893,22 +14002,22 @@
         {
           "date": "2026-12-02",
           "previous_date": "2026-12-01",
-          "type": "increased",
-          "code": "2059",
-          "name": "川湖",
-          "previous_shares": 8000.0,
-          "current_shares": 26000.0,
-          "change_shares": 18000.0
-        },
-        {
-          "date": "2026-12-02",
-          "previous_date": "2026-12-01",
           "type": "decreased",
           "code": "3081",
           "name": "聯亞光電",
           "previous_shares": 71000.0,
           "current_shares": 53000.0,
           "change_shares": -18000.0
+        },
+        {
+          "date": "2026-12-02",
+          "previous_date": "2026-12-01",
+          "type": "increased",
+          "code": "2059",
+          "name": "川湖",
+          "previous_shares": 8000.0,
+          "current_shares": 26000.0,
+          "change_shares": 18000.0
         },
         {
           "date": "2026-12-02",
@@ -13947,6 +14056,56 @@
       "name": "主動第一金台股優",
       "issuer": "第一金投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "6274",
+          "name": "台燿",
+          "previous_shares": 43000.0,
+          "current_shares": 23000.0,
+          "change_shares": -20000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "new",
+          "code": "2395",
+          "name": "研華",
+          "previous_shares": 0,
+          "current_shares": 12000.0,
+          "change_shares": 12000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "6510",
+          "name": "精測",
+          "previous_shares": 14000.0,
+          "current_shares": 8000.0,
+          "change_shares": -6000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3081",
+          "name": "聯亞",
+          "previous_shares": 6000.0,
+          "current_shares": 12000.0,
+          "change_shares": 6000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3105",
+          "name": "穩懋",
+          "previous_shares": 28000.0,
+          "current_shares": 29000.0,
+          "change_shares": 1000.0
+        },
         {
           "date": "2026-12-09",
           "previous_date": "2026-12-08",
@@ -14301,20 +14460,20 @@
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "increased",
-          "code": "6669",
-          "name": "緯穎",
-          "previous_shares": 10000.0,
-          "current_shares": 15000.0,
+          "code": "6223",
+          "name": "旺矽",
+          "previous_shares": 5000.0,
+          "current_shares": 10000.0,
           "change_shares": 5000.0
         },
         {
           "date": "2026-12-01",
           "previous_date": "2026-11-28",
           "type": "increased",
-          "code": "6223",
-          "name": "旺矽",
-          "previous_shares": 5000.0,
-          "current_shares": 10000.0,
+          "code": "6669",
+          "name": "緯穎",
+          "previous_shares": 10000.0,
+          "current_shares": 15000.0,
           "change_shares": 5000.0
         },
         {
@@ -14696,56 +14855,6 @@
           "previous_shares": 13001.0,
           "current_shares": 7001.0,
           "change_shares": -6000.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "decreased",
-          "code": "3711",
-          "name": "日月光投控",
-          "previous_shares": 177002.0,
-          "current_shares": 137002.0,
-          "change_shares": -40000.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "removed",
-          "code": "6223",
-          "name": "旺矽",
-          "previous_shares": 31901.0,
-          "current_shares": 0,
-          "change_shares": -31901.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "removed",
-          "code": "2327",
-          "name": "國巨*",
-          "previous_shares": 20000.0,
-          "current_shares": 0,
-          "change_shares": -20000.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "new",
-          "code": "3167",
-          "name": "大量",
-          "previous_shares": 0,
-          "current_shares": 18000.0,
-          "change_shares": 18000.0
-        },
-        {
-          "date": "2026-11-17",
-          "previous_date": "2026-11-14",
-          "type": "decreased",
-          "code": "1560",
-          "name": "中砂",
-          "previous_shares": 31000.0,
-          "current_shares": 15000.0,
-          "change_shares": -16000.0
         }
       ]
     },
@@ -15058,20 +15167,20 @@
           "date": "2026-10-22",
           "previous_date": "2026-10-21",
           "type": "decreased",
-          "code": "2345",
-          "name": "智邦科技",
-          "previous_shares": 85000.0,
-          "current_shares": 50000.0,
+          "code": "6669",
+          "name": "緯穎科技服務",
+          "previous_shares": 85260.0,
+          "current_shares": 50260.0,
           "change_shares": -35000.0
         },
         {
           "date": "2026-10-22",
           "previous_date": "2026-10-21",
           "type": "decreased",
-          "code": "6669",
-          "name": "緯穎科技服務",
-          "previous_shares": 85260.0,
-          "current_shares": 50260.0,
+          "code": "2345",
+          "name": "智邦科技",
+          "previous_shares": 85000.0,
+          "current_shares": 50000.0,
           "change_shares": -35000.0
         },
         {
@@ -15208,8 +15317,8 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "removed",
-          "code": "6139",
-          "name": "亞翔工程",
+          "code": "3131",
+          "name": "弘塑科技",
           "previous_shares": 1000.0,
           "current_shares": 0,
           "change_shares": -1000.0
@@ -15218,8 +15327,8 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "removed",
-          "code": "3131",
-          "name": "弘塑科技",
+          "code": "6139",
+          "name": "亞翔工程",
           "previous_shares": 1000.0,
           "current_shares": 0,
           "change_shares": -1000.0
@@ -15347,22 +15456,22 @@
         {
           "date": "2026-10-13",
           "previous_date": "2026-10-10",
-          "type": "decreased",
-          "code": "2486",
-          "name": "一詮精密工業",
-          "previous_shares": 10000.0,
-          "current_shares": 1000.0,
-          "change_shares": -9000.0
-        },
-        {
-          "date": "2026-10-13",
-          "previous_date": "2026-10-10",
           "type": "new",
           "code": "3661",
           "name": "世芯電子",
           "previous_shares": 0,
           "current_shares": 9000.0,
           "change_shares": 9000.0
+        },
+        {
+          "date": "2026-10-13",
+          "previous_date": "2026-10-10",
+          "type": "decreased",
+          "code": "2486",
+          "name": "一詮精密工業",
+          "previous_shares": 10000.0,
+          "current_shares": 1000.0,
+          "change_shares": -9000.0
         },
         {
           "date": "2026-10-13",
@@ -15567,6 +15676,76 @@
       "name": "主動野村臺灣策略高息",
       "issuer": "野村投信",
       "events": [
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "9958",
+          "name": "世紀鋼鐵結構",
+          "previous_shares": 374000.0,
+          "current_shares": 746000.0,
+          "change_shares": 372000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "4746",
+          "name": "台耀化學",
+          "previous_shares": 312000.0,
+          "current_shares": 156000.0,
+          "change_shares": -156000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "removed",
+          "code": "6138",
+          "name": "茂達電子",
+          "previous_shares": 95000.0,
+          "current_shares": 0,
+          "change_shares": -95000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "6669",
+          "name": "緯穎科技服務",
+          "previous_shares": 189225.0,
+          "current_shares": 118225.0,
+          "change_shares": -71000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "6781",
+          "name": "AES Holding Co Ltd",
+          "previous_shares": 53000.0,
+          "current_shares": 97000.0,
+          "change_shares": 44000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "decreased",
+          "code": "3293",
+          "name": "鈊象電子",
+          "previous_shares": 184000.0,
+          "current_shares": 150000.0,
+          "change_shares": -34000.0
+        },
+        {
+          "date": "2026-12-10",
+          "previous_date": "2026-12-09",
+          "type": "increased",
+          "code": "3443",
+          "name": "創意電子",
+          "previous_shares": 11000.0,
+          "current_shares": 19000.0,
+          "change_shares": 8000.0
+        },
         {
           "date": "2026-12-04",
           "previous_date": "2026-12-02",
@@ -15910,21 +16089,21 @@
         {
           "date": "2026-11-25",
           "previous_date": "2026-11-24",
-          "type": "increased",
-          "code": "2603",
-          "name": "長榮海運",
-          "previous_shares": 770000.0,
-          "current_shares": 921000.0,
-          "change_shares": 151000.0
-        },
-        {
-          "date": "2026-11-25",
-          "previous_date": "2026-11-24",
           "type": "new",
           "code": "6782",
           "name": "視陽光學",
           "previous_shares": 0,
           "current_shares": 151000.0,
+          "change_shares": 151000.0
+        },
+        {
+          "date": "2026-11-25",
+          "previous_date": "2026-11-24",
+          "type": "increased",
+          "code": "2603",
+          "name": "長榮海運",
+          "previous_shares": 770000.0,
+          "current_shares": 921000.0,
           "change_shares": 151000.0
         },
         {
@@ -16261,30 +16440,10 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "decreased",
-          "code": "3653",
-          "name": "健策精密工業",
-          "previous_shares": 77000.0,
-          "current_shares": 67000.0,
-          "change_shares": -10000.0
-        },
-        {
-          "date": "2026-10-17",
-          "previous_date": "2026-10-16",
-          "type": "decreased",
           "code": "7769",
           "name": "鴻勁精密",
           "previous_shares": 64000.0,
           "current_shares": 54000.0,
-          "change_shares": -10000.0
-        },
-        {
-          "date": "2026-10-17",
-          "previous_date": "2026-10-16",
-          "type": "decreased",
-          "code": "6515",
-          "name": "穎崴科技",
-          "previous_shares": 41000.0,
-          "current_shares": 31000.0,
           "change_shares": -10000.0
         },
         {
@@ -16301,71 +16460,21 @@
           "date": "2026-10-17",
           "previous_date": "2026-10-16",
           "type": "decreased",
-          "code": "2059",
-          "name": "川湖科技",
-          "previous_shares": 49000.0,
-          "current_shares": 45000.0,
-          "change_shares": -4000.0
+          "code": "6515",
+          "name": "穎崴科技",
+          "previous_shares": 41000.0,
+          "current_shares": 31000.0,
+          "change_shares": -10000.0
         },
         {
-          "date": "2026-10-16",
-          "previous_date": "2026-10-15",
+          "date": "2026-10-17",
+          "previous_date": "2026-10-16",
           "type": "decreased",
-          "code": "5534",
-          "name": "長虹建設",
-          "previous_shares": 696000.0,
-          "current_shares": 348000.0,
-          "change_shares": -348000.0
-        },
-        {
-          "date": "2026-10-16",
-          "previous_date": "2026-10-15",
-          "type": "decreased",
-          "code": "9941",
-          "name": "裕融企業",
-          "previous_shares": 518480.0,
-          "current_shares": 207480.0,
-          "change_shares": -311000.0
-        },
-        {
-          "date": "2026-10-16",
-          "previous_date": "2026-10-15",
-          "type": "decreased",
-          "code": "4746",
-          "name": "台耀化學",
-          "previous_shares": 918000.0,
-          "current_shares": 734000.0,
-          "change_shares": -184000.0
-        },
-        {
-          "date": "2026-10-14",
-          "previous_date": "2026-10-13",
-          "type": "decreased",
-          "code": "4746",
-          "name": "台耀化學",
-          "previous_shares": 1120000.0,
-          "current_shares": 918000.0,
-          "change_shares": -202000.0
-        },
-        {
-          "date": "2026-10-14",
-          "previous_date": "2026-10-13",
-          "type": "decreased",
-          "code": "9941",
-          "name": "裕融企業",
-          "previous_shares": 710480.0,
-          "current_shares": 518480.0,
-          "change_shares": -192000.0
-        },
-        {
-          "date": "2026-10-14",
-          "previous_date": "2026-10-13",
-          "type": "decreased",
-          "code": "5534",
-          "name": "長虹建設",
-          "previous_shares": 870000.0,
-          "current_shares": 696000.0,
-          "change_shares": -174000.0
+          "code": "3653",
+          "name": "健策精密工業",
+          "previous_shares": 77000.0,
+          "current_shares": 67000.0,
+          "change_shares": -10000.0
         }
       ]
     }
