@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-29T18:43:16.620893+08:00",
+  "updated_at": "2026-12-12T06:10:21.642245+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3356",
   "name": "奇偶",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "奇偶業外收益挹注推升上半年EPS 7.8元 減資換股基準日定於9月18日",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfOWlsd05sYlhLNHZETEFCYmRKbTJJZURnR3ZoU3dRMDBlSktXcFpiMUozd200RjlSRHB1bElsMTM2NUNFM1FNTFkzRjEwa2lkNzFfajVwbmpkRTN5ZWRzOWtEQXc?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-06T05:24:48+00:00"
+    },
+    {
+      "title": "盤中速報 - 奇偶(3356)股價拉至漲停，漲停價64.3元，成交739張",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNcW1PdF9BVjQ0akVyS216ZFNZSFd3djdRTG9oY3NadWt1cTVVMEEyYXNUQ0QxcUxfNEh1bWJEeFlIa3NzMl9GV29jN2haZVFjaTRLVktGX2xseGdkUGcyV3VGWjhEZw?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-04T03:47:00+00:00"
+    }
+  ]
 }

@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-29T18:43:03.239589+08:00",
+  "updated_at": "2026-12-12T06:10:06.804838+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3272",
   "name": "東碩",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "茂碩電源(002660.SZ)：擬轉讓東碩公司41%股權",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82bzZXTzROd3RmMmJOMERWakJzLVNYb0tWYS1LMVhXaF9xY3p6WktmQVdMaUhWMEdNZlRDekJpN2FhcHNmb3Vydk9XcThQWjBMR0ozMHh0d182MUNPdlpwSkVSdkpFN2dCbHc?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-11T11:30:30+00:00"
+    },
+    {
+      "title": "東碩10月營收2.05億元年減8.52% 1—10月達21.88億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81YTgzdmpMOXdaOElGaENOSEk2bldvUEZKRHJMd2k0T1ZQOHpZd190RXlQRVMxS1FzM1NMN3VEV0pRcDBlSHFVNTBZYW9BTzA?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    }
+  ]
 }
