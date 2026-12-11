@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-29T10:21:30.478595+08:00",
+  "updated_at": "2026-12-11T12:31:21.973829+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3085",
   "name": "新零售",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "A股異動丨政治局會議釋放擴內需強信號，新零售板塊集體上升，中央商場等升停",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kM3NENkh4Tl9RcUJDek1VZVB0cWZPd2tiMXM5MFJMdFpXeDRZTnhEWWFfaW5UOGg0am1PVTdBc3lEcXZQa0VOR1F3cXV1TTJZT25Qc2NGa3h4ODhoQWpTcW5Wb1hOVS1LcWc?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-08T02:38:42+00:00"
+    },
+    {
+      "title": "A股新零售概念股逆勢上升，中央商場等多股升停",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11RFFHamZuRjFLdXJKLUVKdW05U1hMa3NBWk9WZUQtbjN1NGdtSzlUc1UtWGhtMjZxQjR4SjdTV09NYWdKNVZRRlNWQm1nb1FBVjdNTzRSUndfOHpldmZKTTEtdUZVcElOVEE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-07T03:03:47+00:00"
+    }
+  ]
 }
