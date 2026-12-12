@@ -628,7 +628,9 @@
           "shares": 209500,
           "weight": 0.1
         }
-      ]
+      ],
+      "last_fetch_status": "failed",
+      "last_fetch_error": "00980A 最近 10 天找不到持股"
     },
     "00985A": {
       "code": "00985A",
@@ -939,7 +941,9 @@
           "shares": 168000,
           "weight": 0.02
         }
-      ]
+      ],
+      "last_fetch_status": "failed",
+      "last_fetch_error": "00985A 最近 10 天找不到持股"
     },
     "00999A": {
       "code": "00999A",
@@ -1304,7 +1308,9 @@
           "shares": 156000,
           "weight": 0.08
         }
-      ]
+      ],
+      "last_fetch_status": "failed",
+      "last_fetch_error": "00999A 最近 10 天找不到持股"
     },
     "00995A": {
       "code": "00995A",
@@ -2056,269 +2062,262 @@
       "code": "00405A",
       "name": "主動富邦台灣龍躍",
       "issuer": "富邦投信",
-      "holdings_date": "2026-12-10",
+      "holdings_date": "2026-12-11",
       "source": "Fubon Securities Investment Trust",
       "status": "success",
-      "holding_count": 37,
+      "holding_count": 36,
       "holdings": [
         {
           "code": "2330",
           "name": "台積電",
           "shares": 769000,
-          "weight": 8.7309,
-          "market_value": 1622590000
+          "weight": 9.0961,
+          "market_value": 1545690000
         },
         {
           "code": "2454",
           "name": "聯發科",
           "shares": 374000,
-          "weight": 7.6372,
-          "market_value": 1419330000
+          "weight": 7.6702,
+          "market_value": 1303390000
         },
         {
           "code": "2345",
           "name": "智邦",
           "shares": 780000,
-          "weight": 7.0721,
-          "market_value": 1314300000
+          "weight": 7.0458,
+          "market_value": 1197300000
         },
         {
           "code": "6223",
           "name": "旺矽",
           "shares": 283000,
-          "weight": 6.7307,
-          "market_value": 1250860000
+          "weight": 6.6283,
+          "market_value": 1126340000
         },
         {
           "code": "5274",
           "name": "信驊",
           "shares": 103300,
-          "weight": 6.6229,
-          "market_value": 1230819500
+          "weight": 6.5197,
+          "market_value": 1107892500
         },
         {
           "code": "3665",
           "name": "貿聯-KY",
           "shares": 665000,
-          "weight": 5.1348,
-          "market_value": 954275000
+          "weight": 5.0678,
+          "market_value": 861175000
         },
         {
           "code": "3017",
           "name": "奇鋐",
           "shares": 358000,
-          "weight": 4.8833,
-          "market_value": 907530000
+          "weight": 4.8139,
+          "market_value": 818030000
         },
         {
           "code": "2383",
           "name": "台光電",
           "shares": 212000,
-          "weight": 4.5287,
-          "market_value": 841640000
+          "weight": 4.4788,
+          "market_value": 761080000
         },
         {
           "code": "3653",
           "name": "健策",
           "shares": 160000,
-          "weight": 4.3908,
-          "market_value": 816000000
+          "weight": 4.4442,
+          "market_value": 755200000
         },
         {
           "code": "2368",
           "name": "金像電",
           "shares": 1127000,
-          "weight": 4.3602,
-          "market_value": 810313000
+          "weight": 4.2976,
+          "market_value": 730296000
         },
         {
           "code": "3037",
           "name": "欣興",
           "shares": 1030000,
-          "weight": 3.7188,
-          "market_value": 691130000
+          "weight": 3.661,
+          "market_value": 622120000
         },
         {
           "code": "3443",
           "name": "創意",
           "shares": 104000,
-          "weight": 3.6766,
-          "market_value": 683280000
+          "weight": 3.6201,
+          "market_value": 615160000
         },
         {
           "code": "3711",
           "name": "日月光投控",
           "shares": 1183000,
-          "weight": 3.4119,
-          "market_value": 634088000
+          "weight": 3.4112,
+          "market_value": 579670000
         },
         {
           "code": "3661",
           "name": "世芯-KY",
           "shares": 151000,
-          "weight": 3.38,
-          "market_value": 628160000
+          "weight": 3.3456,
+          "market_value": 568515000
         },
         {
           "code": "8996",
           "name": "高力",
           "shares": 400000,
-          "weight": 2.7765,
-          "market_value": 516000000
+          "weight": 2.86,
+          "market_value": 486000000
         },
         {
           "code": "8046",
           "name": "南電",
           "shares": 799000,
-          "weight": 2.6397,
-          "market_value": 490586000
+          "weight": 2.6001,
+          "market_value": 441847000
         },
         {
           "code": "2059",
           "name": "川湖",
           "shares": 50000,
-          "weight": 1.7555,
-          "market_value": 326250000
+          "weight": 1.7286,
+          "market_value": 293750000
         },
         {
           "code": "6669",
           "name": "緯穎",
           "shares": 99139,
-          "weight": 0.7895,
-          "market_value": 146725720
+          "weight": 0.8167,
+          "market_value": 138794600
         },
         {
           "code": "2379",
           "name": "瑞昱",
           "shares": 200000,
-          "weight": 0.7468,
-          "market_value": 138800000
+          "weight": 0.7567,
+          "market_value": 128600000
         },
         {
           "code": "6187",
           "name": "萬潤",
           "shares": 148000,
-          "weight": 0.6267,
-          "market_value": 116476000
-        },
-        {
-          "code": "6415",
-          "name": "矽力*-KY",
-          "shares": 350000,
-          "weight": 0.5941,
-          "market_value": 110425000
-        },
-        {
-          "code": "2308",
-          "name": "台達電",
-          "shares": 94000,
-          "weight": 0.5285,
-          "market_value": 98230000
+          "weight": 0.6175,
+          "market_value": 104932000
         },
         {
           "code": "6446",
           "name": "藥華藥",
           "shares": 72000,
-          "weight": 0.5133,
-          "market_value": 95400000
+          "weight": 0.5444,
+          "market_value": 92520000
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "shares": 94000,
+          "weight": 0.5282,
+          "market_value": 89770000
         },
         {
           "code": "3533",
           "name": "嘉澤",
           "shares": 21000,
-          "weight": 0.1757,
-          "market_value": 32655000
+          "weight": 0.1742,
+          "market_value": 29610000
         },
         {
           "code": "5347",
           "name": "世界",
           "shares": 211000,
-          "weight": 0.1351,
-          "market_value": 25109000
+          "weight": 0.1409,
+          "market_value": 23948500
         },
         {
           "code": "6285",
           "name": "啟碁",
           "shares": 100000,
-          "weight": 0.1135,
-          "market_value": 21100000
+          "weight": 0.1165,
+          "market_value": 19800000
         },
         {
           "code": "2449",
           "name": "京元電子",
           "shares": 42650,
-          "weight": 0.0413,
-          "market_value": 7677000
+          "weight": 0.041,
+          "market_value": 6973275
         },
         {
           "code": "3264",
           "name": "欣銓",
           "shares": 34000,
-          "weight": 0.0294,
-          "market_value": 5474000
+          "weight": 0.0298,
+          "market_value": 5066000
         },
         {
           "code": "3008",
           "name": "大立光",
           "shares": 1000,
-          "weight": 0.023,
-          "market_value": 4275000
+          "weight": 0.0229,
+          "market_value": 3895000
         },
         {
           "code": "2395",
           "name": "研華",
           "shares": 5000,
-          "weight": 0.0181,
-          "market_value": 3370000
+          "weight": 0.019,
+          "market_value": 3245000
         },
         {
           "code": "2303",
           "name": "聯電",
           "shares": 28000,
-          "weight": 0.0132,
-          "market_value": 2466800
+          "weight": 0.0137,
+          "market_value": 2335200
         },
         {
           "code": "3491",
           "name": "昇達科",
           "shares": 1000,
-          "weight": 0.0083,
-          "market_value": 1555000
+          "weight": 0.0082,
+          "market_value": 1410000
         },
         {
           "code": "1303",
           "name": "南亞",
           "shares": 5000,
-          "weight": 0.0066,
-          "market_value": 1235000
+          "weight": 0.0065,
+          "market_value": 1112500
         },
         {
           "code": "1590",
           "name": "亞德客-KY",
           "shares": 1000,
-          "weight": 0.0052,
-          "market_value": 981000
+          "weight": 0.0054,
+          "market_value": 930000
         },
         {
           "code": "6526",
           "name": "達發",
           "shares": 1000,
-          "weight": 0.0039,
-          "market_value": 730000
+          "weight": 0.004,
+          "market_value": 691000
         },
         {
           "code": "8150",
           "name": "南茂",
           "shares": 10000,
           "weight": 0.0037,
-          "market_value": 701000
+          "market_value": 632000
         },
         {
           "code": "4576",
           "name": "大銀微系統",
           "shares": 2000,
           "weight": 0.0027,
-          "market_value": 512000
+          "market_value": 461000
         }
       ]
     },
@@ -6553,12 +6552,10 @@
     }
   },
   "_meta": {
-    "updated_at": "2026-12-11T15:42:25.362712+08:00",
-    "database_version": 7,
+    "updated_at": "2026-12-12T15:08:30.888508+08:00",
+    "database_version": 5,
     "description": "Taiwan active ETF daily holdings database",
     "history_enabled": true,
-    "successful_fetches": 4,
-    "batch2_successful_fetches": 7,
-    "batch3_successful_fetches": 6
+    "successful_fetches": 1
   }
 }
