@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:48:30.006291+08:00",
+  "generated_at": "2026-12-13T09:16:54.729298+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 47497.0,
-      "change_percent": 1.7300918159033463,
-      "data_time": "2026-12-12T16:47:55+08:00",
+      "price": 47764.0,
+      "change_percent": 1.1303782967466833,
+      "data_time": "2026-12-13T09:16:10+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1459.77,
-      "change_percent": 0.9196223337147674,
-      "data_time": "2026-12-12T16:47:47+08:00",
+      "price": 1463.87,
+      "change_percent": 0.8072670110668615,
+      "data_time": "2026-12-13T09:16:10+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,8 +143,8 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 47,497.00，漲跌幅 +1.73%",
-    "以太幣 1,459.77，漲跌幅 +0.92%",
+    "比特幣 47,764.00，漲跌幅 +1.13%",
+    "以太幣 1,463.87，漲跌幅 +0.81%",
     "納斯達克100期貨 26,322.50，漲跌幅 -0.64%",
     "標普500期貨 7,068.75，漲跌幅 -2.25%",
     "費城半導體指數 9,167.84，漲跌幅 -2.08%",
@@ -185,21 +185,6 @@
   ],
   "commercial_use_note": "目前免費來源僅供研究站原型驗證。正式會員制上線前，必須逐項確認商用展示、重分發及即時行情授權，必要時改接付費授權 API。",
   "risk_history": [
-    {
-      "generated_at": "2026-12-06T06:21:14.740800+08:00",
-      "score": 61,
-      "status": "風險偏好降溫"
-    },
-    {
-      "generated_at": "2026-12-06T12:00:00.108198+08:00",
-      "score": 49,
-      "status": "中性"
-    },
-    {
-      "generated_at": "2026-12-06T21:39:40.703350+08:00",
-      "score": 41,
-      "status": "中性"
-    },
     {
       "generated_at": "2026-12-07T05:56:14.510035+08:00",
       "score": 41,
@@ -254,8 +239,13 @@
       "generated_at": "2026-12-12T16:48:30.006291+08:00",
       "score": 53,
       "status": "風險偏好降溫"
+    },
+    {
+      "generated_at": "2026-12-13T09:16:54.729298+08:00",
+      "score": 53,
+      "status": "風險偏好降溫"
     }
   ],
-  "risk_change": 2,
-  "risk_history_sample_count": 14
+  "risk_change": 0,
+  "risk_history_sample_count": 12
 }
