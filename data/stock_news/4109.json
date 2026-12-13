@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-30T10:03:36.820957+08:00",
+  "updated_at": "2026-12-13T12:43:00.680356+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4109",
   "name": "加捷生醫",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "11/23-11/27生技股週報快訊：世基生醫漲幅46.77%奪冠、加捷生醫漲17.25%",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TY0psWTBDNEF1VVJmMUVBY0pvRGt5SC1oWmRpb2VMVWdtYklMc2VGYkZCOHJKSXMwemNSaFRwbU1SYzBVSkhoU3FmUlFienp3ME1fLVJzRXo5eVo0QWdTY05EYmFMMjA?oc=5",
+      "source": "環球生技月刊",
+      "published_at": "2026-11-27T08:00:00+00:00"
+    },
+    {
+      "title": "加捷生醫(4109)董事會決議115/11/24~116/01/23買回庫藏股300萬股區間價格5.64~15.80元(11/23股價8.06元) - 生技投資第一站",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0SnVJZGdIVTcyQzJ1VE5XRHI4ay02WWJycVlsemJYb3ZMYVk1QnFzY3J6YlpfV2Z2Tkg3NVYyYWJNd3FXOGxyNDIwclplY3R1Ym5UcXZmVm82V2lOLTltVTRoWDkxNDVJcUJJd2ZsVXhtZkU?oc=5",
+      "source": "生技投資第一站-Genet觀點",
+      "published_at": "2026-11-23T08:00:00+00:00"
+    }
+  ]
 }

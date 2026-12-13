@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-30T10:03:45.643795+08:00",
+  "updated_at": "2026-12-13T12:43:09.661790+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4148",
   "name": "全宇生技-KY",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "全宇生技-KY 公告本公司召開法人說明會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxNXFnYW9PbGhxTFJSUEpOWnplQmN5ejl2NkhfRmxVeExaeVhNZWdzUzlNOUFtTHVub1FMRWV4MVEyMF92Q1VZODhHUkdHU2UtNFExeWVEd1g?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T05:21:23+00:00"
+    },
+    {
+      "title": "全宇生技-KY訂12/10召開法說會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aMFVGNmJ2QXRVQnZyM3lJSkN4anVya1VtV2Y4am1JTXNXU2xqZlVZNHJtNmJLb2lnRUJReVNWMnhUNU9fZEVKek5CclExZ0k1cnB2bmFSMzU?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T05:21:10+00:00"
+    }
+  ]
 }

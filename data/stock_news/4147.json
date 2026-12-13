@@ -1,57 +1,33 @@
 {
-  "updated_at": "2026-11-30T10:03:45.225857+08:00",
+  "updated_at": "2026-12-13T12:43:09.225472+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4147",
   "name": "中裕",
-  "count": 8,
+  "count": 4,
   "news": [
+    {
+      "title": "【11:02 即時新聞】中裕(4147)小漲守在近月高檔，法人買盤續扮支撐",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBURWdoeEZtQkhKMTBWTUNhUmluaG0yR2NVQWJJUENObEVEeHEzc25QcDJJZURUbjR1Wm9pTjl6NnNsMk41Z1pZcy1RcU5lQkFydmJLQjV6anJlYmh2QkRlb092Z19SekN2c192ZkRBa0c4cGd3WUhrYkRJMVg1Z3MtV0tqVk9oT2I4d3dn?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-11T03:04:19+00:00"
+    },
+    {
+      "title": "中裕(4147)董事會決議115年度員工認股權憑證發行及認股辦法",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QVkcxU0tpYWh1MUNZSF9MSDN6SzlyeHVJeGgxWVBDUjF5YTBwTnFYa2FrSkFlQ2lORVN3QTY0QmlQSFVkRG9pM2tzOVpPa1NYSEc2amxOdTVNc3ppenJCUmVXUDlBZHNNa2I4Xy1yay1odw?oc=5",
+      "source": "環球生技月刊",
+      "published_at": "2026-12-11T02:01:58+00:00"
+    },
+    {
+      "title": "【11:10 即時新聞】中裕(4147)盤中走強，生技論壇與長效HIV題材受關注",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmNBdC1meWZjRXN4WVVFdVh3TldxMEwySTI4SW16dEQ2UlVvSW45ZjUwdGlWbmdxMDVnaW5ETjRDV3ZQcDBlLWgxVTVKckpyOVQ2QmlFdXIyRDZGX0I2akZzdGQzR0lEd29iWk1ac1F3dGhZWVJsNFE1TXRCU3FUNHQtQi0wcGpoMU8xN3ZB?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-08T03:12:22+00:00"
+    },
     {
       "title": "【09:47 即時新聞】中裕(4147)盤中小漲，生技族群與愛滋新藥題材受關注",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTR5U2NvRjJicXhsNmh2ZEs1M2FIOTBfX3FIRFk5V1RwaDgyMmpfbEZGTzlzU0w5MzlTT0QxY1lvUy1UeF9VeWFLZ1J1OUFDTnlNRGMyRURFMFV2Rk53R19adHU3Z0dPV2VmYlZtUjJDUnBxNGZEQkJvTDVLRGxaYXZLRjJhcFVTeE5vYXl3?oc=5",
       "source": "CMoney投資網誌",
-      "published_at": "2026-11-25T01:48:08+00:00"
-    },
-    {
-      "title": "中裕愛滋新藥TMB-365/TMB-380臨床成果登國際期刊《The Lancet HIV》",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSb25xNnIyZkttbEFyU1FScXh5aGh0OEZBUV9PUDJFN1JydDRNS3VWMDhyVGphX0NvS1M5aDE5WG00U3NKeS0ycEY0SEdnbkFG0gFWQVVfeXFMT0JoVEtWTU0zV0kxRmppcmgtZUVxekZZQU9PdDJIVHp0MnhLdXpNUERLOC1CODZZZmdaSy1jd1Q2emxCMEREclo1WEZLQkFtVEpOZG5lU1E?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
-      "title": "中裕新藥HIV組合療法臨床成果 登國際頂尖醫學期刊 年底前進行期中分析",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UQmJNMFo3RTdEeW1LSkZfcm0wRy1nYVdCQlowcHBIOEJQc0ZQcUdMN29UbzFkbXl2ek4zNVJ2b2FfRHFMLTZreVVIcll4dEZYTURkMVpvT2Q?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-11-11T08:00:00+00:00"
-    },
-    {
-      "title": "營收速報 - 中裕(4147)10月營收5,243萬元年增率高達35.67％｜新聞快訊｜豐雲學堂",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzOG85cHVMX2RSemVQUnFFNm9pdWlzdVhVSVBVbXAxVy1vNy1yTUlUNC1iajN6NU1wR1RnNXpTWS1FbjJWbnlVSi0wdEtCQ1dwMWpBR1NmTXZKcmxxNG9WeG1SdUlzZW1JRkFLMXA5dHNoYUlwZXc?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-11-09T08:00:00+00:00"
-    },
-    {
-      "title": "【09:52 即時新聞】中裕(4147)亮燈漲停，盤中買盤急拉聚焦生技題材",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS00wdWgyR2NHeGVnUnEwSFI1eFNEZ3NfTnZSWmtJNjh4Y3gxSTNCVFhYYzJlMDNEendMTXBfVlRWLXd3aXhxS2J0RFBjWUxOV2J3ZUhMTV9iNXJzRElveHZVRW9nYjNzUkJmODJUM21ULVBZU1BoVS01VDF0U3J1TF9TTE9SYVdNTzFmR1lR?oc=5",
-      "source": "CMoney投資網誌",
-      "published_at": "2026-11-09T08:00:00+00:00"
-    },
-    {
-      "title": "中裕新藥獲國際生技創新獎 加速愛滋病長效抗體新藥開發",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zWGo5Ymw2N0tkT0RqY3lEWVBRazBzSEJCSDQ4dEM3aFI3cjRoeUNOcjAtWlNmSnJuTFdXc1lmSVAxRDUyb2VzR1BxcW5lai130gFWQVVfeXFMT0YzRXlVT2h6eDVPUDg1RVB6UzVoaU9ITWQ4MFRFVzZTd3RWdFVMZ3BhSHpxbmtEbU5RcndoODk5bGhSSGxJckg5M05wT1c5MWlrbnE4UHc?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-06T08:00:00+00:00"
-    },
-    {
-      "title": "中裕全力推進長效愛滋雙抗體新藥臨床2b試驗 今年底前取得期中結果",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jVWhLcVNNdnhwcG95T0haMWk0elZjVlUxX0tFNDNRTFhqdTJWMmhnSnZyZ3JIQVpSaDYzUXVEYlRtRV90XzhfQm1vaTd3SWc?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-11-03T08:00:00+00:00"
-    },
-    {
-      "title": "中裕長效愛滋雙抗體拚年底取得期中數據 海外合作布局取得進展",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LZ084RkFGRXV3MnZybE1Gd1c0WjFTTW8tYm9KSHZYenU5bHRENVZwOFY3UHJFekZpaFZzaEtmc3FVS2pxYlpBODFxc3JIdG400gFWQVVfeXFMTWtkVlVnd2I5T2dIRkhqeDJiMXIwSWxuLVlmZm5WUzNjLU5teFhNTnI4NnlWVmo0bUo0TTVaOWwtbjhGS202SVNQVkV6cVZ6LUk2TS1hT2c?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-03T08:00:00+00:00"
+      "published_at": "2026-11-25T08:00:00+00:00"
     }
   ]
 }
