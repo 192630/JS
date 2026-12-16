@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-04T18:22:55.038286+08:00",
+  "updated_at": "2026-12-17T06:41:59.687832+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6259",
   "name": "百徽",
-  "count": 0,
-  "news": []
+  "count": 1,
+  "news": [
+    {
+      "title": "盤中速報 - 百徽(6259)股價殺至跌停，跌停價18.35元，成交209張",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QQ0FEZEcxTXJGNlFuQ3lWX0xyWFFDd1Y1MVN1ZWxuSVo3eGdONlZPTGlIeUxhd0VGeDlEQTBoZEZTQnBOa0JIc0FnaURIMjFoekoxc25ZU3FqZ3AxNXV1NmxCLTlzQQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-11T03:11:00+00:00"
+    }
+  ]
 }

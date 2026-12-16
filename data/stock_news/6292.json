@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-04T18:23:06.317613+08:00",
+  "updated_at": "2026-12-17T06:42:10.323334+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6292",
   "name": "迅德",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "《櫃買市場券商賣超比前30名 3-3》光聯(-9.93)、迅德(-9.85)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0MzeFhKR1htSl9OYUZVWjBjOGE0VUFqODU0X1RveW9uaGR6aVd5V1A4MFFHVXNVbG5LVnRoNE1HU3VYUGp2X1VBV2R3T2YyUnFxZVd3b3VBTS1QZXNTd3d5YlFhRzJ5MFZubkV5VTh6Y2Y0cTNYQzZ2LW5ac2FKbDRjQXJtajBP?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-10T23:29:00+00:00"
+    },
+    {
+      "title": "【營收快訊】迅德(6292)公告11月營收",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtSTVsSDFMV3BoVWJodml1ZXFnWlJSaTYyZGJucjBmbDlQWUdsX2JWSGVGUzZKYklIckExN3pzbW04MzFMQ0dMdVlxenlmSU9mcmFZNlMwemY?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-09T08:58:53+00:00"
+    }
+  ]
 }
