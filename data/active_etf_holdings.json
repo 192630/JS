@@ -6460,12 +6460,10 @@
     }
   },
   "_meta": {
-    "updated_at": "2026-12-15T20:06:29.793475+08:00",
-    "database_version": 7,
+    "updated_at": "2026-12-16T15:04:21.905745+08:00",
+    "database_version": 5,
     "description": "Taiwan active ETF daily holdings database",
     "history_enabled": true,
-    "successful_fetches": 6,
-    "batch2_successful_fetches": 6,
-    "batch3_successful_fetches": 6
+    "successful_fetches": 6
   }
 }
