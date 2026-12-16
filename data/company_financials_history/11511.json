@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T11:54:36.734484+08:00",
+  "updated_at": "2026-12-16T12:45:44.231693+08:00",
   "source": "臺灣證券交易所／公開資訊觀測站 Open Data",
   "source_urls": [
     "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -11,9 +11,12 @@
     "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_fh",
     "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ins",
     "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_mim",
+    "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci",
+    "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_basi",
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_bd",
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_fh",
-    "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ins"
+    "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ins",
+    "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_mim"
   ],
   "latest_revenue_period": "11511",
   "company_count": 1386,
