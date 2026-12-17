@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-05T09:56:38.317812+08:00",
+  "updated_at": "2026-12-17T18:12:51.296559+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6692",
   "name": "進能服",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "進能服11月營收1.96億元年增238.49% 1—11月達10.26億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92d0xEcjlBN014dThmZ0gyTjVFQ1BidU91T1J4SXlRcm4wWlJ2cXJqT2FnNHJkTjVzUk9HeTFMRmhlcHBjcDgyQTNHQVNqLUE?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T13:03:06+00:00"
+    },
+    {
+      "title": "【營收快訊】進能服(6692)公告11月營收",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lb1FjLWtJZGR6QXJKS3k2bHAxTEpDMC1makRUM2NjLXB6a1B5cm5NNEIyc2FOQWtBZk42WUptSlRXRUNoZnZ6NV9RLUpDTkdIVkluRTNZR0o?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T07:55:24+00:00"
+    }
+  ]
 }
