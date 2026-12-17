@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-05T03:17:55.197705+08:00",
+  "updated_at": "2026-12-17T11:21:25.636832+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6506",
   "name": "雙邦",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "雙邦11月營收1.66億元年增33% 1—11月達19.43億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RNUplVVpfN2Z2UGtGLVBUTW1nMGNIUW1wc0JEVUtwTDdGaTRjS0t6UjlrRU16dlNkNk11Q3duZ2FXdEFIQl9TUFBubGdfbTg?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T13:01:16+00:00"
+    },
+    {
+      "title": "【營收快訊】雙邦(6506)公告11月營收",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9odi1SYUNjQloyMG1GeHY4OURGTGw0ZnNIQXV2bi1xQnRLblNMeE52RVp1akp3QmltaFlSVGFFSEpFTGZTTldXTFNTMHJaamJJazZXWHJVUHA?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T08:10:51+00:00"
+    }
+  ]
 }
