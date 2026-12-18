@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-07T02:01:24.876519+08:00",
+  "updated_at": "2026-12-18T22:06:53.868079+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "8906",
   "name": "花王",
-  "count": 0,
-  "news": []
+  "count": 1,
+  "news": [
+    {
+      "title": "花王11月營收0.24億元年增34.13% 1—11月達1.88億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPek9KX0ZIZk9nejdZM3psLVAyR3VaLWI2UW8xUEU4RWQ1QUpOSnl3dW1CWXlyV1VzenFDVENFWDkxMU9OcGstLTg2NzN5TmM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T11:09:16+00:00"
+    }
+  ]
 }

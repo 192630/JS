@@ -1,51 +1,81 @@
 {
-  "updated_at": "2026-12-07T02:01:41.890793+08:00",
+  "updated_at": "2026-12-18T22:07:10.457836+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "9911",
   "name": "櫻花",
-  "count": 7,
+  "count": 12,
   "news": [
     {
-      "title": "湖田實小-從櫻花、海芋到繡球花 湖田實小打造花季接力的校園學習風景",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2tqZVdDcHhLbXRCYng5S1hVUkI0eEx4RVpXQ2JaenBZNlVjMlgyNFp2U1pJSTJRb2tQNUZfTHAyLTBlS1g0YXhVWHhnSHZwekJsSHdzTG4tbEpZR1hRVmlXS3o3N19BNWNTbEQ2emphZ0Jvak1FM1dBbzMzN1liczNlc09FSW1kV2dYOGQyZUNvY1JvaEwtU2pNbw?oc=5",
-      "source": "商傳媒",
-      "published_at": "2026-12-03T00:11:06+00:00"
-    },
-    {
-      "title": "【13:04 即時新聞】櫻花建(2539)盤中小幅走揚，市場關注營收跳增後續延續性",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ldDVmWjkzQkExTTU3V2VrZWF3Y2MxWkFJYzNNbHkwZXJzQllreFl4RmhESWdKV1ZyTnZfcG5PTjEwSXZIQVNwQTlLVVYwLV9fMFByVzRQSXVJX0k4allQeUNOLWZETVU?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-02T05:05:03+00:00"
-    },
-    {
-      "title": "00406A 主動中信台灣收益- 明年計畫又補上一個行程：武陵農場櫻花季拼手速的。 - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50dzhXc2VZRjVIekJvQlE1bWtUamlCbk1uTkVuSkdDSmdPWXZtZ1paRmhPSDkybVQ0TXUyazhtWTgxelJta0otb1FkM1NUUk1iR09aS1Utb2c?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-01T03:32:21+00:00"
-    },
-    {
-      "title": "【12:57 即時新聞】櫻花建(2539)盤中小漲，股價在低檔族群殖利率題材受關注",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wa18yc0xkWE1FelMzWFJQUkUtWk55S1JvY3FCMnJzdmFKempzMlYxS2U1all2NlVxZnZKbm95QzF3c2V3aHVpc1hqc0FiUG54MjdQLUtQa2t1d19XWG1xVnVadmloZ3M?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-27T08:00:00+00:00"
-    },
-    {
-      "title": "臺北士林官邸菊展11月27日登場！ 15大展區加碼23株櫻花風鈴木",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQeE0wU3dhc0o1Mk0wYTFocTQ5RENMdXdyS2JKempVMlBha0RKM3k3Ty0tX0xBeDZyTm9MMldDX0QxMDQ0Z2Z5cXA2THdBQ1ZjU3E2ZkMyVDIxOHpoX1d1eHYyaDU1SHZGcGFya1cyX2N6VF84ZmIxWDFkQ29hWDRCVTduM3VFbDdxeUZFRzhrSlNaZ3doMC1KUWlENEo4ZlVTeFlDRmxXSE91QWN0VFVJYTItRzJUbGExNU1qSkEyRUFXZVdxdEgxMHJ5YW4zS04zVkJmV181WlAwUjJjQ2NTVXJlUlloRFRwX0lkT3NOU29CTWU0Y29LMUx4RjdyNTV3bjlGUV9PWGpKWW9BZVJmc1NYUkVQNEFCUE9hMGFTVS1SQXZtdFd3MjZaYXNlSVg2emVtTncwSTM5VGVWU2pjUnVMUy1jZ1VrS0hyZmhqcw?oc=5",
+      "title": "武陵櫻花季2/13起交管！假登山賞櫻者 3年不准入園",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNaXlpWDJPRncwaFZxUlBWQnJpdVExdm1xUHU1Skh5SXRyV0FORmFMdVJQdjY3TEp4ZFg5UXlHd1lNY0pyREhDMDNnZy1vdDVRNm5qaVdxN3kzekhEVTVrTWgzMVlCWkZ2R2lUWWVHdVl2MkRyQjlxbWVsUUswa0V4ZmV1ZDkyREEwTTVHUFpkNUEtZml0SHF2VW13djFCR0JSLTdaZkMtcHAyT25qanlzS3ktcVJBMnlKUUNYRGpnZ0RmNlZLU0tBUWNUcWtSYm55WU0tZ0RHUjFxRWZ6TmtqQ0JhbjdxWU1WRWJuckFjbFlIWGt5NHBXbTQ0X29iZVQ3cmpVUjRBTEtZb2labDFQcFZKT0VfTFU2U3J5VEMxZkhhdXFGenlhSlZyeHktQkE4TXNF?oc=5",
       "source": "LIFE 生活網",
-      "published_at": "2026-11-27T01:28:00+00:00"
+      "published_at": "2026-12-18T09:27:42+00:00"
     },
     {
-      "title": "士林官邸新植112株櫻花與黃花風鈴木 2026菊展115月27日至12月13日",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOenVZQlNOWHpDQnRLMFVLekpsRVlwMkUyZVU5R3AySEJudXBKWExDaF9xMWR2VHNYU3lqWG5peU5VSk1fOGVlZldqSF9jdmIwR0RIcUpKRE9HbG5VOHlXTzZudWtNRkxlV2lyS2Ywd0dwdDJLcEVFQUpoWEVjWWFxMURlYXRKT3FQX3RJQ2ZPZW5xUVYwdWYxNGoyM3hQRUZSaldocUZxVWx0TlN0dVlJalpqR1FFUXVhQkZGVExDZW5zTkZnbmNsSFREVVdkc3BpQjZmYThLTERFLUVxVWZNZjRrQ2hSLU00RWY0V2dWbDVfeVVBOUhkajdMdTE2Y2FKLWt5WUptV0M1MEtXeTFRQ1hSeXJmNWJoZy04bm5qMGk3Z2toT193cUpWLWpZWjA?oc=5",
-      "source": "LIFE 生活網",
-      "published_at": "2026-11-25T08:00:00+00:00"
+      "title": "公司幫員工一起存股票 台灣櫻花加碼持股獎勵 兼顧家庭與生活",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQm1HVVZZRVpvYVFtaE5vQ3V6SUZOUVpVTFRCLUpadGZZQ0ZiUEJsVW9fZmdIM0hxemJDQlFGam10dTE4dTdUNVBQM1hOMjRGNGh0SHpZZEV1NUxKSDBGVWJKSjNtSS1mREVNSXVYLUlNb1p5dTA0X0V6Y2syZ0RjVE1sbU1yU29pOTZF?oc=5",
+      "source": "PChome Online 新聞",
+      "published_at": "2026-12-18T07:48:41+00:00"
     },
     {
-      "title": "櫻花AI產品升級、淨水事業成長及家居業務帶動 前三季EPS達4.78元",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtNjMwdVdiQk5KelczaWRjSVE5VTl1NjhkWkhHRGVmQzMtQW1tX0RjYzlfbEdJUHk5N2RKR3RZWVhfVEp6Yno0cnBxWDFKT0k?oc=5",
+      "title": "不只賣廚衛電！ 櫻花跨足全屋裝修 9M26營收破81億 打造AI家具市場",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQSUNMSTZGejF4ZnRYQkJxWW9JVkVqYVJnZXlqcDRoVVpaSU95T2NwZzR1Qk5wMUR2elVpOHJLNVd2SDkwSTRzbDU3Z0szdWlhaG1jNHdYN1I0YVNyT0Z2RTMwRGk4N1VOTmVtVXZZMzBtTk80d0FOdU82WFlJRlFwQ3dxa2tmcmpCS3VkNEZKSy04enZCU1ZIUmxBem5iRUd6ckN3ek5yOHUwTi12X2dMMWR6WGJjS3ZvSWZjbDk3VUw2VFpZWXlnRlU4czk0dERKVnVmSmN1dFJ6MWFJVUpOYWJTM2NfYTYzTjRVakNGSU0xbzNGUVZVbjZaRzNLbjZjOFBZdlREUDFaUFQtOXNJbU5HbzJKaGU5MDA4bFVzRmp1ZWRWQ0JJOVBDMTFTd0RTX21GQ3c5QndoVFNKekFFZnkxbXRZUURaZHhfWXJ0NU5SUWNmdTZ6SExXVzFrQzY0bnJMLWdHQmJEZVJudlNjbVNNbXNRTXA3VlVvZy1TM2lRZXRseGF6WjF3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-18T06:13:12+00:00"
+    },
+    {
+      "title": "武陵農場「河津櫻」提早開了3成！櫻花季還要等到2月13日",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DYU82R3hZN1hyNllFMFlIVGNnOUVCSkRtZGQ2eHlydHI5VWh5SFUtZ200SEJ2aXRYbi1mUmhZb2ZBMHRJWGdIVW9yNURkTVpfUkV6VXFTWWo?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-18T01:47:20+00:00"
+    },
+    {
+      "title": "櫻花強化智慧產品布局",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CdE5HWGw1MVZDODRuU3R6XzJBWF9PTl9NX3pNOWxUU2U5TGhQempGSnNmSVQ3Q3BxS2ZHYW1NQ2tmSWNUR0dGanpHeEpUU2lo0gFWQVVfeXFMUGlRN1VSOXFJZGVvUjQxSDdsdmV3bmRPbVdOVUFjQzAwLXVHeWQ0bzBZd1YtYmlfM3pPbU1KVjQzSEUwRVdMM1pLUU9NeDVzQm1MdHZNU1E?oc=5",
+      "source": "udn",
+      "published_at": "2026-12-17T14:57:49+00:00"
+    },
+    {
+      "title": "櫻花(9911) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZaEVoMHI5SVFsNW9tbHZSa3FGMlFwWXJzejRJOUlmaVBjMnctQjJMY0pWZ25zcjFQYnA3bkR5WE1kQS1MOVh1M2tQRGY5b1hjWXJz?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-17T12:51:20+00:00"
+    },
+    {
+      "title": "櫻花強化通路與智慧產品布局 AI Kitchen 銷售占比持續攀升",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VbmhjUWdiVXRFMG1MMFdWWHYzQVVsT0luM0FXMVI5VzhuR3M4QXlyRDR3b2VJM1h0ay1wM2R3ZFBCclgxM1dsUzJtUUxYOXM?oc=5",
       "source": "鉅亨網",
-      "published_at": "2026-11-10T08:00:00+00:00"
+      "published_at": "2026-12-17T11:13:41+00:00"
+    },
+    {
+      "title": "2731 雄獅- 雄獅獨包明年日本櫻花季頂級奢華列車打造稀缺體驗- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DU0NNa3Y4OTlQMVBjZURoazN0UGRVSWdwaDc2TUVfZm9MY0NLZkJudTRvMVg0emQ5VlZpMlVZTVUxVGl0c21PTFp3cGFkZFA4Rk96UTFzb0o?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-17T04:02:17+00:00"
+    },
+    {
+      "title": "雄獅包下一票難求神車 櫻花季頂級觀光列車「皇家特快號」明年出發",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aNWFfTWtvSzI3ZHhHU0E1b252aC04ZFhUTnNCbXY3bXo2dXVQdW1EX0VrWHdrbzJoWXVLdzdlajBiOWpZOHRGTEstZG50SndJUncxTEthSlo?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-17T02:03:43+00:00"
+    },
+    {
+      "title": "日本櫻花季搭頂級列車！雄獅獨家包下「皇家特快號」推出5天行程",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQR1MzbWtjWXJ1ZjRZclZKaXdXX0R3XzJ0MDA5b2ltdGlDNFh5bE0xWWY1c2Y3UWVYMVZrOUl2V09MT21pTV9TamNwR2Rjb3NBYlN3S3lGV1hmSzhqM0pjS18ya2o1NnFyMjBFNHZTRnAzOVFJZ2tGWjVYM1BTNkNGbGE2TU9KMlZNQ21sZl9kbGtrbE9PYU05UVk0ZkQtSEt5aVdEUy1YS1Rubm9QZjhVQkFPNWxjMVVvVnJmQzBaS3RBYk5GcEVqcW82QkVJcnh0cGFMVHFRVXZ6UTIwbzlHVWVwaUdkeHI5SzRPWWp4ODlPQ29zYUZfSzNxUmlqcFQ0Nk5fSkZOeGdkXzlVSmxLWU5rMlZLOC0wYzNJakN3VWd2QTM4VTBweF9ZejYxUmVKOUpvRFg4NjFMTnV0eDhIVy1XeUZIa1A3Skw2Z0sydGk3YkZqLUNWMEpheWszOHNScjQ0aGYyYXRXQ0JYWWNFZzBmNTZIUjdKLUNEOURNMWNybWN0?oc=5",
+      "source": "LIFE 生活網",
+      "published_at": "2026-12-16T21:57:00+00:00"
+    },
+    {
+      "title": "2731 雄獅- 雄獅獨包很難搶日本皇家特快號搶攻櫻花季高端鐵道商機- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RaUFYb1ptZ1Q2QS1LYWdjakU2enZNckxmRGdtS0J1akRndkxsdXBSTFdWbXJrOC1wTTdORGU2ejVqcU1ZX3VNV0tkYUNOQW94Vl9hc3Z5ZEU?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-16T10:25:28+00:00"
+    },
+    {
+      "title": "櫻花建 2026-12-15 法說會",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVFnTFBjRENCZkQ5SDA0bFg3ZmxBTEl2d0hUNU96N2J2VXdhanVJU3ZUN0xrZXdHWUhiSktZcjJRVTZpVHV6eDZkTG5SMF9rMFhwQ25YV1d2NDFQdWozZHlkMU9yaWo0YjVzUFp6c1RvSGtwUVdWVWVXWGNOYndxZ3ByVmc?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-15T22:13:54+00:00"
     }
   ]
 }
