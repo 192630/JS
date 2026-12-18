@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-06T16:59:02.020265+08:00",
+  "updated_at": "2026-12-18T08:52:45.136258+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "8076",
   "name": "伍豐",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "伍豐:代子公司Firich Investment Ltd.公告辭任其轉投資公司Oriental Regent Limited之董事",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MUWRFb0RSUURGaGM4YmliaVVfaG1GRGFFaXhzWDlIMHhlY0M1dGRYUGxqNVdad1NqZWtSaXZETWF2WWVQNGZpTTJxQXh4ZUE?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-16T09:02:05+00:00"
+    },
+    {
+      "title": "伍豐(8076) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zTzFFRmhhUjVIYlZybGFOOVdybTZIVTFwanVManI4ampSbVNPLWxhb2g4QXJhZjh1S0VlQ1o4aC1IOHRIOWFSTGg0NXA5bkFlRUFj?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-16T01:29:10+00:00"
+    }
+  ]
 }
