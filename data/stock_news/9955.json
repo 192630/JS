@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-07T08:25:14.727245+08:00",
+  "updated_at": "2026-12-19T03:04:07.877879+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "9955",
   "name": "佳龍",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "三大未來攜手美琪瑪、名仁X佳龍 都爲搶占戰略金屬商機新藍海",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0Nk1KbEZBcmZZV2V0MGY3QzVhWTBEUmx3QkFhQ2c4U0V0VUh2UzFQNmVzODBucmxIVHVDQVBJNmRGZ09OU091NVZCcm5qQTQ?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T10:13:25+00:00"
+    },
+    {
+      "title": "【佳龍法說會重點內容備忘錄】未來展望趨勢 20261215",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IS0NlaUZpUjNHdnJsNlVoTXpLcldKVy1uMF80ZGdITVlNUl9oMlU4a2FmTWpmY0MxUnd3c25BZnJYdm9YNDR5WVFNVExha3dkQzdIZTREQTBDbkp1NlZjckN2dDNZVjA?oc=5",
+      "source": "富果直送",
+      "published_at": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "title": "佳龍11月營收1.15億元年減5.19% 1—11月達15.29億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PZ09tZ2VjTDliWEFYbkhDTVJGVi05ODZFYWhIZ05iWmZObnFuVDhFQURiMzFISVRRMmwzcWYtVnZsZzMxbjFWRmI2c2JiTmM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    }
+  ]
 }

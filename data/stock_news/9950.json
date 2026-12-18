@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-07T08:25:13.877529+08:00",
+  "updated_at": "2026-12-19T03:04:07.040649+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "9950",
   "name": "萬國通",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "萬國通:公告本公司受邀參加福邦證券舉辦之法人說明會",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4NGFmRlc3OHppY2ZaQU9HUkRZaTZTRk8yZ3JzTVc0ZEs3aWU2NjJjOWZnTW5aTUFKdVEzQ0JNVzM5RFRYb0xGM2xwM3YtaGc?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T06:55:18+00:00"
+    },
+    {
+      "title": "萬國通11月營收1.20億元年減9.61% 1—11月達19.84億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52RjVyQTk1TG1Eb3duMUp4UXpzR3FycS1POWFMamxGMUwyX1NyTlNsT0RKaGVuc0dwWDExejFGRFM1T1JkNGxENjl1cnFjNm8?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T11:10:02+00:00"
+    }
+  ]
 }

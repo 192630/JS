@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-07T08:25:13.092858+08:00",
+  "updated_at": "2026-12-19T03:04:06.232299+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "9946",
   "name": "三發地產",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "三發地產(9946) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0VmNDV3BRWFNBNHdUMFpjMTllbUVsdDJkaU9ZdDJzc2U3N2sybjVZelBqRHZaSjg1QU43NHRfNUJEbjctVWhfZ1RNNVd0S2xUY2FJ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-17T11:01:25+00:00"
+    },
+    {
+      "title": "三發地產11月營收0.38億元年增887.93% 1—11月達28.74億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WdC1sY2N6VmVqVVJ0bW9UaHhuRkRLUWlrQnNycThrMERYVjZPekhzZVY0dlJYTm5fWTRaZUhOYjV4V3E5eFJRUnV6Sk9tVHM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T11:10:01+00:00"
+    },
+    {
+      "title": "營收速報 - 三發地產(9946)11月營收3,797萬元年增率高達887.93％",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZV3RKalVrS3pLc01Ydjg1MTRNSjhva0Z3ZEU2VFg0YTI3NXM0S1FkdHowVmlRc01UcDd5Q3hpQTZXc1lOc3BGVTliUTI3Ums?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T10:20:36+00:00"
+    }
+  ]
 }

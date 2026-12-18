@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-07T08:25:35.355182+08:00",
+  "updated_at": "2026-12-19T03:04:29.002637+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1109",
   "name": "信大",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "信大:公告本公司召開法人說明會相關資訊",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zWHRlVDdrb1NFMmVpdzYyRld4SS14a09jZGJueEU3dmVLNjRDeWV2YWMxa0lNUlduREFpbl9xMFlSdm5uZlV4WmFZdjZTWjA?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T07:18:07+00:00"
+    },
+    {
+      "title": "【營收快訊】信大(1109)公告11月營收",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EYnVwSWtaaXJ2VW16VU1ZcEkzQWx0WXQ5WUd2QzE3Mk91T29oelNwRXM4RE1lM0tPLVFTV0h3Z0c0SXRnTzJBcmY5SGRzNGtIbGdBeHMtSVY?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-10T10:15:09+00:00"
+    },
+    {
+      "title": "信大11月營收2.98億元年減16% 1—11月達32.64億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYVTZZbkluSFhlM251dXNTRVM5eV9MMW56NHNKUnUzOFR1a1ZSSWEyRHFiaFJvOXp3TXZ3OWVvcWljOUFxeWRTbC1KUG1fSms?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T09:40:36+00:00"
+    }
+  ]
 }
