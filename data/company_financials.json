@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:32:11.397826+08:00",
+  "updated_at": "2026-12-18T23:12:05.042071+08:00",
   "source": "臺灣證券交易所／公開資訊觀測站 Open Data",
   "source_urls": [
     "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -19,7 +19,7 @@
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_mim"
   ],
   "latest_revenue_period": "11511",
-  "company_count": 1394,
+  "company_count": 1393,
   "unit": "新臺幣仟元；EPS為元",
   "companies": {
     "000104": {
@@ -24132,22 +24132,6 @@
       "cumulative_yoy_percent": 9.220145081723654,
       "revenue_note": "-"
     },
-    "6851": {
-      "code": "6851",
-      "name": "立視科",
-      "market": "上櫃",
-      "industry": "其他",
-      "revenue_period": "11511",
-      "monthly_revenue": 25747.0,
-      "previous_month_revenue": 21074.0,
-      "last_year_month_revenue": 21420.0,
-      "monthly_mom_percent": 22.174243143209644,
-      "monthly_yoy_percent": 20.200746965452847,
-      "cumulative_revenue": 237270.0,
-      "last_year_cumulative_revenue": 254889.0,
-      "cumulative_yoy_percent": -6.912420700775631,
-      "revenue_note": "-"
-    },
     "6852": {
       "code": "6852",
       "name": "精能醫學",
@@ -26362,22 +26346,6 @@
       "cumulative_yoy_percent": 74.40463839316236,
       "revenue_note": "-"
     },
-    "7978": {
-      "code": "7978",
-      "name": "明昌國際",
-      "market": "上櫃",
-      "industry": "其他",
-      "revenue_period": "11511",
-      "monthly_revenue": 267942.0,
-      "previous_month_revenue": 0.0,
-      "last_year_month_revenue": 195776.0,
-      "monthly_mom_percent": null,
-      "monthly_yoy_percent": 36.861515201046096,
-      "cumulative_revenue": 2784998.0,
-      "last_year_cumulative_revenue": 2259075.0,
-      "cumulative_yoy_percent": 23.28045770946073,
-      "revenue_note": "-"
-    },
     "7982": {
       "code": "7982",
       "name": "森森燒肉",
@@ -26593,6 +26561,29 @@
       "net_profit": 6868147.0,
       "parent_net_profit": null,
       "eps": 10.63
+    },
+    "8058": {
+      "code": "8058",
+      "name": "耐特",
+      "market": "上市",
+      "industry": "其他電子業",
+      "revenue_period": "11511",
+      "monthly_revenue": 312738.0,
+      "previous_month_revenue": 251653.0,
+      "last_year_month_revenue": 220349.0,
+      "monthly_mom_percent": 24.273503594234917,
+      "monthly_yoy_percent": 41.92848617420547,
+      "cumulative_revenue": 2701420.0,
+      "last_year_cumulative_revenue": 2239249.0,
+      "cumulative_yoy_percent": 20.639553707515333,
+      "revenue_note": "-",
+      "profit_period": "115年第3季",
+      "quarter_revenue": 2137029.0,
+      "gross_profit": 619825.0,
+      "operating_profit": 224646.0,
+      "net_profit": 174203.0,
+      "parent_net_profit": null,
+      "eps": 2.53
     },
     "8070": {
       "code": "8070",
