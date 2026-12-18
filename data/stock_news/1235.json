@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-07T08:25:44.212109+08:00",
+  "updated_at": "2026-12-19T06:54:41.549380+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1235",
   "name": "興泰",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "興泰:公告本公司自辦法人說明會訊息",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XSll6MjFKU0VoSEVMam4xVWJTR3FzWHIxcS1qRi15dTN6WDVjTWNGNlJEVk4zbkxSSHlyeGEwbFk3SjJxY3YxRG9KMkV4ZW8?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T10:05:48+00:00"
+    },
+    {
+      "title": "興泰 2026-12-16 法說會",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSklfSEc1QkhwdDlWUXpBZ0k1VG9iVHJKQmpLQl9hbTVWSi1YV0l6Y216Z1pmMmdTdk15aWJtM3Y1QzNFN0E1UGVTR0JKOFVMTl9zYnJfQ191Z0l3QllNNnpGb0lDY1cxbGlHOWpkS1lJUlpibW80cTIyMDVJcVRmSDJqWkQ?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "title": "運興泰集團(08362) 月報表",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0VLVkdtTnE3bFJSbFZUSVAzVFZfTlhpUWp6MDdfc0l0WEJyTFlvZzBpRl9PeFFfUXg3R3dCek55Ql9Pak1lNzBZYVpqdHZSVkRNa0RheklTVV9uSENId2tBQUF1bXNYT09vdFM1REpxbFRxMllQRWgtcVg4OHR1bHhia1RGSno4YURCeTFYeXZ4WWpybUVDeEZmaUpWaC1WMkVzZkgwX2ozNlhkTlJhMGdmdFJxM3o4bEt6TnVkY2lxd1NFOUhGWkxBQ3pvd1dDbTktRA?oc=5",
+      "source": "信報網站",
+      "published_at": "2026-12-01T08:00:00+00:00"
+    }
+  ]
 }

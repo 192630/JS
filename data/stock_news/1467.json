@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-07T16:46:04.817468+08:00",
+  "updated_at": "2026-12-19T06:55:17.337740+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1467",
   "name": "南緯",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "中國地震臺網正式測定：12月18日15時06分在印尼薩武海（南緯9.80度，東經121.4",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFVicWtWM0h1VEc0enFJalZZWTNySmVGLWdPdmtfR3hiQmpuT3pmMGU2VVJ4VnJMeDFSQi1ZcFZIWmM2M1JnUWhwRE5Qa0lEaUdTZHdzMmEtN1JLLTlIa0staFQyaWpTOHRPaUlEcDhrcDlZX1BPTDBpMXBlNHdYWDlDdWEwaHktQzRPUFJXNWM4TUpzRDdpN185MExyMXRHZDlVd0JmamNaSFczNnBiNlJYT0wyN2ZQSUE?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-18T07:30:42+00:00"
+    },
+    {
+      "title": "南緯11月營收4.47億元年減12.58% 1—11月達48.24億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HMTRuRVdINVpBQ3lkcjZCYktEVHZTdzVlM1pPZDNKSnN6Qko0V3pVWldYTkp4bHFEcFdSUEQ3Y2FVRDB0cXJiT3YwbXZtLWc?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T10:44:42+00:00"
+    },
+    {
+      "title": "投保中心即日起受理南緯實業案、原興櫃公司法德生技藥品案投資人求償登記| 公平待客評鑑| 商情",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZZ0w4VWpBOUFsWFpDWEtFUFN5TmRrOXFqS0VWbDItODA4UnQ4b0szTzZ0RkFCWjRTWUs3M3I0YVREelQ5Wm52Y1FQXzJ4TVl1VU9kb0VtS2RMUQ?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-11-23T08:00:00+00:00"
+    }
+  ]
 }

@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-07T08:25:45.038615+08:00",
+  "updated_at": "2026-12-19T06:54:42.606790+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1240",
   "name": "茂生農經",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "茂生農經 2026-12-14 法說會",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTlnWDNIcC1XY0QtX0F1dUZzcldtRmZWM1ZjcEhwTDY2Uko3eE00VkZlTDdYZlR3aWprVnQxbkVyMVhycVliTGRwaHVxZVZsYmRreDItcnpnM09lZ3B1VjdCaURNUEtWMWxPN09jMUNQOHlDdlExd2NiUXRHM0Z5X3RlVWQ?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-14T23:39:49+00:00"
+    },
+    {
+      "title": "茂生農經:公告本公司代理發言人異動。",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41eWNqT2NYSGMyRmcybjJ4UGQ2SV9FNVpyRnZGTDlHdkhsUHZWV0s4M2tpX3hxcHRHampsWGVxUmRDOVp1WXoyeUViX1BvZkE?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-11T10:17:05+00:00"
+    }
+  ]
 }
