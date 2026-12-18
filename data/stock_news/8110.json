@@ -1,57 +1,81 @@
 {
-  "updated_at": "2026-12-06T16:59:12.979225+08:00",
+  "updated_at": "2026-12-18T14:48:14.960647+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "8110",
   "name": "華東",
-  "count": 8,
+  "count": 12,
   "news": [
     {
-      "title": "8110 華東 - 2026/11/20 → 2026/12/04 ➡️ 華東... - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsazZ3SXkzVWdOT01fS1RBOVNuOXVWYWlrOExpMFBNamYzaERWTmxKdEFYWmEtS2d1R2NsV2o5T1BKUUVSZU9iT21qRXduMG5SdW5vdVBMZUw?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-06T05:55:51+00:00"
-    },
-    {
-      "title": "如果你現在已經抱著華邦電，面對這波處分華東又被資金瘋搶的走勢... - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qNmVLMi0xXzdldEduRWZlb2syMTNLZHQ1eUlYdk9HNU9zc1VFQnNyZll3dGt6ZjdXQTNDUnBoekItRm1pb0taTlRBcVlCcm9oTjR6Y2tLUm1Ici03eXQ2MW03U0NIb2pCOWdDQVFBOHVNdUdmYjduV3NZTQ?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-05T02:32:37+00:00"
-    },
-    {
-      "title": "8110 華東 - 2026/12/04 ➡️ 華東籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tNDhrMDJuX2lnV2pucmRJMXhITGI5d1RmSGg3cmp0ZFBaLWlVRkxVLWZHZUIwaGhtRkl4NW5ONlVIRVVaNDhuVzJBQ3lqMlZjSFFYMTBkaGg?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-04T15:08:59+00:00"
-    },
-    {
-      "title": "8110 華東 - 2026/12/02 ➡️ 華東籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QRmhxcFlKbTBSMDEzSl9WRzdJeHBsMjNPQTZadnFhQWFuT3JIWnZzNE1Mcm5uZGlSLWk2c2JmWFMxM2JOX1dlNTVJa2Q5eUtuYmxxOWlrSTk?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-02T15:01:14+00:00"
-    },
-    {
-      "title": "華東醫藥(000963.SZ)：HDM4002注射液藥品臨牀試驗申請獲美國FDA批准 作者 智通財經",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WSU1qU3lKTkx6VmRUNFV4Unc0MjFtRm5BV0o1QXJvRzc1QlRJUkZVRDloNEg4Q3JFSDBaUHVyZUJmQ25jaXQtZTdSX2JDVzRLSWpGSS1KV1J6Z1FqbDlMWUJkVThkQ01QSHYwdGdzOUs?oc=5",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "published_at": "2026-11-30T14:46:18+00:00"
-    },
-    {
-      "title": "8110 華東 - 記憶體行情出現分歧？？ - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zYUxFVFNjc2U2c2RkcUhpQkJWNktZLU9TVGhaYlQ4REo0eTlaWXI3UFRGcTM3WUFyVk9wLWJVZm1aakJYRXRjeExlS1V4RmZkRjY4blFJMkI?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-29T23:58:11+00:00"
-    },
-    {
-      "title": "華東 | 8110.TW 股價走勢與即時報價",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2ejczMG1tQ1ZqcUlzbXotek9RTVJNdXNHaUpfVFcyNXVvQnZZSmp6T1ZkWWJuMmM4Sm1iZ3ZZOHhBVWFpUFFkWmViSlBBd0FqU1lNRg?oc=5",
-      "source": "BigGo 財經",
-      "published_at": "2026-11-28T09:23:26+00:00"
-    },
-    {
       "title": "華東重機(002685.SZ)：芯片設計及解決方案業務整體規模較小",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IS2xTQzZIZlVMeHRzME54YnRTcDNTSUNYakhZdU1UYjl1RDNYUWozbmo5VGxwUjJISWVWdDBNUU1ESjNEdVR4OEI3Mmc0UVA4b0VqT1hWV184YlRVdjlGNkNYQUxkSEN0cERF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sbV9ObXJveDJoN2J2RzlSVXB2RWtYVFFZcldoTHpnNXMyMXphSHcwVGZFNGRYTHoyckpUdTdBQnktbi1Cd0hSMVBEaDBOQlZkOUpQMXNSTXJ4RXBBNlRXYXM1WEtWb3VsTkE?oc=5",
       "source": "TradingView",
-      "published_at": "2026-11-27T10:24:13+00:00"
+      "published_at": "2026-12-17T09:40:28+00:00"
+    },
+    {
+      "title": "8110 華東 - 2026/12/17 ➡️ 華東籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BYk1GaWcyU3hPcmlzb0VWT3kwSEtkWkExcDN5TnlLdFlncDBpS19HNjUwVEJCWXFIT3c1THptY2tHSnY3cVRIa0w3dU1WRUFlMzh0emhYdHg?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-16T22:41:32+00:00"
+    },
+    {
+      "title": "8110 華東 - 2026/12/16 ➡️ 華東籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Rc0o2MTllZlBVd2RkTEVCTEd1RzVvZ1dweEhqOV9DY0k0Vk1RY0xXUFdLSnV5SXJPUUFnUGhmbmhBV0htVnpSZl9sbGcwQW5YQzdqbEN0UFk?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-16T15:05:54+00:00"
+    },
+    {
+      "title": "8110 華東 - 2026/12/15 ➡️ 華東籌碼【謹供參考｜部分資訊未顯... - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fSXlRRGVOQzAwUmFjdWZxZ1JET0JZYm80RGlkQXhScTM4NlZ2blpwNDVTakYyZHhmTTBTcHAydGY4bEhENERxcDFmNWlSNHhmcVJfWVhEY24?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-15T14:43:23+00:00"
+    },
+    {
+      "title": "華東重機(002685.SZ)：擬使用募集資金向全資子公司實繳出資以實施募投項目",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80QlJsbGxIa01oZGlyOXlNRFJaMjNhV3ZTR1VEZWJrYTl0VEgtdUV4SlhCTFFYTVlIekljV19nUFFHRkFONmo1VzZYb1VUUm4zQ19QN0FCeXRrdUg1WVZ3eXdYUXVSQ0lVV1E?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-15T12:15:03+00:00"
+    },
+    {
+      "title": "新加坡大華東協基金(星幣)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTHlEUWU0WWtOcUlteTEyMDhXYVVTV3l0RVl0ZGdadXd0ZUtYWG5XSGQ1SlZ3ZFNKZGtDSlNSZjZlbklTMVdWZUVGOC1aamVHY2pMMHlBUVcwVTB0RUI2MkIyZHVGTDBuRno4VVhCVjRBUlVVODk0Y3NWeFRTSk9JLWM4Vkg5T3VIaU9pdWFrYnBSRGxxd2FIYVBjeFNSYWYzTlhPVWM1dFpkaHN5TC0xdjYwczNSOGpxM2lRcEpxWS1DXzlFOHgxZ2FwQkhpVi02c3JQd1c4enJPbDdJQkEydQ?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "title": "新加坡大華東協基金(星幣)-USD",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaW90bFJBYXk0OFY0a1F4MWotUHJSd0x2WU8zUjZIYWNKR2hlWlBEM2UxVE5pZy1QTDBNMU51M3R4ZjRtejFfZC1pTFgtaEs2QVFueUZRT2V1MFh6bXhxckRLMHJBRG4tQVp2eGc5dlUweHN6ZVluaVhLcW9tV21VczV4a0pIWGNLMzgwUEEwal9QdjVIMlYtQlFKWld2d1JSZmYzVjRUNUNwV0VWd2VfUWZvekxKNWZBbWN4SXBXY01XZXRlMmt1ZTRUdElENmVSNVNyWUgxZlMwYk9qQmhnTi1oQ2MtR1lMTHFaWC1GQlJtUEgxV3c?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "title": "京東華東首個服務者之家迎首批騎手入住 5年將投220億元",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93aTFfTXhYQ2h4SVMyTmwwa0FaSXlSdzhiX045Y2RHVWhmRGVCNjA0LXZZNnQyTm9iZWd4N1o1cnhFbk5SNDl3NU14VzB5ckJobFd2ZlcyOTFRUXU3dGZjVXFWRXI?oc=5",
+      "source": "觀點網",
+      "published_at": "2026-12-12T02:11:04+00:00"
+    },
+    {
+      "title": "五洋自控(300420.SZ)：擬投資建設“AI液冷核心零部件及高精密零部件華東智造總部基地項目”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RQTE2MEN6VUU4akljU1dZNXBYc0lDMkYzVHVUWHZTSXgxcUlpRzhqbW9YQl9FSms1RVctdF9xR19LUHdPUXVlLTZIR2UtRDFiRTJhNFNHR2pCTGRCY0lMb09Bb3c0dk9BNU5z?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-11T10:40:54+00:00"
+    },
+    {
+      "title": "華東11月營收8.45億元年增34.46% 1—11月達78.83億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IV1ZnX0NkV0taQk8wdEcwV0Z1VS1OS0UwelNsQVFnaXlxaERNMnlLV0RXOEZSNlR0TzFOZGstNy1CVjlqMUtIWHdYeEZsbDg?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T11:08:06+00:00"
+    },
+    {
+      "title": "營收速報 - 華東(8110)11月營收8.45億元年增率高達34.46％",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yUFBOcWRfbVQzaVh6MTBSaXhRc1ZHOVk2Z28xVmQzSldPZ1NVemhxVUhCdk9JR29sOW1UWl96RWRuemdsV0llbk5fWnRONmM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T10:20:28+00:00"
+    },
+    {
+      "title": "營收速報 - 華東(8110)11月營收8.45億元年增率高達34.46％｜新聞快訊｜豐雲學堂",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVRkhtNDMzNEFoT3JDQ3o4b2pndEpOdGtkVHlVcU55UXdNX0xidUgwSG16WWpraGV5RzRRVFZXR204TTVNV1ZqU2ZMZndsQ3F5Z3c2djlBbkdTRGYwWEx1NnhicWVpV3g4dTdUaFpjTHQ2RlpXQ3c?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-09T18:20:00+00:00"
     }
   ]
 }

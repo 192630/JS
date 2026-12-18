@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-06T16:59:30.169530+08:00",
+  "updated_at": "2026-12-18T14:48:32.653053+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "8354",
   "name": "冠好",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "冠好11月營收0.58億元年增9.82% 1—11月達6.11億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KXzVEdmp4Q1NKcFdYOGhnN2xJcmhrb2FPeTRPbldDUU9YNGpKTEZRazhQX1R2aEt6b1QzZnIyLXhmQW9iX0RPQlpKSVc2WUU?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T13:11:58+00:00"
+    },
+    {
+      "title": "營收：冠好(8354)11月營收5797萬元，月增率10.52%，年增率9.82%",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2c0OXFOTXZBRV9vSlFUZy1KVmZmdjNyNDVvVGgya3hjdFl5am1XZVBHdjY5MVJ0NndVcUpiLS1xTF9rMzNLRnNQU184UXFqaE43V3FIN2M3MjktMTlpM1MzV2NpTWRtcEc2V3NmYVZYNTdCVEdXdHdnSE9uajdkYVN2VENJb0py?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-08T07:53:00+00:00"
+    },
+    {
+      "title": "【營收快訊】冠好(8354)公告11月營收",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HOGxkZmFFbXBMWUs4U193N3p6eWw2UHRsMzB6Ujh3WFNZQW5OZU01TnltWU94MDByUXlVdlI0bV95bzEwY3doSFNISXo4cXpQQl9EMUpEaXA?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-07T08:00:00+00:00"
+    }
+  ]
 }
