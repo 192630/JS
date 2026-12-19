@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-09T04:38:25.031939+08:00",
+  "updated_at": "2026-12-19T22:24:12.653950+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2250",
   "name": "IKKA-KY",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "IKKA-KY 澄清媒體報導",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91ZHFLLXBYcld3OUdPMnJ6cnBPdkszM01ST2hEVHlLN1Jfc3RXejhEZHphUXA5SzItZ2RGdzUxbEtSb2I0X0RTZDRZOVpmeC1WNklwQjV1enQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-18T03:46:38+00:00"
+    },
+    {
+      "title": "IKKA-KY明年東莞廠可望轉盈；攻非紅機器人商機",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPLUV3QXlpR3ROUmQ1ZllZVTAxcG52dkQzRUduN0M5bXlvLWFrVUpmdGJaS2NzRnQxdm41OUhERnpLRU9oNHZBNHZWMGNMdEg2dXZOTmE0UUs5UDN1QjlvaVFDRmxWY3V2NXFlUkY5RVFTYmhUd3dzODh2MDVwNEExUTFETUdWbER3V1FxZURaUXFoLVFtZWFfc2VuZGNNdVBZRWNXTDlVZWVmWEZtaTUwMUk3ck1jWElIYzN4YXJqTnJ5WE9rWm91M1gwMDNlNGFCQ2RoLTNFbHlDNnlTVWNocHg5V0U2NkJGZEFSNWRaeVBTX2tMVVNqR0tZUnZBbWdsbGhlTzBsSTdOTFNCUXRjU3UyMVJ3NjJHZHFuNGtvWVh3Y0tVMVhHWm1XNndJV0pMVWc?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-17T08:52:00+00:00"
+    },
+    {
+      "title": "下班 1 分鐘：《IKKA-KY》12/14 的 K 棒在說什麼？",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rN2tQSkN1OG1GX0xoVXo4ZkVLbE5kQm9EUWtyaDhwbFpBVThiZ24zdmExcUpwQS1hS2VmZU1iSjNUV1lxQW8wUlI5OWFuemNwT0k4S1RBZTM?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-14T23:12:30+00:00"
+    }
+  ]
 }

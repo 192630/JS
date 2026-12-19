@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-09T04:38:07.874718+08:00",
+  "updated_at": "2026-12-19T22:23:57.479940+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2073",
   "name": "雄順",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "營收速報 - 雄順(2073)11月營收1.56億元年增率高達244.08％",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40eDNCRHVoQmUyeWNSN2FnTjNTQURRY2VTNmZlYUU2TTl6ZmhRamtoNWZ0T1NfRmdyRUFkVWFUQkxydHl2czJGQkVPaGxqQ0E?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "營收速報 - 雄順(2073)11月營收1.56億元年增率高達244.08％｜新聞快訊｜豐雲學堂",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zZEF3RHIxTWVmN0dpNmxCV09pSVNkVWw2NVVmbi15NmtCVlZKRUhhSkVsNThRVHBCU09Jb3VWVjdpRmFZaE1FTVAxS3NQWDBpZ1FHQzBUaHJZenBZaGxXSmdUVHFHSGxsMVdOSW1KU3ZyS21EeGc?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-09T11:50:00+00:00"
+    }
+  ]
 }
