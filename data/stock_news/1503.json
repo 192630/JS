@@ -1,21 +1,51 @@
 {
-  "updated_at": "2026-12-08T07:03:23.606565+08:00",
+  "updated_at": "2026-12-19T10:22:27.198765+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1503",
   "name": "士電",
-  "count": 4,
+  "count": 9,
   "news": [
     {
-      "title": "士電(1503) 個股概覽 | 個股 - 股市",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CX1BnaFdmN0tXVjVERHRiNnFwWENlUjJSd05oSnhFUGhzSkNrZDhXWnAtWEU3UlJBNFF0dmEtZHhDc2RMZlJ1UV9sanJ6V29mbjVB?oc=5",
+      "title": "外資目標價780元！「這重電大廠」在手AIDC訂單看200億元法人估EPS衝刺22.8元…士電、東元也被點名",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNOWNLenE4enI3YWttWWl3MDFHMTBkNlhEaGptcE1IZ2xyZGFNbXZ4bmFLMldIc0ZMR2pTek1wQVgxVGFicENDZ1NoTkhHczN0OWVUTzIzRF9CZXNFa0FOMnhlblZRRTNQdkZ3UHRrak0tYkozZEUxOUJGTE5iWndvYnFzWFdZUkQ1SUYzVVRQUXd4N24tMzYtN3NYdGxYRm8xQldacEdqRng5djE4cU5FeF9YT3lFczJfLW1WM0F0c3YzZ0huLXFudGFqa3R6VUx4TVBrQ09GNVlmOGkybXlYem15c0Y4Rk9wMVRJdGJ3cldnMWVpc282ajlqNFdqUEdBN2E3aGFHeGNuVWJMTUhGLXNyd1M4WXZobkNodHVCam5lQUhUc3dMNHk5WWUtYlpOUUstNmpMR3J3RW5wU2ZxWXFPR3lMZ3FsX1hldHpaQkFhVjY4MGM5M0NRUmIzTkhNMlJuS191cDRMSFlCTVRySi04Z1p5dFVLNTRjbFJnOUVReWVBYlE5TTdnU0Q2U2I3X3RNN2VR?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-17T05:38:31+00:00"
+    },
+    {
+      "title": "1519 華城- AI建設放緩也不怕華城士電東元漲贏大盤法人揭重電2大成長動能- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ydXFqeHZvOHlqQVZURWZFV0ltRVlWX2x4eGtCM3I5U0xOTGVORElWVHVWZ1l3Yy0wczB1cXk2aGpBNmpBcEFEVzVyUU1hLTRjZjRMeXRJVlg?oc=5",
       "source": "CMoney",
-      "published_at": "2026-12-05T00:49:54+00:00"
+      "published_at": "2026-12-17T02:11:25+00:00"
+    },
+    {
+      "title": "士電 | 1503.TW 股價走勢與即時報價",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZQUZmUWJFU0QyaVhqQW1TbEZFaVg2MUdTa1VGZFV1SUFOY00xaHVENkxQeV9iaWdkbHdUTEc0ZFE4WENDTC1yVGN0SUZCc0sySVRKXw?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-16T22:44:01+00:00"
+    },
+    {
+      "title": "AI建設放緩也不怕？華城、士電、東元漲贏大盤法人揭重電2大成長動能：它產能估增80％ - 上市櫃",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OeXRJaTBuclhuTWxuZVRScFNmbm52VXRaQmhScGR5LVRJNDZMZVJ1ZE9UbGxVZXZWWHFReDZ5TXh3RDVXcGd3MjA3TThEV1VMV3p4ZUtORmIyWV90eHVYNTNUalhJVUFJVlE?oc=5",
+      "source": "旺得富理財網",
+      "published_at": "2026-12-16T22:30:10+00:00"
+    },
+    {
+      "title": "重電三雄反攻！華城強鎖漲停 士電成交量放大2.58倍",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqR1hvWWo5RzhvT2JmZmh5bDBMNE1jSzdwSDNwa1lBSjJ2Zjh2ZzZHY2VsSU5QYTV1MktpdVVFVW9lRlRDUnJMS3NsNkw?oc=5",
+      "source": "聚財網",
+      "published_at": "2026-12-16T07:21:00+00:00"
+    },
+    {
+      "title": "重電雙雄營收撐竿跳 華城、士電11月分別年增33%、22%",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNkJFYVpGZkxuMGY3eS0yWmlvS0dSU19MVUZLVllGWlB6eGdqRGpyckJPVEdKSG4zeVlUX2NKN1ZJWWVXUExTOHBQT3VDbzNTZWJjbFpRU1d5Z9IBX0FVX3lxTE5nSmV1Z0FqY294WmNqUlRiZks4dE5jRTFTTDlWR213YmdkVFJSWmp5Y3ZpLU9sTzlURWFVQzN2YU4wUFIwa0t2V0NfdHZYQUI3dDNXbFhKZ3lNWFI2V2Nn?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-12-10T15:37:52+00:00"
     },
     {
       "title": "公投通過同歡慶！電力股加高、系統電等今飆漲停 士電等多檔齊漲",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91YUV3eGZjWUdteXZ2T1Y2Vm1rLXd4VFZuQTJQMTN0aUxYY21ZeFpZdlM0bC0yZnFqaldKTTBhRDlYUHZMbHUwazU4Y1Fxb3c?oc=5",
       "source": "TVBS新聞",
-      "published_at": "2026-11-30T02:51:00+00:00"
+      "published_at": "2026-11-30T08:00:00+00:00"
     },
     {
       "title": "重電股迎黃金10年！AI卡在供電瓶頸華城、亞力、士電、東元、中興電、大同…大咖法人：不推2檔 - 上市櫃",
@@ -24,10 +54,10 @@
       "published_at": "2026-11-20T08:00:00+00:00"
     },
     {
-      "title": "10月營收PK賽》華城、士電、中興電、亞力、東元…重電拉回該撿誰？法人目標價來了- 上市櫃",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55dEJ3dURfUjVXX2xvTTA4aktqNC0yN21pRkJVLUVCTDNhZUM4bk0wZnlISXRyQTJLWGZzQm9ET3hFWE55Vm5SWVNJUnZnSjZIeFExQjJBejhXaGRSRVpIQ1hWU3RNd3g5X1E?oc=5",
-      "source": "旺得富理財網",
-      "published_at": "2026-11-13T08:00:00+00:00"
+      "title": "【即時新聞】最新富邦投顧點名士電，AI用電複合成長3.6%，受惠電網升級商機！",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1ktVXR1cURuSVVodDFnSzZhUGtnZUYwRjNRaXJSRHhHMkl0X1hTUFEtUnkwMVRWNmNuc0ZzWFR6VEFlNjNNcHhqVVdwSXd5T0g4eS11eFYxV2NqZlRraFJaVkRJcDdLcDZBMTg0RHVndXRxWHcwWFVPN19Hc2FVN0M1TXZXeGcyZlJfcnkxWlA?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-11-19T08:00:00+00:00"
     }
   ]
 }

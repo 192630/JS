@@ -1,33 +1,75 @@
 {
-  "updated_at": "2026-12-08T07:03:43.956868+08:00",
+  "updated_at": "2026-12-19T10:22:47.663269+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1591",
   "name": "駿吉-KY",
-  "count": 4,
+  "count": 11,
   "news": [
+    {
+      "title": "【12:23 即時新聞】駿吉-KY(1591)亮燈漲停，市場聚焦營運轉型題材",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2V3VjhzYzQ0MHBpRHlPS0JpREJuREt5M3NwY1U2N2VSeWhHTGlNQ2NjS2luZTdWUEJfQlgtSWdtVzQxWDJTaUNxbnhDc2tlZDA0OGl3ZktOX3hua2xQTDFVVEVMQXVLaHpyTG52dGlEdl9wSEZOT2U0TzJZcUJPemp0c25CQmtVZ2ZEcnFn?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-17T04:33:55+00:00"
+    },
+    {
+      "title": "【13:14 即時新聞】駿吉-KY(1591)盤中走強，市場聚焦營收爆發與轉型進度",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDVHblVnTGQzS2xIdmUyYnNpTl9nT3dSanVHNnBhaTRoZXpLdnBPTXhyZzc2T1RJVjdlaWEzTnlYdElFZXdTXzJjaUE0YkEtdG9maUtndXJuTGNqR1cyWDA2YU5ObjFjVzNUY2o5NzBFVjZoQ3Y1T25qcm9GZjFTMDlwNHkzMk40QV9WYVpB?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-16T05:18:14+00:00"
+    },
+    {
+      "title": "駿吉-KY:本公司有價證券於集中交易市場達公布注意交易資訊標準，故公布相關財務業務等重大訊息，以利投資人區別瞭解",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBISmtDS1NteWVkbWVQUzhHODNrWDk0OXU5VWc1SVd4QUJLaU1uNTh2dFBZSE1oZ0V5NDBNYnVBTTZBbVo0NEREaWd6TGlRMEE?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-15T06:04:42+00:00"
+    },
+    {
+      "title": "《電機股》注意股：駿吉-KY 近5日漲29.29%",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXRJMTYzYlFoZ3BLeXVPVVpUWVNCTnl4UmFaNXRxMWlOaU9kOGQ2UDRQbC11TTY3YkhMRDE3Z3pLTXVjbnhIOWZkb19KbXVsOVJhSFBHcGs2UlNnTUNybTExN2lvNmFMY21kTVZLVXljdzZtOU1CelQ0eXRSX1RUandDcm5fUkFC?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-14T23:55:00+00:00"
+    },
+    {
+      "title": "《電機股》注意股：駿吉-KY 近5日漲30.98%",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3VOVFdOUVB2ejIzRF8zX1J5YmhVMGtudGQ4cm9ibXBnckdpWmNOTExLN1ByalNtWUlfaVY2akJWczRmX0xTSTRibHA4dDEzQ041SnFKUUVSZy1tUG5IckROZ2dxYjFMd1ZOMjBkT1dDRXNKcEhSUmRQcWx2TTdTV3lVb1Q0b2cy?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-14T00:03:00+00:00"
+    },
+    {
+      "title": "【11:40 即時新聞】駿吉-KY(1591)股價小幅走強，法人買盤延續成盤中焦點",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0FnblFIWVk4NWdkb3RoNUFQcWZTaEtKdHpIYlVILXBoVkVQS2dTVzNPcGtrLUEtRzBCbFI3cWVZZ1c0clhYWHhBdFhDV3MxNThsaC1vaTFrNnRjRTFLcXdqbGdXOFZwYllhVm1OZXYwV2lxc2xqbC04Q0tYVy1kUE9vYmtpeHZSUlE1VjNB?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-11T03:41:09+00:00"
+    },
+    {
+      "title": "【11:02 即時新聞】駿吉-KY(1591)勁揚逾8%，市場聚焦營收爆發與轉型進度",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTl9iOU5QSmY1aTB3SG5kVUVmWmtTUk1reHV1S1QzbVFPWVZIY24xVUl4R2RFY0FBenlGZHRRV0VqVWVJUTFxQkpTV0lhN3pIX0hYbGZ4am5JSlFtdE9uQUZrRVRCOWN3SFlFdjhZdWpRMXdVOEk2TE9JR1czYzgxZVRBZVZSNEs0UHNNblBB?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "【即時新聞】駿吉-KY轉型成效顯現，11月營收飆升年增逾487%迎來正向轉機！",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MeUFCYzlrWFhvWm9MN3BSZFYwZDh3UU9fYVRMUHJZUVlmMDZwMXZYcmRVT0FueTVkNGRjTEZHbEgtVW5wd0NiOEh2dXBHU3dYenlyUl8wS2k?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "title": "【11:01 即時新聞】駿吉-KY(1591)盤中走強逾7% 聚焦營收成長與短線反彈",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORUJyU0VTVF94NlN3WWk0aWgtMGdzUzVCWk1ldTZIb29lUDdWTHlDY0trRDllVmxpckFVZEhMS3ViMUxqQlZmWjVDejQ3Xzl4N0ZtcEpWYTQtNkNHWlVVelFmbUVEZTlsWi1XaGVFdnlmeFk3RktnZDllb1FMR0NPTjNGUTVkV25yYXFNRUN3?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "title": "【即時新聞】駿吉-KY11月營收年增487%，第3季本業轉盈展現轉型成效",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWnkxcERLTklTa1JheU8yZWw5bGRPN3kyYmNaOEQ4Xzc5RzV6eWNtYTBKOFVhek5ER1kxWmNfajVIQlR5ay1sT0IzaHJ2SjNmVWxnUl9TZE1VRFJPMWhDM1czQU02dFJqbTZJeVpHal9xSUxXMDFPMlFLRmF3Zjl3QUllcjJOcFp5V0ZyamlCTDQ?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    },
     {
       "title": "【09:30 即時新聞】駿吉-KY(1591)股價走強，短線買盤接力氣動釘題材",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdW9Ccy14WU9DYXZwb3JyN2tyVVlGaTEzWkhXT2F0anVhYTdaR0VDV2tJYTM4UXd1TGNaTDhsV0lncjc3YmtVXzBpejNCaHNIUko3M245bEN6bHZKUHZ4VUlUYTIwdzlic0dVMV94MEVldkZ5Sk5WY3hrVThFMXl0STFRZzc1Z0x3TFJEZDZ3?oc=5",
       "source": "CMoney投資網誌",
-      "published_at": "2026-12-07T01:31:24+00:00"
-    },
-    {
-      "title": "1591 駿吉-KY - 胡德立將破繭而出。千張大户人數和持股雙增爆漲拭目以待！！ - 股市爆料同學會",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GN0gtRU9BV3FteVVZeEFQaGJRUjF3ZnlfZHRvRmFKTVBSSENkaDVYVW44d251RWJ2MFQ2aWxXYm5lQU9TUjJNam5zNUlBRTBxY2t5VWJqNkI?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-22T02:25:41+00:00"
-    },
-    {
-      "title": "董事會：駿吉-KY(1591)辦理115年第一次私募普通股200萬股，認購價每股訂32元",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaC1lcVRqRFFiaEZJc0dnSFpaQnkya0F6RzJublNHc2VINGxGRUJpcHp6ZkVISWx4Ui1Lb0p6NDg5MUJCZlh2RkNHY2JIRVAtSkxQNnVLSjMyamU3QXRoclNKNmdxS2JGelpiUG1fZzl4UU5aRWhlTmxNcEtTTVdNT3BIZ0h1bXJ6?oc=5",
-      "source": "富聯網",
-      "published_at": "2026-11-12T08:00:00+00:00"
-    },
-    {
-      "title": "駿吉-KY在Q3本業轉盈美國市場槍釘接單強勁將挹注動能",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZZmxTM0g1WFdJeXgtRVdtSHN6LXdoS3pkX1hDdDcyLUtLcUFJc0xiMUJIcTRQN0x5bnRQNGZTaFJTX19mQzY3dWNSanp6UUE?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-11-11T08:00:00+00:00"
+      "published_at": "2026-12-07T08:00:00+00:00"
     }
   ]
 }

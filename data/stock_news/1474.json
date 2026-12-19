@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-07T16:46:08.292255+08:00",
+  "updated_at": "2026-12-19T10:22:25.108017+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1474",
   "name": "弘裕",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "弘裕(1474) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xQjhLYjQ1bndlR2V5SXEtY01ydUZuV1pIQUZrTjNkem15MWNDMmlBclZzcHEtR0IwelVMdzV2b09lS1NOel9NLVkwY0VHRmdBNThv?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-14T19:25:21+00:00"
+    },
+    {
+      "title": "弘裕11月營收2.38億元年減4.75% 1—11月達26.02億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XRzEtY2ZudmN2d0VsQl9EaWdhb3FlZW1pNExUNGZDTDBfcjBFV1JlMDkwZ0dXSURRU20zejZGd3Jxd0lmSlBIWWQtQXhkTWc?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    }
+  ]
 }

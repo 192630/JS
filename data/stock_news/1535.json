@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-08T07:03:33.876913+08:00",
+  "updated_at": "2026-12-19T10:22:37.498632+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1535",
   "name": "中宇",
-  "count": 0,
-  "news": []
+  "count": 1,
+  "news": [
+    {
+      "title": "中宇:公告本公司董事長退休",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpdnZOcVBSWE9mVjY2eE9nb2xkNjh5VFBaanRaUF9VV2RXdzl0cm13RUNpcExpT01YcjdCTV9tTnZsd3BmTzR2MUJqaGJRLTQ?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-30T08:00:00+00:00"
+    }
+  ]
 }
