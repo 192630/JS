@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:29:36.101296+08:00",
+  "generated_at": "2026-12-20T03:52:40.444412+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 47324.0,
-      "change_percent": 4.892421179502953,
-      "data_time": "2026-12-19T23:28:21+08:00",
+      "price": 46994.0,
+      "change_percent": 3.116751211051636,
+      "data_time": "2026-12-20T03:51:33+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1563.34,
-      "change_percent": 6.005969448001275,
-      "data_time": "2026-12-19T23:28:36+08:00",
+      "price": 1547.3,
+      "change_percent": 3.28341966186373,
+      "data_time": "2026-12-20T03:51:33+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,8 +143,8 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 47,324.00，漲跌幅 +4.89%",
-    "以太幣 1,563.34，漲跌幅 +6.01%",
+    "比特幣 46,994.00，漲跌幅 +3.12%",
+    "以太幣 1,547.30，漲跌幅 +3.28%",
     "納斯達克100期貨 28,118.25，漲跌幅 +8.20%",
     "標普500期貨 7,372.00，漲跌幅 +5.44%",
     "費城半導體指數 10,194.41，漲跌幅 +11.20%",
@@ -191,16 +191,6 @@
   ],
   "commercial_use_note": "目前免費來源僅供研究站原型驗證。正式會員制上線前，必須逐項確認商用展示、重分發及即時行情授權，必要時改接付費授權 API。",
   "risk_history": [
-    {
-      "generated_at": "2026-12-13T09:16:54.729298+08:00",
-      "score": 53,
-      "status": "風險偏好降溫"
-    },
-    {
-      "generated_at": "2026-12-13T22:33:41.041486+08:00",
-      "score": 53,
-      "status": "風險偏好降溫"
-    },
     {
       "generated_at": "2026-12-14T13:43:32.944900+08:00",
       "score": 66,
@@ -285,8 +275,13 @@
       "generated_at": "2026-12-19T23:29:36.101296+08:00",
       "score": 23,
       "status": "偏多"
+    },
+    {
+      "generated_at": "2026-12-20T03:52:40.444412+08:00",
+      "score": 23,
+      "status": "偏多"
     }
   ],
   "risk_change": 0,
-  "risk_history_sample_count": 19
+  "risk_history_sample_count": 18
 }
