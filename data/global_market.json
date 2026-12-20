@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T07:09:43.415311+08:00",
+  "generated_at": "2026-12-20T09:58:57.646397+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
-    "score": 23,
-    "status": "偏多",
-    "color": "green"
+    "score": 28,
+    "status": "中性",
+    "color": "yellow"
   },
-  "summary": "休市觀察：全球風險溫度 23／100（偏多）。美元指數與美國10年期殖利率同步走升，成長股估值壓力可能增加。",
+  "summary": "休市觀察：全球風險溫度 28／100（中性）。美元指數與美國10年期殖利率同步走升，成長股估值壓力可能增加。",
   "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 47144.0,
-      "change_percent": 3.17093942184234,
-      "data_time": "2026-12-20T07:09:09+08:00",
+      "price": 47022.0,
+      "change_percent": 0.07354881992984905,
+      "data_time": "2026-12-20T09:58:28+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1562.29,
-      "change_percent": 2.9565014342365314,
-      "data_time": "2026-12-20T07:09:09+08:00",
+      "price": 1563.54,
+      "change_percent": 0.06270780758215481,
+      "data_time": "2026-12-20T09:58:36+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,8 +143,8 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 47,144.00，漲跌幅 +3.17%",
-    "以太幣 1,562.29，漲跌幅 +2.96%",
+    "比特幣 47,022.00，漲跌幅 +0.07%",
+    "以太幣 1,563.54，漲跌幅 +0.06%",
     "納斯達克100期貨 28,118.25，漲跌幅 +8.20%",
     "標普500期貨 7,372.00，漲跌幅 +5.44%",
     "費城半導體指數 10,194.41，漲跌幅 +11.20%",
@@ -285,8 +285,13 @@
       "generated_at": "2026-12-20T07:09:43.415311+08:00",
       "score": 23,
       "status": "偏多"
+    },
+    {
+      "generated_at": "2026-12-20T09:58:57.646397+08:00",
+      "score": 28,
+      "status": "中性"
     }
   ],
-  "risk_change": 0,
-  "risk_history_sample_count": 19
+  "risk_change": 5,
+  "risk_history_sample_count": 20
 }
