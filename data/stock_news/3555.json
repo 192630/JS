@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-12T19:53:43.677816+08:00",
+  "updated_at": "2026-12-21T02:39:52.307153+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3555",
   "name": "博士旺",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "被忽略的資安公司！博士旺是區塊鏈資安專家",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LMm14TjJ0cDdnWjdVRHJzUnVTb0ViNXhNRmNKSTlQWXh4MERyclhOWlNqTElISVVXZm91Rk9pMEZKTlBzRUQtVC03cHlmWDhOcXhkQjAwM3Bpd3FWVzQ40gFkQVVfeXFMTjlFcTE0d2JfMkZBMnpLN1dJZ0F2emJxVk9zUHNWTWRKblB6bTM4NURTUHVSbzg1RzBVdDhmYl9iQVJwc3lDU2ZnSlNjUjlTbWRzVmVMaUZvR0ZSYV93MDQ0UW1TVQ?oc=5",
+      "source": "自由財經",
+      "published_at": "2026-12-16T01:24:54+00:00"
+    },
+    {
+      "title": "下班 1 分鐘：《博士旺》12/08 的 K 棒在說什麼？",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2QnpLNUU2a3JvTzNoOUx4QmJUSGVtOGVLejcwcFhWWW45M1hKYVVTOXE2aDlfR2lJZlBLRXd2T3M2ZXExWVktdWx5OEZTaVk5V2xBckNtUWo?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    }
+  ]
 }

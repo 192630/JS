@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-12T19:53:35.152303+08:00",
+  "updated_at": "2026-12-21T02:39:43.786483+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3526",
   "name": "凡甲",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "《櫃買市場券商賣超比前30名 3-2》凡甲(-13.12)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFN6TUNrU3RPSHlscXc4SF9oalBNYVNWVHMxTmVlNnY0YzFvLUpsekViU2pOS09tYzJpZ2lCWnA4clE1YUpBVTEtTWFzNFM0SWRFUlM2MUItNVQzNm5peVZjWFZTQTFLMmJLLWRNTjFtbmREM3EwSzlXRHVnMHJMZm83Q3luSkdR?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-17T23:29:00+00:00"
+    },
+    {
+      "title": "凡甲:本公司115年第一次股東臨時會重要決議事項",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFWWQtNUt4R3NSeW9RUS1RR1JucklKTEFsWi1teXFnTXdmVVo3d25sOFB0QjZjZkFUa0NxMkJNYk1TSDZvM1E0MjYyZncyeDQ?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T05:49:24+00:00"
+    },
+    {
+      "title": "凡甲11月營收4.18億元年增15.64% 1—11月達43.91億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fbWx2QkN6UWpFQjJJb1M0S3lwSmp2VklKcXVKV2FlYWduR3RmbERpN0hHeXIyOFhsRVNadDIyemlOdW5NMEprNUpDZDd3UVU?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T04:50:28+00:00"
+    }
+  ]
 }
