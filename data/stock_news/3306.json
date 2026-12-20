@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-12T06:10:13.401918+08:00",
+  "updated_at": "2026-12-20T21:35:27.655834+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3306",
   "name": "鼎天",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "鼎天(3306) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xbEtzZVlxdmVrNWRGcVF4eVVhSURCQzBSam5kY3o4ZWkzUzlKeGdmQmxMNkpjazVRRGlGQk1XYUFwZFdvbEZCeVN4OEgyM1NyN1Nr?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-18T07:11:29+00:00"
+    },
+    {
+      "title": "《外資機構主要進出個股4-4》花旗環球證鴻海(3306)、華航(2433)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbFBwNkFkUHVZY05jUnhfVVVDcHZFR0ZGUV9uMmNZVE96WElDRzJWXzZEdmo5clBGOHRzMU01MXV2OGtEbXhXSHBCT0hPaGZoZ2RpeXlIWE5Wbl9uTDJPc09sNkVBZXRDOU51NWx3c1JaakpXUkFQQzl0RGY3M0k3bWU4R19tRVRa?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-11-26T08:00:00+00:00"
+    }
+  ]
 }

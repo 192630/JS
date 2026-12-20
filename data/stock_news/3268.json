@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-12T06:10:06.366329+08:00",
+  "updated_at": "2026-12-20T21:35:21.294186+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3268",
   "name": "海德威",
-  "count": 0,
-  "news": []
+  "count": 1,
+  "news": [
+    {
+      "title": "海德威11月營收0.66億元年減1.74% 1—11月達8.73億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcnUzSTlZT1J0N3h3VVRLXzhpdzZ0aFUxRldxVFF4YWhGeDVfQ3p0VE5tbVdpQzhZb0xWMDVOTndjMEk2cHcyZk5HU2lSb3c?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    }
+  ]
 }
