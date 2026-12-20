@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-11T12:31:18.855567+08:00",
+  "updated_at": "2026-12-20T14:40:42.946071+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3067",
   "name": "全域",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "2026數位韌性論壇》中華電信總經理林榮賜：擴大海地星空投資 建構全域網路韌性",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsNmVscWhfZEl1bkIyX1FIdHFuTnFmdlVJbFMycDMwRnZnc0c0QzN3bVVZODVNMWZLaVl1V3lkUEM2UWRlMEVMQ0ZVUVJnRVBlemF3OFlzNnM?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-15T21:30:00+00:00"
+    },
+    {
+      "title": "2026數位韌性論壇》中華電信總經理林榮賜：海地星空維護AI時代的全域韌性營運",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqb3ppbTlDbzFOR0pISUFjd0l3M3ZjRnRqRFFEeDJLd0p3WUl0b1Z6Rmp1cjFxTFNhbUIxSG80aERBMzJzYVA1ZVJXUmxHOG1zYjhhR05GRF8?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-15T04:31:23+00:00"
+    }
+  ]
 }

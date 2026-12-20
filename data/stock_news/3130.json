@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-11T12:31:29.076694+08:00",
+  "updated_at": "2026-12-20T14:40:52.742738+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3130",
   "name": "一零四",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "一零四:公告本公司受邀參加元大證券舉辦之法人座談會",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBudjQ1c3FKNlFuV0czUHcxby1faWhGaFQ3ZTlJQjN5T3hDaHR4T0hER2xfT0puUVF1bklPYUdqVGo2dmJiMmhmQnN6b3dNOFk?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T09:33:56+00:00"
+    },
+    {
+      "title": "一零四資訊科技遭到入侵，12萬筆履歷資料恐外流",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11eF8wakZqUHJsbkdKZ1Q5dUx6VHZDVUFRYnJSMGV3dko5eXRmYzdxalhkMVFTMzhuMUs4T2w0NEEyMU9qcHZxZHE4ZnI?oc=5",
+      "source": "聚財網",
+      "published_at": "2026-12-15T16:33:49+00:00"
+    }
+  ]
 }
