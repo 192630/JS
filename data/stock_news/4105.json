@@ -1,63 +1,81 @@
 {
-  "updated_at": "2026-12-13T12:42:58.983002+08:00",
+  "updated_at": "2026-12-21T06:36:17.333523+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4105",
   "name": "東洋",
-  "count": 9,
+  "count": 12,
   "news": [
+    {
+      "title": "*ST東洋：公司股票交易將撤銷退市風險警示及其他風險警示",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxUGVxRG5SMkp5VG45MlpxcjhidWk5b252cllCZEVVUzhEaG51Y1ZnLUNvUmpjVVdDOXM1emNOZHdOQjFERDRXWkZKUlFCLTJYQXE1LS1kTEZDNC1zZmdXSGtNQ3o1TnBQTXc?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-20T04:00:02+00:00"
+    },
+    {
+      "title": "4105 東洋 - 豆包小乖週誌｜第 2 週（12/14–12/18） - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WZzdGOHFnR0ptZ09Bd3NvZ1F5bVd2dTFRM1YxbWtCZ3d5dXl5RGpfSGhZcVVOWEFSVVRfbmRaVnpGM2NpZkRWaUdKemI2SEc4ZEJoU1YtRS0?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-19T11:52:54+00:00"
+    },
+    {
+      "title": "東洋（4105）站上十年線等回測－熱門話題｜股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TUlBJTUtOQmp4NWNoZC1uOC12SzdzMjZnckpoak03enhrUlFndGs0RWNpX1BBYmxDWGx2WkJtaEVHcmhUUDN0QVRUQ2hUYkhGMTQ5ZVdQREhLZThReVE?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-16T22:59:31+00:00"
+    },
+    {
+      "title": "東洋（4105）主力買賣與融資變化－熱門話題｜股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ELVduUWpwUlFNWlZ1aVVwRTRNQ0lyQXcwR2VMZnNBM1ZRbGNkZko1bklWMlhqTTR5WEk3TmRXTjNGYjBFODMzRUhJRDM0b3pCNWp5ajJBaUJZckZhNHc?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "title": "【13:24 即時新聞】東洋(4105)盤中走強，主力與法人買盤延續",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkF5bGhTV0l5NjhKYm1oOUJVTlY2WTdGM1VRWVlEby1uLTBYT3ZfeGdfSFg3bzEzV2ZaNE9qV19EYlhhTzhidThuZWp5cW1xUlFZVi16bnpIa0Roblp3bzFOUTIwOXR3WG9tRXdYVVlBMUJIZWtRNEdRRHp2bVVrTWtoR1lFanFiWVZ1OC13?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-14T05:29:56+00:00"
+    },
+    {
+      "title": "東洋隱含現金殖利率可期，明年獲利拚增2位數續創高",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQUmJRSTFtRnhiMmY4REtmenYzZ3VQaTBac0pnSnhkUXBzcDhDektMdEFOOTdVRUxNdkkwakNYRzVSQ201ZlY0MnZGMzh3bTMxcFRfYWozTGV2Nm10LXR3RXdYYmhqWVlDVmR2RW9ZQnN0TE0yS19qU2FOZmJtWnZ2TmRrVnVlNEpEdFhSTFZVVVN5dndyM2tocC1BT2xzbkthU0V2N2JyUFAtM2JZbWFSVFBqemhndEk0QTJXLXRkY3JfZEY5d3Y2ZEh2Mk53SzJTemJlT1FFT1VvZG5pN2tkQThuUkxyTWVLWUhHWHdGcWFMMVZVcDlpOUQtcy1LRHdsU0JOYUFvMy1aRTRaMG9tcnZPcW1qU21qOVpQaWJFdWJGX0c3UWI3TXhzUExZX2libWVXN0kzYUdBa3djb1F0ZURlV2FMN2FzeEFFZ0RDR1gyeUFqaXFVaGxFSlBnZWFyNDFkZmF3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-14T04:13:43+00:00"
+    },
+    {
+      "title": "4105 東洋 - 東洋董監事及公司經理人持續增持，進入收割期，未來營運蒸蒸日上- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90Z09xNjNEakZEck95Vl84SEdPem5iUmpXWlhhVDVsbFROWkhKM3VEWHlzclNWZW5OTEhqa2lQc3lHcEpuM2k4eUlmQWJHMVdRWUtwZUh6aXM?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-14T03:02:30+00:00"
+    },
     {
       "title": "【11:17 即時新聞】東洋(4105)小漲守在85元附近，盤面焦點在法人與主力買盤支撐",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjEyWnRubmpheUNPSzJESXFVU1l4RkR0RGl0b0RRSVJuQ2VZeVlVaHBsdjgtTTZ4X29pNFJuc0JzOVI5cmdVVllZckJBa3V2bjF2aGZaNDJpVlFycXFtMzVPZHRjaW9wSFdGSXk4SXNid1RlOTVWM0lzaTJxTUhzSjJmOHFaMG8weFdWS0dB?oc=5",
       "source": "CMoney投資網誌",
-      "published_at": "2026-12-11T03:17:45+00:00"
+      "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
       "title": "4105 東洋 - 買在一年最高價的東洋,錯了就砍在80.47 - 股市爆料同學會",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYellPVzNNRnV4TUI1UzJXRG15Tkh4NW1uZ3hEc2o2amNPLURRUEVXdFZWOGJjT2MwMlNCT2hhQ0E3a3BLdXllVnNaQXVLU2I4Vi1wcHZpbEk?oc=5",
       "source": "CMoney",
-      "published_at": "2026-12-10T12:10:40+00:00"
-    },
-    {
-      "title": "保瑞股價重挫 32％、東洋本益比仍如學名藥廠？CDMO 長約與微脂體技術才是轉型關鍵｜產業熱話",
-      "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxNa1hSTDJRNEUtZnc0M2pUZUNHcGNqbmt5eHBKUTJ2NjZYWVNsdjdEQm83bng1Q3k5dC1Cbm9EWVZRb3gyWnVZdGJNZmxQLXJzTWVHWlUtbVVOMWVfMndYWmxuaVU5RkhlVE4yOTRXLWVhZmNBNUZEd2NtekRhUmxEN043UEcxYmRSZVU4MXBjZ1lldjhHWUljWTIta0o3UVRJNkROU1IydHFKU2k0NXlkcjF0ZUdSdWg0LUJ3cVlRSTVuX0o1ZllCNEpLbXgtRWhNZHZIWGJ6b01tSHRmamRUTVktQzUzR2IyU2NDek1RdlVSbjc2UE5FenRqTVpyWFRVcGJSSmMxVy0xTW9oeHM5eFQwblNxN2o1clJmR1BMRlhEcmZYb2djdl8wUEphQ1YySmNtVmtSNGdsZjV3NnZyRWVQY1didE1GVExyVmJkNFVieWlqb3Vzdnh2SjNiTVNwZXFzalUxV1E0RDU2VXoyeHVlVzN4WkQ3eWhfNUxNdC1qT2J2T0lvTHpya0trbllOLXo1WGoxWGtmM1EweDdBYUVndS01RS1naUFqMEZJOGhTR1hhdlVoY1ZmR3p0S3h5d0RZR2s4T0xtYVVzNkctemUtVHFrZnczTHJfTkI3V1ItcE94bEtOVTBxd2FWaDJhaXRFdFJKcGR0d1haMm1UWENBM2ZDbVd2WW14MTBSSXJUYlQwWV9odTI4X2tWYTFjMlNiTVY0SmVRRFZFRFZGNg?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-10T05:22:30+00:00"
-    },
-    {
-      "title": "東洋(4105) 個股概覽 | 個股 - 股市",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWDdBRjdEaW1KT3JBMzRzVm5DQmJ1TF9vcWdzQmVfUEpGSFk1X1ZCZExuM2gwVjNJbldPaTdxMW8wOFZ1cXB4T0lteVc1a19ZakVN?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-07T06:24:19+00:00"
+      "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
       "title": "【12:40 即時新聞】東洋(4105)股價小幅整理，市場續盯學名藥與疫苗動能",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXc3cWp3VF83dHlYYTBSeWVpSXc1MHMxMnBiVkVCSW9kM21YWVhkdk5iRUFSZlA1eFdtT0o4WFNyc1AwZ0pzbExKa2xTVDZnaW5BaVkzMW1FWGRfMkIzUnZkWGZfMnlOZlhzNWtORW15S0xhUWVpcnJpTTdwYzNKNGFQc291SkwzSUFXUHhB?oc=5",
       "source": "CMoney投資網誌",
-      "published_at": "2026-12-07T04:40:22+00:00"
-    },
-    {
-      "title": "東洋乳神洗桑拿熱暈！全身爆汗「半球滑出」 畫面超母湯",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzMGFvVGJ0ODZOUkdZS05iNWdJYzVsWEhyM3FZMkxyMmx4MkxHMGxlTmc1RDJUUnVLMVBQRzZ3cWxXUDQ0M1Mwb9IBTEFVX3lxTFA4TEdFY3R1YUFtYmd4a3RxV1pDZHB2dlJxTzFvUC04MkFwREtMNlFlTUlTSGhlLW9MZVlqTkp2d1NUenkzd1FGb0lzWDU?oc=5",
-      "source": "三立新聞",
-      "published_at": "2026-12-06T17:47:04+00:00"
+      "published_at": "2026-12-07T08:00:00+00:00"
     },
     {
       "title": "營運三箭持續發威 台灣東洋看旺明年營運",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZFBsa0VVdnVwZURabERpOWwteHhHcnV3ZTJBNjNQNktFU3dqNHkwSHl2b2lpV2xjVmFlWEpCLWVWRXRydDByeVhqVk45akxOS01jZzYycms?oc=5",
       "source": "自由時報",
-      "published_at": "2026-11-25T10:40:24+00:00"
+      "published_at": "2026-11-25T08:00:00+00:00"
     },
     {
       "title": "【10:42 即時新聞】東洋(4105)小跌整理，市場聚焦專科新藥與學名藥動能",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBUllBaEluU3FKNFh1b1ZQVUotUUFHRlY3YWlLc0dWWS1OMmlXdlUtZ1daOEs4Q01kdFBPR1hpYVZNVU1hemtFNjN2ak4teVNyZkZwYy1hT0E?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-11-25T02:45:13+00:00"
-    },
-    {
-      "title": "東洋多頭排列格局- 日報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15cDRXWUtDbXJXMDlzN204eWZnd2ppQnZmUnljZkllZ0tCcTY2V3h6UnV2QlFLdmdfUDlVWEZXdlk1V2pjU1pLSkR4NlNjazFGNHNpOXFRdTdSSTIzNmFJ?oc=5",
-      "source": "工商時報",
-      "published_at": "2026-11-15T08:00:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGFVNkhtTlFJYzlVTXVTeUFwSnEwQ2xTclZ3WVhzRklSUno3UUNJbWQydVE0MVZNS3NrNnRmM0tGLXlGckcwMDJUQ1Z4RFpDVTMyYk9XX0U3RmE0dXFEUWFJeU5CQWNJbHYxdVlDS3Z2Rk1WU1hKYk50UEhTcTRvZlVGd2NySFZDVEY0bUt3?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-11-25T08:00:00+00:00"
     }
   ]
 }
