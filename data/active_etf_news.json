@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:27:32.775801+08:00",
+  "updated_at": "2026-12-20T09:52:14.913976+08:00",
   "source": "Google News RSS search by ETF code and official name",
   "etf_count": 22,
   "etfs": {
@@ -9,6 +9,12 @@
       "issuer": "國泰投信",
       "count": 20,
       "news": [
+        {
+          "title": "1/7 除息 00400A(主動國泰動能高息) 配息快報｜每單位配發 0.03 元-ETF股長",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSE9veHY3NTBaVGRJUEx1cDRPN3M1R2szc2NZZHQteDBfOVhXc2pUOHFfc0NTNWJSeHJSOUpmT3dBdEJFck9zTHRGVFBXMlpQblRpV19LM3ZRU2lNQkt6NDdTWFFhRkUwWDJiTE1CNUlZYXlJYy1oYVp6SkdFSUZ0SQ?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-19T10:01:48+00:00"
+        },
         {
           "title": "14萬股民哭了！「這檔」配息再腰斬只剩0.03元 年化配息率摔到3.3%",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vU3A3dDJ2YWI0eHVtczFZQ2FKeExHWjFwamtPU1NCTGllQnNyeUF6RFZDZmw3ZmIxM3o4dWFjbVdBVjdvMmFyUFVscw?oc=5",
@@ -52,10 +58,10 @@
           "published_at": "2026-12-17T10:52:15+00:00"
         },
         {
-          "title": "整理包／瑤池金母發錢了！00918、00919 創新高 00981A、00929 等 ETF 9 月配息、最後買進日一次看",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qNmhXc251NnZ2TzdEblhkN2F2R2tiaGo0dC1uSkVNRVotRkdCV3ctZGxIeWFtalBTeXVVMjA2NlNxajdKMDFKOWVnR2p5a21Vc1VIaGtSUXhuYkxa?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026-12-17T08:00:00+00:00"
+          "title": "12/17 ETF 三大法人買賣超日榜｜合計買超最多00406A(主動中信台灣收益)、賣超最多00918(大華優利高填息30)-ETF股長",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHBjZDlEWjljYWVBV21hWUgtVDF6MGQtN0VyT0xFbVgwUUdUOGdWRTdGdHZpSlRFVlBFRGNaY1NSZVZtM2JpT01DRHk2X3dyYnF1dlJjSUpSVU1DTHlqMmpWZnpselZ2YXUyLUVxTUVpMElOQXVKVmt4b3loQ0hGdQ?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-17T09:11:48+00:00"
         },
         {
           "title": "12/16 00400A(主動國泰動能高息) 持股異動｜刪除 1 檔-ETF股長",
@@ -71,7 +77,7 @@
         },
         {
           "title": "00981A、00400A大砍配息好難熬！台股第4季重挫慘跌專家教納009826與平衡基金穩配置| 存股族愛ETF | 股市",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53M3lPVnlGbE5rS25pZ19FNTlyUHpXLTJTT3lpWjR2d0picmM5cmFsbmlFaEFfdE56OXZEcFB5NW1lUWh0VU5YUXBSMlZFdkJVekw4?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uWG9zYUoxWnNBb01NcFN5UTRLeGQzd2g0MU40dy1xRzZtY0VlZG1GVnJDTWtaQkpNd1ZXV2taR3dKWkluQlhScGx2SXB5cndaWHlTbGRLWks5S1E3djgxOVNSSlI3VjJOa29aT1B1RmtWZElCekE?oc=5",
           "source": "UDN",
           "published_at": "2026-12-16T07:57:57+00:00"
         },
@@ -80,12 +86,6 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00RkxhdUU5S2MwTThmRHNqX01GT05KT04wcTVtMWs5aFkzNjBISjh5ckEtb2hTNVBHSVRWLXB3ZHF0UTFqbnJjMEJIVldLN1BFTVM0?oc=5",
           "source": "UDN",
           "published_at": "2026-12-16T00:41:17+00:00"
-        },
-        {
-          "title": "12/15 00400A(主動國泰動能高息) 持股異動｜刪除 6 檔-ETF股長",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkVKQzVwUW80cVM2Q25SYjVjajJWeGNhN0I1ZUxVdFdHc0VSQ0JQWnF0Y3BjV1ByNm5Vb3ViZ0Zxa3pKTU01NzNNRUk5THZ0QUlBUW9TT1RMNXZMclktWVBmWGxYa1ZyVkNqSWpNVkJjMDRFaEdicmp1ZTNuN09uSQ?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-12-15T10:52:08+00:00"
         },
         {
           "title": "12/15 ETF 折溢價日報｜溢價最高006208(富邦台50) +0.47%、折價最深00400A(主動國泰動能高息) -0.49%-ETF股長",
@@ -112,12 +112,6 @@
           "published_at": "2026-12-10T08:00:00+00:00"
         },
         {
-          "title": "12/8 00400A(主動國泰動能高息) 持股異動｜新增 1 檔-ETF股長",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaEhKU25GbEUxbmQxUWl5bHZ3RkFlRG9TYWl6SEpFY205bEt0clFHMW43UVhIblRGWG1ySWczdGZvN25hRks4aEIzbHdKWENZUzFQdUIzek5kbk9kcEJFX01yUzZ5cWhUc1pmdVMtUWtES0ZHcjZDZDZ1bmJrVFZuag?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-12-08T08:00:00+00:00"
-        },
-        {
           "title": "14萬股民歡呼！00400A重倉聯發科、台光電、奇鋐「強漲1.37%」填息達陣 股息這天入帳",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cmJqaU9xMmp2enV6UVFPVWh4Nm9QSU05el8wX0ZnZUltNGx2T283cTFQTnNIN2xuTm1EZU1xRmFXRjJXM0tLZXFIRQ?oc=5",
           "source": "FTNN 新聞網",
@@ -128,6 +122,12 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mckdvT09EZ3I2dTRTYVg4enFwOFRtSW1UU2dXVXRZZnVLemNxR2MyajZjT0JnZHZDbEFpbmtIZUx2cHgtU2F0S21XQQ?oc=5",
           "source": "FTNN 新聞網",
           "published_at": "2026-12-07T08:00:00+00:00"
+        },
+        {
+          "title": "12月ETF配息｜00728配息暴增3.5倍，00919也創新高！34檔一次看",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKeEpOYmVPa3RfcUNEUVc1ZmFvVUNYNU5DTldUSE5GY0l0UkZSdGZjZW1jZU5maXY3MkpVRHlPZFpLWHZPZmdsNHlvbTg4eExidUd0WEVQYWhzSmpPNEplVDNuckdwNzRpbVFYZEJhM3pQWHc?oc=5",
+          "source": "數位時代",
+          "published_at": "2026-12-04T08:00:00+00:00"
         }
       ]
     },
@@ -141,19 +141,13 @@
           "title": "整理包／瑤池金母發錢了！00918、00919 創新高 00981A、00929 等 ETF 9 月配息、最後買進日一次看",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qNmhXc251NnZ2TzdEblhkN2F2R2tiaGo0dC1uSkVNRVotRkdCV3ctZGxIeWFtalBTeXVVMjA2NlNxajdKMDFKOWVnR2p5a21Vc1VIaGtSUXhuYkxa?oc=5",
           "source": "經濟日報",
-          "published_at": "2026-12-17T08:00:00+00:00"
+          "published_at": "2026-12-18T08:00:00+00:00"
         },
         {
-          "title": "43%全球經理人轉向防禦型類股 這三類成資金新寵",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UbnpwN2lNM2c2Z2s0LXJaQWszUzd4S1hIaVlDYTZGVEhjX2dpNEhfYnQ3T2NxNi1QYXpjTVdoYUZkdm1nVkhnYTU1SUl4MUNpbmE0UnJ0YWhneC0zdWROdUYtVUJaZndvZVdvNmxGbWNjMlA2T2hudtIBX0FVX3lxTE9GMGhjWHo3dDJ5TE9vUVZNLWVILTk2SERmYVE0dGdXM201cUJDZXgyeFRLRTQ5WWV2SjFmQnEzVVctVzBoUzI0cnRQTUdlSzhrZVJvUmtxUzE2ZzdwcDRZ?oc=5",
+          "title": "全球經理人風向變了！43%轉防禦型類股 銀行、公用事業、保險成新寵",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqNUFEMzFndDVXQ19IN09rNVZqQmVrT2I0el91TUZWLWlkMmpDdWc2OGVNaVhsRm13bDBpSjJkZmpVRVVtaGwxMzRkbWdydWpxZzBwWkUtM0o3Z9IBX0FVX3lxTE9nTFlJdG5iNlNPbS1RWENjRVJHVUI4Z2VHUGliLXBUd2o2aGljNFV4Y3VWVXlkeHg4ZmRKTGlGLXZ3amR0TmU5aTdxUFVoekZLWWpVZEdrOEsxZkE1SnNv?oc=5",
           "source": "經濟日報",
-          "published_at": "2026-12-16T21:11:52+00:00"
-        },
-        {
-          "title": "AI追價意願歸零！摩根：43%全球經理人變心 轉向銀行保險類股",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51czVQWjRwMk10VEFwNGJaOHlGYndiUmFoSk5rR2diaXI1dzdKbjJxVUxHaEQ4T2J6X1h2RC1IN0E4X2kyd1hEWlhoTjhKcUFOcVJB?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026-12-16T18:04:28+00:00"
+          "published_at": "2026-12-16T07:27:24+00:00"
         },
         {
           "title": "【台股盤中】台積電領漲台股開高一度漲近千點、站回37K 盤中漲幅收斂| 金融",
@@ -181,7 +175,7 @@
         },
         {
           "title": "盤後速報 - 主動摩根台灣鑫收(00401A)次交易(14)日除息0.13元，參考價10.55元",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hc1Q1ZHlCc3hfSkF2SWJTbWpicGVKbThQSTFBX09Xelo2U3RmVzhxV0k5d3ZzZWloSXFicUt2STF3ZlFTSDliVGh2TmtQbFFRQXdKR0JtbjJ0eUthT1FESG1XQ0VxQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OTW9MMzhJY25oQjNFR3ZjcE52cmIzcy03akk0RU5ZampXWjdYeHA3Y3hrZ2VyTnk4Z3ZoOHh1VFVNcjN2NFNMUzBGWFFvVllicTlvNGlUWnlERVJKbmR6ZWpHeW4?oc=5",
           "source": "TradingView",
           "published_at": "2026-12-11T09:05:23+00:00"
         },
@@ -199,8 +193,8 @@
         },
         {
           "title": "台股三周兩度暴跌逾2,000點 AI 反彈又急殺可這樣操作",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zVWhFcWlsRlVuQzljX0xKRERwN01xbF8wWFI0SGFPNmFvNWE3OTNqeVVVSUVrTF95em1rVDRWc3ozX1JyZzd0dUJwY0FfM1BHeEJJUGVDNlBTd9IBX0FVX3lxTE1fSEhhLXFSZEY2WXN1c3pDdGJUbk9SaDNzTlNDYUkwdkpoUGI5TFNWZm4yUk1rMjZTeUZ1eGxOTGJ1eEgxbFViVXlhM3JGNF9zNUVpdGVvOEJZcGlwbEQ4?oc=5",
-          "source": "經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByUzlQdjBmSDdDSFI4X056SlNuMTQ1SEd4NmwtSk05ZE5tYlRYbmNPWDM0OFJ2TTk2NlJlenF0YnFYdEc5a1VramJqX3hia2tOU3lr0gFYQVVfeXFMUDZGcnNBYTJjNjhmSzRpQUIxT0NkMkZiNmk1UGJzSlpqcTBteS1IOEhIbUxHbU10Y2lJSUMzam84clRxVDJOUWMtQzdwN05ZYlNIWi1raWVzUw?oc=5",
+          "source": "UDN",
           "published_at": "2026-12-10T08:00:00+00:00"
         },
         {
@@ -234,9 +228,9 @@
           "published_at": "2026-12-09T08:00:00+00:00"
         },
         {
-          "title": "台股ETF受益人終止連7高 但11檔仍逆勢創高 | NOWNEWS今日新聞",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxY20yUVVDNU90czdTb2RxSlp4SWdjZ3p3V2NwSnJCQU5lNTM0VmlSb1VYMjNYY094OFZwNU5FQkR1NmV4SllCeTZnbGRmcWNac1c4WDhR?oc=5",
-          "source": "LINE TODAY",
+          "title": "台股ETF受益人終止連7高但11檔仍逆勢創高- 財經新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdm1taThaQXRobFRScS0tQmFPMGRuRi1hcWJpdXVDdFFOVmZXLTN1SWluVE1ibkVuOGlkRHQ0NWhNX0NSbHV5a1hySGlLUk4wdEdLSmxTUHBfSHJlcUtKYXVMX01Ob25TZDdqWmg3eDlrdGJ4QnJmWWFtTUVkYzZJc296Nzl3cG1NQkJZ?oc=5",
+          "source": "PChome Online 新聞",
           "published_at": "2026-12-08T08:00:00+00:00"
         },
         {
@@ -256,6 +250,12 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05VmRFbTVwbUUxWDh6aEFxaDZ2MmpKMXZzRkFNbkE0Y2N2Y3Q1aDlkbGhLMF9IemVHT0I5UTJjekREY0NQN2t5Y1N5Wk4xMXhKbHU2Y1cyOERyeUZiU1RTTzdOLUs?oc=5",
           "source": "TradingView",
           "published_at": "2026-12-03T08:40:19+00:00"
+        },
+        {
+          "title": "16檔台股ETF除息大車拼 6檔年化配息率飆破1成",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aTi1zTzY1QTZLSDhfUTlNSm1wLUcyY1Z0ZWNDNV96dk5ZWmhVZVFudkNtQkxVaTUtWEh2TGpvb2NabzAtOWFLUlZiaEZhWk1HYkHSAVBBVV95cUxNcEtxM0ZicXEzRjZoZUFoandHUnZMV2wyTi0wVHN5Q19Jbk9UbkZNWExyOEFsbGFWakdxclJZeS1XY0NfZkQxdXQ2Tk5WSzlJdg?oc=5",
+          "source": "ETtoday財經雲",
+          "published_at": "2026-12-03T08:00:00+00:00"
         }
       ]
     },
@@ -326,12 +326,6 @@
           "published_at": "2026-12-14T08:00:00+00:00"
         },
         {
-          "title": "統一投信輕鬆理財網 - 基金選統一，理財更輕鬆",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rRWtCQmprQzJydVFSS1k4dnNDaDJkcWZ1eFBlZ0FnTElPUDN1cjRrOTVGUzc2R0JYc1Qxb3RzUExEU0diTDBMTjlmdVQtMUxkUTA0T1RGQlFuelY3a1dV?oc=5",
-          "source": "統一投信輕鬆理財網",
-          "published_at": "2026-12-14T08:00:00+00:00"
-        },
-        {
           "title": "12/10 00403A(主動統一升級50) 持股異動｜新增 1 檔、刪除 1 檔-ETF股長",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVmEzMUFZSmVUaHdpaXE4eTF2LXMtZmlKc0Qxcnp0MU13dmdiRkFSbjZ0czRZWVZZTmYxV3ExSUEyb3FLR1hxbFBWeVRDUmpxVFR0RHNLYjkwNWp3SS1hUURvQXF0dlBBMFU3Z1laVjYzVnd4ckNqUVZpNzVQcUtFWQ?oc=5",
           "source": "CMoney投資網誌",
@@ -369,9 +363,9 @@
         },
         {
           "title": "外資逆風掃貨ETF！單日補進「它」3.9萬張居冠 00403A、多檔正2全進撿便宜名單",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fRjNsVDJQTUlQQlh2SUlPdmItc3ZXU0NOQS1TRk14U0xCd3hGWW9CZVNrMkhJVGtBclJDM2xBWWdSNjlZMWVQZmkxdw?oc=5",
-          "source": "FTNN 新聞網",
-          "published_at": "2026-12-02T10:30:00+00:00"
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQnkzMXpuVmNTODhyN0Q3Nmd3bmM4VnlTWl9nTk5KeDV1MlNLcUZWNGNRZTNac2Z0cXZzdEZjdzBPNzdYWnQtNFV2SS1MalpscWNHTkF1ME5FMklwcDZrU2NYTjJxWVN2WGRWb2xXbTZhYjJudjF4ZGxkNlBYclctLUlXN0hfZEF5Yk5hd3dzaWpfMTZHRV96QzlsVmg5NU1od1pWYzdNQXdUYUJIc2pZaEstMmFnNXplMlZ5UzZkNzhqWU5KQmNyUVFTNTlyLWMwUGFkcHYtNEhmeTN6T3ZkZmhnWTAxVVg5b1ZncExoZUhhVzlHYWRkdnBKZHNaMHhmOTNsdDhqQk1qLTNCbnNORmNyRmxLV3FLV3NR?oc=5",
+          "source": "Yahoo股市",
+          "published_at": "2026-12-02T08:00:00+00:00"
         },
         {
           "title": "12/2 00403A(主動統一升級50) 持股異動｜刪除 1 檔-ETF股長",
@@ -384,6 +378,12 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaUQ5dXNTd0FGQm5YR2xuOG1NVXpGMHpndllQRGptM2loeXgwYl85ZUhld2htcHpZNTR6bVVSalc2eHZXOHZGZjJiMkNhS1hfNnZQdDUxVVo?oc=5",
           "source": "CMoney",
           "published_at": "2026-11-30T13:04:01+00:00"
+        },
+        {
+          "title": "主動式 ETF 包辦外資上周買超排行前五名 00981A、00403A 分居冠亞軍 | 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pX0tCWVdmbVpsTkg2RTlra3VDWjFGTXdjNzV1b3FzVWpOWVlrZGhNSDdPWk5aVzF6V2MyaHd3bU9EUjlMUVhrRVBjOV9DeHdjNFdZWmx3?oc=5",
+          "source": "LINE TODAY",
+          "published_at": "2026-11-30T08:00:00+00:00"
         }
       ]
     },
@@ -391,14 +391,8 @@
       "code": "00404A",
       "name": "主動聯博動能50",
       "issuer": "聯博投信",
-      "count": 16,
+      "count": 14,
       "news": [
-        {
-          "title": "台股小漲170點加固38K防線！國家隊大砍「不配息的0050」捲1.22億轉身放血正2教「這檔」1.5萬張",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OVUxILWRnY3o4R19LU2liRWgwNXpEZDQxU3A0UzNDZVBLNWNYc0trRG9RaG9BQWNWTlVTbVk3eHppcE5BbHhVVmpLZw?oc=5",
-          "source": "FTNN 新聞網",
-          "published_at": "2026-12-19T03:00:00+00:00"
-        },
         {
           "title": "企業生日快樂／深耕台灣25年 聯博投信引領趨勢滿足需求",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15aU94TkhKV3hhLVlLWXFiTC1CSjZRMDF4elpUTFJFRkhqZXhoR3czV1AzTDdTUXQ2OHhiNG9XSzJDYWUtSVdkNEtBTGJ1ZkEzMktyLU5n0gFWQVVfeXFMTXlpT3hOSEpXeGEtWUtZcWJMLUJKNlEwMXh6WlRMUkVGSGpleGhHdzNXUDNMN1NRdDY4eGI0b1dLMkNhZS1JV2Q0S0FMYnVmQTMyS3ItTmc?oc=5",
@@ -406,16 +400,16 @@
           "published_at": "2026-12-18T18:11:46+00:00"
         },
         {
+          "title": "ETF填息速度大比拚17檔率先收復失土新增4檔一次看| Newtalk",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TMXRETDB5cjltQWZQb2lKQzVJa1NOOV9qa1BkTXJ0MnhFRU1BWDNwYUo5U3UyZjVJaERDMFJxWFI3QXl6aGs2bktoZ0ZpQjV4aGltSHRINkpPd1FTWWFQX05NdkZ4dWJUQ0RhcmNXVFotVEM1UnI1bUk4R2dadw?oc=5",
+          "source": "LINE TODAY",
+          "published_at": "2026-12-18T14:10:11+00:00"
+        },
+        {
           "title": "ETF填息速度大比拚 17檔率先收復失土 新增4檔一次看",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1STEFISVhvMVRzT21SaG5KSV93eHhJZTk4QjQzeXRrb2xmM0xGczFKTTM3d1ZsWE50TkpIR1dnZ3JHNnp5UXlaZEdiY3RYWHRWOUF3Mkt0US1NTDQ?oc=5",
           "source": "Newtalk新聞",
           "published_at": "2026-12-18T06:41:23+00:00"
-        },
-        {
-          "title": "台股回檔打回原形？「這27檔」單週全數下跌",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVTB1UEZGYmVqUzlqLXVKc2hGcVdzUVR2bHhFQUZNZmNWQ0lWdkNCMThxekIzbTlFXzV1NU5Kd0xtNEFBTWNjR0VocXlqRkVvT0JHNzYzR3FBblU?oc=5",
-          "source": "Newtalk新聞",
-          "published_at": "2026-12-14T07:24:15+00:00"
         },
         {
           "title": "聯博00404A第二次配息16日除息 每受益權單位估配0.3元",
@@ -482,12 +476,6 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNM0tGR1hTMklFLThSNEYtUFNvUUpTc0lXLWtNc1dicHozVnVsU1FHTWR0Uy1ZUVBUVmI4THJPVWJLaTgxTk1wQ3NOYUZUNWV1LUHSAVBBVV95cUxOOGwwX3lxMHBOWDAxQklyYk5BVkZCTkF3U2hLT0w3Rk9mbVJZQzRER3dCeTNEU0FhNkNobngyT3FRUEVEZ1Z5X3paTnhzUzZtNg?oc=5",
           "source": "ETtoday財經雲",
           "published_at": "2026-11-23T08:00:00+00:00"
-        },
-        {
-          "title": "19檔主動式ETF 盤中破歷史最低收盤價- 財經新聞",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2NWMnA1Y2FUZXE5ZTlnNEVZUjJOZVF0SEROTVFyY3c3dkVmSXQ1XzFMcm12eFJnZ0lXTGpCMG4ybUNKQWtUSHVrS25KeGRwRXhtakcyS2RrMmNjZlY1QlVYd0trX2xuT1l2T2tqczE4ZXNPUE5zSUdlVFpOOVJVNlJJc01oYW5wRkFj?oc=5",
-          "source": "PChome Online 新聞",
-          "published_at": "2026-11-23T08:00:00+00:00"
         }
       ]
     },
@@ -504,12 +492,6 @@
           "published_at": "2026-12-17T12:05:06+00:00"
         },
         {
-          "title": "3264 欣銓- 【00405A】12/17 操作日報｜狂增研華持股，資金調節強勢電子- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83aU00d0lybnc0NVVCUnlHSjlXbjFqdWxGY2dCc3g2UzRIMlhUVUo3bWV3VlFNMVd4dE9sSDc4VmZqVG1DS2tIdC1iODBLRWlWTFk0dDdCTTE?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-17T11:01:30+00:00"
-        },
-        {
           "title": "12/17 00405A(主動富邦台灣龍耀) 持股異動｜刪除 1 檔-ETF股長",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzF0SElla2Y0a0dyaTRiSXVwMzlFbmw1SFB4N0FxTGVPZmFZTzNzejBBWFJGdnYxaDhCMmhhMXA4Yk5hOHhkTmdjVlVIcnFKT25RVGZqNFRseVFIbExiNm9vUTNpanEzaEdldnY2NVl4YW1SNElPWUpQaV9aSGZ0WQ?oc=5",
           "source": "CMoney投資網誌",
@@ -517,7 +499,7 @@
         },
         {
           "title": "外資又跑了轉賣96億元 主動式ETF兩樣情加碼00406A逾6萬張、00981A遭砍",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xU1ZjWnZJSzJtQnVsbUNQT0FELXZfbmRVRnY0Mlh5Z242UDR1Q2dneklGbjZXN212R1ZPRGdJaUZlSlZQTzNjaElqcWM2RklwMklsVlBDYlVyS2hiYldFeDUzU1k?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91X0JLVUpfVk9PYnFRc09QbEVmelJObjdGUG1rVVRaSGh3SHk0aWpEa2l0Z3B5NElJenl1NFZCTkxmYkdHX3A4T2ZJNUd4YUVaMWJnbHJPcjlMMmlMUFN0S1dUY3Q?oc=5",
           "source": "TradingView",
           "published_at": "2026-12-17T10:45:51+00:00"
         },
@@ -534,6 +516,18 @@
           "published_at": "2026-12-17T03:25:00+00:00"
         },
         {
+          "title": "1張賺116.5萬！股王信驊率9檔高價股亮燈 台達電、致茂歸隊",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1NnVEelRxbjBBNmRwdm1qTm9FUTNITy1aUkZROUk5aFZKQ3F1RGt2Z3lwU1hsTEZfY1dQYjdrSktiNTMzeFFLN19DU3Q5ZXo4VWfSAVBBVV95cUxPWFJuRzJCSHFDaVhzeFZIaFBya05JLW9BcjFiNGVkUEppZVd2REljRWpBanBTOHg3ZXdCUGhnSVNFZmFmc3BvNGNpSmNLMkdsdA?oc=5",
+          "source": "ETtoday財經雲",
+          "published_at": "2026-12-17T02:53:00+00:00"
+        },
+        {
+          "title": "00919舊愛新歡兩樣情！創見連拉2根漲停飆最兇 中信金一度殺半根",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aODA4c3FmcEwwakxVQUJ3SDhxR3ZKNF9FUmVBQWo5cFdwWk00NERIbDlaejYyZkQzTDZpbmkwNkxXRnNycldJSVVUd1VXRmlzcFHSAVBBVV95cUxNNWRrMlBNaDNZUG5nODh4QVVNTENhdl8zS3RPTHEybTk0ZmdHRTNqdTFzVHRRdEpEclYxVTRDekFDVXVlelVYX3lkdzQ3NU5IYQ?oc=5",
+          "source": "ETtoday財經雲",
+          "published_at": "2026-12-17T02:19:00+00:00"
+        },
+        {
           "title": "12/16 ETF 三大法人買賣超日榜｜合計買超最多00990A(主動元大AI新經濟)、賣超最多00406A(主動中信台灣收益)-ETF股長",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNnNzOUYxNjZLc0x2UGdNTmxQUE9HOWcxVnZnSnhFdFBTYW5PNVoxSHI3YnVNVHpQRlFMUUR5SmxUZ2J5dTdMZ19laXlJTDFaWWpVMkpsQWtwMHNDOVMzTzlETHBUdU5FNjROckNvZEVYOGU3MHEzMXFoVzZKcnpFVg?oc=5",
           "source": "CMoney投資網誌",
@@ -544,12 +538,6 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wZ2RZOE55LU1zYlIxLU9ldEJfNk5kd0REUUlCdmdQVFUyTnJCWnFFbm44LVF6RDZJOFN2RXpSNWJYYmJlVS1zbzQyZmNUMDBFWmYtNTdjRFhiSUtQV25IOVE0eGdvZ1JzQ2R2alhWOXU3SmVTYmR6cnktWHpqQQ?oc=5",
           "source": "CMoney投資網誌",
           "published_at": "2026-12-15T13:03:29+00:00"
-        },
-        {
-          "title": "【00405A】12/15 操作日報｜經理人啟動防守，大砍高力與金像電",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RS2ZtMjQ3ZWtQS1RDWUE0VDFaVThXWDNhWW85R2NiWlZ5NzZyY3NSM2ZEdmNPOGZkNkl5UGxsLVFyVmRnVllkYllsZ2hjdjRudnFlQjdKU3Jub0swR3dkVjRVZUQ5VXc?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-15T11:01:26+00:00"
         },
         {
           "title": "12/15 ETF 折溢價日報｜溢價最高006208(富邦台50) +0.47%、折價最深00400A(主動國泰動能高息) -0.49%-ETF股長",
@@ -564,6 +552,12 @@
           "published_at": "2026-12-15T00:14:30+00:00"
         },
         {
+          "title": "12/14 主動式ETF共識｜5家急追健策智邦、重砍PCB板塊",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hVHliMnZnbXk3VmduWG5wU09ZS25HQ1RBR3l3d2V3bmpDaGozdDlXay1xcHZBUmFBeWZDVG5nMUdSemZITWpLS2c5WUtYSFp5cC1GaFY2X2xaNExPd3NmbVpKN2xpbmFZMjJDOVJFd2I4aUVOMlBmTEpxT08tUQ?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-14T12:04:44+00:00"
+        },
+        {
           "title": "12/14 00405A(主動富邦台灣龍耀) 持股異動｜刪除 1 檔-ETF股長",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHYza05YaUZBaTBranJJazRIVVZ0REc1RTZpbnE0T0x4Ymo3UUt4QnVLOTVqVzBnTXBheWowQ0YzV3pPNHFTQUVhWFl6THUzT1p2bk41UlRuWjVDRlFGWGxWcjF0WXBGNTBHWW42N1NhbXc3SkdrRWw3UTZVMGJ6MA?oc=5",
           "source": "CMoney投資網誌",
@@ -574,12 +568,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3OHVUalRVZk5VcEYtRmg5N1liR0o1OE5wSEhjYlhxcXNfQ3N6LUQ5OXMyXzVQLVMzWEZ0WUdLQU55cHJZRTZXRVdwRjFCSUdpWnJwck0zazc5Q212WUNSRHgwOC0wUDA?oc=5",
           "source": "CMoney",
           "published_at": "2026-12-14T10:21:11+00:00"
-        },
-        {
-          "title": "12/14 ETF 三大法人買賣超日榜｜合計買超最多009816(凱基台灣TOP50)、賣超最多00919(群益台灣精選高息)-ETF股長",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFhnRnJNQzJibHRoMEtSa2c5NGRaUXlzalBGZ1VXSFozUDZ4bE5MUDRkRkc1R1l1WjNYaUlsMVQwRzFwOUVaNmVQbTBEWXBZdjNxUVVFQjg5b1g0OXFVc3Q4S0c0NktTMmZILUlrazAtSTBJUFFZWWtWZDhoRmRIbA?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-12-14T08:41:00+00:00"
         },
         {
           "title": "高股息ETF明年3大挑戰 3檔被點名抗震首選",
@@ -597,13 +585,13 @@
           "title": "12/11 00405A(主動富邦台灣龍耀) 持股異動｜刪除 1 檔-ETF股長",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZTBQbzlaNV9EQmRSR0lrZVNCWVZ6OHNobDdINjZRT1VtWUFnMGZFR2E4MHZyNnI5X2lCOXZlZVpobW5KYVE4YTFyeEJ0LWZ5QTczM0R1azNHa1ltbFR5aVFFV19ieXo1QklwV1ROSHdSY243QkVMb1phcTJXVTdUeQ?oc=5",
           "source": "CMoney投資網誌",
-          "published_at": "2026-12-11T10:52:28+00:00"
+          "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
           "title": "12/11 ETF 折溢價日報｜溢價最高 00919(群益台灣精選高息) +0.72%、折價最深 00405A(主動富邦台灣龍耀) -1.00%",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkxhaWFKRS1hVzUySWJEd19qSFhITmdkQ3lRTlFhY3NTcnMzSDIyZWdDRmpOV3NuWHpXazlNczRwc0xINUwwcEpHZXhJMkxPU2tMSWtySlhYRGg0S2VlT2FKczAtOWZoODBIWXVtdGdnV21RTFhiNk9sN0g3NGhCUQ?oc=5",
           "source": "CMoney投資網誌",
-          "published_at": "2026-12-11T09:21:40+00:00"
+          "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
           "title": "12/9 00405A(主動富邦台灣龍耀) 持股異動｜刪除 2 檔-ETF股長",
@@ -635,19 +623,19 @@
           "title": "2026 年 12 月除息 ETF 一覽｜00919、00939、00406A 配息金額、除息日、最後買進日總整理",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WTG14UlRJWTR0TGxVUC11WTNxNUNTVTBfUkhSYmNtLTl6NEtmaXVsMGxCZUNseThobHR0N2g4VjVFM0FNV0l2RHVvSFlQX1IwYkNlNFEtWXQySTJkUG1IVg?oc=5",
           "source": "經理人",
-          "published_at": "2026-12-19T07:54:48+00:00"
-        },
-        {
-          "title": "00406A規模1,945億、受益人破72萬！別拿「蘋果比橘子」 連5次預估配0.138元",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uQmdXc1l6eEdnaGJGM044Nm5OX0F1Y2ZkMEVVbllrb0NMdjBDeVNzYTVtWDhQdWZNcUh6ZVZDYkx5UWliZUhad0IzVzNXMDNvNXVv0gFYQVVfeXFMTldubjNjS1VzazJlc1lWUUVuUHpka29PbncyUUdIMGRmcV9IbktNdUVDZl81S0F0aVdoOXVpS3dpSzBYNzR5eVpwcUNrRERLRjRQTjNZc0FPUw?oc=5",
-          "source": "UDN",
-          "published_at": "2026-12-18T13:36:21+00:00"
+          "published_at": "2026-12-18T08:00:00+00:00"
         },
         {
           "title": "台股ETF受益人洗牌！009816重返前五 00406A成長率居冠",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yWm4xMjZvYlRMRHYycUFmV0RnVklhTmxxUmplUjVMU2hLVEkzQXplQkpybERya1hKb0dSRExyYkVQSHJHV2w3QjlCZ0hXZVk?oc=5",
           "source": "TVBS新聞",
           "published_at": "2026-12-18T02:36:00+00:00"
+        },
+        {
+          "title": "00406A規模1,945億、受益人破72萬！別拿「蘋果比橘子」 連5次預估配0.138元",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uQmdXc1l6eEdnaGJGM044Nm5OX0F1Y2ZkMEVVbllrb0NMdjBDeVNzYTVtWDhQdWZNcUh6ZVZDYkx5UWliZUhad0IzVzNXMDNvNXVv0gFYQVVfeXFMTldubjNjS1VzazJlc1lWUUVuUHpka29PbncyUUdIMGRmcV9IbktNdUVDZl81S0F0aVdoOXVpS3dpSzBYNzR5eVpwcUNrRERLRjRQTjNZc0FPUw?oc=5",
+          "source": "UDN",
+          "published_at": "2026-12-18T02:19:32+00:00"
         },
         {
           "title": "00406A別用市值型邏輯看！預估配0.138元免扣健保 將波動轉化為現金流",
@@ -754,12 +742,6 @@
       "count": 20,
       "news": [
         {
-          "title": "12/15 ETF 三大法人買賣超日榜｜合計買超最多00990A(主動元大AI新經濟)、賣超最多00406A(主動中信台灣收益)-ETF股長",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUxENjZ2eUZ0TU5kaEQxdTFSUUZlM1RfUTh0SUNHOUNTVkhBb2pXSzVKMC1QdkZZOUo4cjMwcGhuaVRUeUVDTnkyZkJTanNMTDg3dGVDcWJOV2JGWDZVOEdvd2MwY2NJcWV4THVuMTVUQmhMQWwtM1lLaF9ueERpVA?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-12-15T08:41:10+00:00"
-        },
-        {
           "title": "12/14 00407A(主動凱基台灣) 持股異動｜新增 1 檔、刪除 1 檔-ETF股長",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTU8zLXFfcUNUczlDbTJYQ05QeV90QXBoMTZ3Vzd5VWZCUU9IektWWW9kb1RUYUtqRkZSdU5na1hUSzZ3ZUVkOFlHdlpNV1ZORjQ1aXZCb0NOWDJjeG02WlptSnF1N2huZmRzQmRUblZ0Ty1WZGFpM2dGNjQ1cXlVMg?oc=5",
           "source": "CMoney投資網誌",
@@ -862,6 +844,12 @@
           "published_at": "2026-11-30T18:02:00+00:00"
         },
         {
+          "title": "【00407A】11/30 操作日報｜經理人集中火力加碼PCB與軸承",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaTFZYWE9hekhBMHVJTUpOcEdVdVg1cTMxUWpPRjhMdXJ6VzN6THdaTDZqUXJlNlpDNzhZSHBZUFJXQ1lNUlJlRE5JYk8tTHA2ZEY2NklzRjlGU3lDWXhWRWktb0xJMm8?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-11-30T08:00:00+00:00"
+        },
+        {
           "title": "AI行情進入下半場！00407A不只瞄準台積電 鎖定散熱、PCB供應鏈成長商機",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZW9FeVkyZ3kxWjh4SWVGMkFxNXpwcmlCTG5DcV96VW85V1BGM1A3alQ5VlA3VWx0ZVVaa2drNkFzbXJrU2ZrR0dKY1JONGt5OERYQ0x3?oc=5",
           "source": "東森電視",
@@ -882,16 +870,16 @@
       "count": 5,
       "news": [
         {
-          "title": "文曄(3036) 個股概覽 | 個股 - 股市",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NWp1RDR5aXZSRW9iTUxZZFBveExZODBGS0NkbU9ZeThiY05rUEs2OXQ2U3VCY2Ffcm5jV2VMQjhnQ0d4NFFqQTBmdDdlcjduZF9Z?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-19T10:12:26+00:00"
-        },
-        {
           "title": "3036 文曄- 12/18主動式ETF籌碼週報- 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TWjBiSlpBeVI3MnEtMkRsMl82Y1ozSnBBc2hiSmNway1wT1pHRzJrWmR4SEYxTUZLNVMxbEFoRlc5dG1RMWFCemZTMThCTnBibmVndmZkanU?oc=5",
           "source": "CMoney",
           "published_at": "2026-12-18T11:43:58+00:00"
+        },
+        {
+          "title": "昨天怕買不到、今天急著賣！主動式 ETF 一夕由溢價轉為折價",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QRnlXekN2d1hxOFM2aXBsenpmRXFJU1dBaEV5SWZicDV1MFpaeG9MNVBZazZVVHBnVThoUldaU3dzRURPYk8yQjl5RThULWxYbnRHMGJTczlkZ9IBX0FVX3lxTFBtSnZ2NVN0UG85emJxQ0MwaWF3Tm1sOWVUUTBVSnNjOE1jVWhTQkhYT19JTHZKZjJaVTZSak1ZWkV0QzBNdkUzWkRVWTN0cDdDRUQ0dWNvbVBUbnBuSFg0?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026-12-17T08:00:00+00:00"
         },
         {
           "title": "台股單周狂飆3274點！24檔台股ETF股民數「同步登頂」 0050霸榜、6檔破百萬",
@@ -920,22 +908,22 @@
       "count": 13,
       "news": [
         {
+          "title": "台股一度失守3萬5關卡 ETF排行榜大洗牌- 財經",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxZ2UzZHhySlJYVEhkTTlyUnE1bmZWdi1wWmxOS0VNY3ZWc2RrWkgyeFJ0Z0wxbE1Bb3FFR0VLMDlUQkpkbjF3dEk3SzBQNm1yZGZQV0tuZzFxNjZsNzhqRnp2OGswb1A1WXAyM1pB?oc=5",
+          "source": "中時新聞網",
+          "published_at": "2026-12-20T01:00:30+00:00"
+        },
+        {
           "title": "台積電保底＋黑馬股進攻！專家解析選股邏輯 | NOWNEWS今日新聞",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ME04TlYwMFZNb29GTi1NUFhFQ1o5QjcxczF1REtaSl9sSlhXMFdDNlJLdGsxQ19BUmdZWTJVcHBRQlNOcl96YTFUb3FDV2VpbjBpWFdiNWhEaF9kTzNEZnpZWW85RV9oc25ia25oYVB4RkpwVWZyc2tXaXVsZHM?oc=5",
           "source": "LINE TODAY",
           "published_at": "2026-12-18T00:11:59+00:00"
         },
         {
-          "title": "台股重挫 ETF排行榜一週大洗牌",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN2I0MEJ4NG9kMWoxZTR2U19wV1BHZWtWS2p0d29yQXFsR2V0U0FSUmtFZHU1cUhWcHdEVG16LXVLV0ZaVkFhNDViNFdXUnFhYmRFMGw3X1pveXdCcFZrektPaUhhVlZlelVmdFdFWE9iQ1lJa0pvYVROSi1abjZjS0ttcmNBUk9DMnB0Z0RKWF9UTG1xUVRPMGVOZkdJS1g5U3lXdW1VcFBKOXdHUmRPUm1HaWM4NjVxRmRuX2w1VVdrbjFFNTJwSS00djR2M0o2dGFIM2ljTkFPY2hhN3Vmd3BMOVJwdG8?oc=5",
-          "source": "台灣好新聞",
-          "published_at": "2026-12-16T06:33:35+00:00"
-        },
-        {
-          "title": "台股回檔打回原形？「這27檔」單週全數下跌 | Newtalk",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDg2LUoxakNWWjRGRWlvTEhXN01fVjRQeXJQcnhZSXV3T21yTDBadzZqaG5LRHlaR2swbGRTb0dXUXBxRV9HRGNoS2ZYeUk2d1k3Nk9lNkRUeWpJT2NKTDUxLUZIUU84U2tSWTZjSERUdHpGLXFsTk5iclV4akMxbQ?oc=5",
-          "source": "LINE TODAY",
-          "published_at": "2026-12-14T18:04:54+00:00"
+          "title": "台股回檔打回原形？「這27檔」單週全數下跌",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVVTB1UEZGYmVqUzlqLXVKc2hGcVdzUVR2bHhFQUZNZmNWQ0lWdkNCMThxekIzbTlFXzV1NU5Kd0xtNEFBTWNjR0VocXlqRkVvT0JHNzYzR3FBblU?oc=5",
+          "source": "Newtalk新聞",
+          "published_at": "2026-12-14T07:24:15+00:00"
         },
         {
           "title": "ETF真贏家 禁得起多空績效考驗",
@@ -1003,7 +991,7 @@
       "code": "00980A",
       "name": "野村臺灣智慧優選主動式ETF",
       "issuer": "野村投信",
-      "count": 19,
+      "count": 18,
       "news": [
         {
           "title": "主動式ETF逆襲 ！ 27檔連兩日「全數贏大盤」 | 民視新聞網",
@@ -1046,12 +1034,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHUVFoMHUwZktuX25DaWc3SXBEajdwTW1Oc0hJT1ZlM2FheGNMTV9qa0FZUWJScEphd1NDOExheGNNNHhqeUhJUW02T3lHWmcxdTFxdUV3ZlBabVBZTnUzQzZWaEhJc2xfMXc?oc=5",
           "source": "旺得富理財網",
           "published_at": "2026-12-10T08:00:00+00:00"
-        },
-        {
-          "title": "選股神話破滅？台股 17 檔主動式 ETF 僅 2 檔真正贏過大盤表現",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WjBXR19jbVE3TXJ0UENLeGVFeGVlVDh0MjhzUUhMamRETjFNY3lLQXhlczBxdG9xRHJtbTB5Nzgxc2VUamUwS3k4RTd4cEt2TnJOdlh3UzhOLVdZMUZzRU1wZjRDdw?oc=5",
-          "source": "TechNews 科技新報",
-          "published_at": "2026-12-09T08:00:00+00:00"
         },
         {
           "title": "主動式 ETF 期貨將上市！主動型 ETF 是什麼？和基金、ETF 差異？",
@@ -1140,6 +1122,12 @@
           "published_at": "2026-12-18T13:29:00+00:00"
         },
         {
+          "title": "整理包／年底除息潮！00981A、00918、00929配多少？殖利率排名、股息入帳日一次看| 整理包| 專題",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IM3BjOElLelJuam84bFp3UTI2bzdrMHpNdEpRU1k0OGJPcHJLTlFoTmhXV2xGUDF6WmY2OTdOZ1U4aHZGNGJYd2l0OWRST1drcnA0ckRMNW5GdDN2?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
           "title": "00981A、0050 選長天期",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qWmJFTk5EQ2k4NWRndWJ5WEx4M1FIcVFHZE00MzhWbjhVTEhLS3JZWU0yQnVLbDc2czdIb1hZWGR4MDJtdmpwSlJ5bjdlOHhZYzlN0gFYQVVfeXFMTVdNU3F2dmVYY19oZl9qWHpRYlg4Ny0yMWVQOE84dUZTX2xjRnhiWDUybGFMenBXSVlVUW1Bb3FkMDJCeWVGcFI5Vm5lSWFsVUlqRXpMNXNXNA?oc=5",
           "source": "udn",
@@ -1158,12 +1146,6 @@
           "published_at": "2026-12-17T10:45:51+00:00"
         },
         {
-          "title": "整理包／年底除息潮！00981A、00918、00929配多少？殖利率排名、股息入帳日一次看| 整理包| 專題",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IM3BjOElLelJuam84bFp3UTI2bzdrMHpNdEpRU1k0OGJPcHJLTlFoTmhXV2xGUDF6WmY2OTdOZ1U4aHZGNGJYd2l0OWRST1drcnA0ckRMNW5GdDN2?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026-12-17T08:00:00+00:00"
-        },
-        {
           "title": "用ETF持股選股：0050、0056與00981A都買了哪些權值股",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vVmp6UnZ5MFBjRi16MWMxcXBVUGpSUE1JWGF5VXpMT2ExUHMzZF9WTC1rczRPV01sZUJjSUg1R3pLdWowaHRwS05ndDdqdTY1UE0yNmhZdw?oc=5",
           "source": "玩股網",
@@ -1171,8 +1153,8 @@
         },
         {
           "title": "主動式ETF期貨上市 投資人添新選擇",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uek5qWGw4ZGltcDhwN0hwSjdMYlMzWjVQTWE5Q1lyZ2x2Y0QxREN0UjBLdC14S2lSRUN3cW9rcUREYzNjUjVMb3pKSWVyTEhmU2JJejdB0gFbQVVfeXFMTmVjVkg3YlJMSWdjX1BVSUZ1UTRFdENMcVQ2d1RTV2Jva1ZsSDhfaUVXNmhZVkFibUM3UXRrYzFmR0RHZU5XT2FKZ3dkUlREZDh2R09KclF6MWVmaw?oc=5",
-          "source": "自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84SmFIem84UVJQUWQ0SEtWUHUzT0E0YW44ZXJBRF9icmFGR25zMy11em8yVXl0WHR4bnllV2xid1k2dkxSTEFZbGdlQzRRdUM2YTVyUGZVYkw?oc=5",
+          "source": "自由時報",
           "published_at": "2026-12-16T21:30:00+00:00"
         },
         {
@@ -1182,10 +1164,10 @@
           "published_at": "2026-12-16T09:04:30+00:00"
         },
         {
-          "title": "00981A、00406A、00403A…抱它半年賠掉快4成、滿手主動式ETF股災怎麼處理？這檔跑贏大盤如何辦到",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzM3aHNBZExSRzJxQVpES1dvY0dsamV0MG0zdUVUVVFCOC1Fbk9TLVJ5SHloWTF6bTRKTTNsY1FnUzFjS3VfRnl6ak5KYzBkcXNGVEI4UjdweTN4UmduNm0xNmNjRUV3UEp1UnY0dVBRTGl4Y1pnTy13c1dPeVJ1cg?oc=5",
-          "source": "今周刊",
-          "published_at": "2026-12-16T04:23:04+00:00"
+          "title": "00919、00918、00981A年末最後配息潮來了！2026年12月39檔ETF除息、最後買進日一次看",
+          "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNdnk5d05fTzJMQ3IwQjh6bWJVd3JOZVNfV2NMWFRQYkJIb18wYmRIWFVkYmVneGttOTd3dzlqNmJsd0lBQ3duUmdnUHo3VW5vWUtiTGNqZlFtR0cwcGh1djBOZVYyaTk2MUUxRjhTZktncjN0WWhSTnVXNkp0aTJuX3ZxRmhjNUtSX1pYZEdCWWtVS0lvRUFVbzNILV9Ub0I5SFJvekJJcTNDVlBPY3ZJNXh2WUNmQlBJTUV0WnZ5N25KSkxJcExhOVRCdVhwYkpZNGNyOVZlZV9McnBOdkRjZ1F0U0tmcGMwOENZT3JSaEljV3Eyb2hBUExqVHZ5STl4cmpPMzdOeDVxMTZwaE1ZeXdvQ1RnbnlvU1JiNTJBRUdGWk0tVXV2Qmw4aXV3aHZKamZqYWpmNVUxdWxYLXhBMHVKVWEzSVZoUGdDSkZwcTA4eldwMGVrWHVETXJ3UURNMWo4S0phdXZZYl9WcHV4dmR6YTJpcG9nUGU0NFhRdlJfZlJQdWJteU0wZExYbmFOZzEwU01rZFNYVU9GeE5wMHhDNFY1cEtJNWM3YndB?oc=5",
+          "source": "永豐金證券",
+          "published_at": "2026-12-16T08:00:00+00:00"
         },
         {
           "title": "月領5萬成本差很大！高息3兄弟345萬就能達標 主動3王得砸812萬、00981A配息還遭砍逾6成",
@@ -1231,7 +1213,7 @@
         },
         {
           "title": "00981A配息降至0.16元沒有錯！專家揭資本損益平準金減逾56％真相：調降才是正常表現| 存股族愛ETF | 股市",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xU1FXOUFkQ2xReldWcWRvUENIY0dfc2NyMUFOT1FQMUlQcGtuRUpQMEZLWGVMbnFTN3Bka00xNjlkWTZmREcxc1Q5WEpTM1JQN004WksyaHd5TXBHdDNZbjVycUdaamVsaUxCQXZ4aUU2RVZ0Qmc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FTHdIYmN3SzUyaUxTQjQwWENsNHhEbU5tU25HMDRnXzgzaU03c1RodHluWXIzbWVIbTgxbXNHNFVjTmFmZGlHaWc0b0gtQkp3dllaRHBpYkFJMmI4OTl5UW5IQ0Z2TXN5NGJlUlpnR0NXcGtn?oc=5",
           "source": "UDN",
           "published_at": "2026-12-15T02:51:52+00:00"
         },
@@ -1384,6 +1366,12 @@
       "count": 20,
       "news": [
         {
+          "title": "台股一度失守3萬5關卡 ETF排行榜大洗牌- 財經",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxZ2UzZHhySlJYVEhkTTlyUnE1bmZWdi1wWmxOS0VNY3ZWc2RrWkgyeFJ0Z0wxbE1Bb3FFR0VLMDlUQkpkbjF3dEk3SzBQNm1yZGZQV0tuZzFxNjZsNzhqRnp2OGswb1A1WXAyM1pB?oc=5",
+          "source": "中時新聞網",
+          "published_at": "2026-12-20T01:00:30+00:00"
+        },
+        {
           "title": "12月台股血洗4千點！00981A配息狠砍75% 唯「這檔」報酬逾31%勝大盤",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZOXZRWHpSZ1B4ang4emMweE9Ka01rczZsRUxSVHhidURKbEtrOFlPNWhLOFh3dDdVd1NTejZZOW1rTXZaakJvSlpwSQ?oc=5",
           "source": "三立新聞",
@@ -1402,28 +1390,22 @@
           "published_at": "2026-12-16T08:04:52+00:00"
         },
         {
-          "title": "台股重挫 ETF排行榜一週大洗牌",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN2I0MEJ4NG9kMWoxZTR2U19wV1BHZWtWS2p0d29yQXFsR2V0U0FSUmtFZHU1cUhWcHdEVG16LXVLV0ZaVkFhNDViNFdXUnFhYmRFMGw3X1pveXdCcFZrektPaUhhVlZlelVmdFdFWE9iQ1lJa0pvYVROSi1abjZjS0ttcmNBUk9DMnB0Z0RKWF9UTG1xUVRPMGVOZkdJS1g5U3lXdW1VcFBKOXdHUmRPUm1HaWM4NjVxRmRuX2w1VVdrbjFFNTJwSS00djR2M0o2dGFIM2ljTkFPY2hhN3Vmd3BMOVJwdG8?oc=5",
-          "source": "台灣好新聞",
-          "published_at": "2026-12-16T06:33:35+00:00"
-        },
-        {
           "title": "台股回吐1萬3千點！8檔主動式ETF績效曝「瑤池金母僅第2」 00985A漲31.74%獨贏大盤",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5MEw4bWlEUFd1eUFPeUVUNlZNTzdmVDRwR0pLR0twZ29LbUFzUWt4UWtzdGQ5R0p2TGNvSkFiRElSOUJDb3dLRm44aw?oc=5",
-          "source": "FTNN 新聞網",
+          "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPSGt4bTRwLTN2c2M3RjNwR2F4bm5XZ0dYOHBvQThKZkJXVnFsVVFxb05MSklzRE1WRUlpU2pZZXRsbXNKQk9rT1RzeGVXQUdLQnZNTlR4Uk9NZXo1OWdwNHRGTEhIQ1RZMm1ya2JaQ3kwOUVwYmtlQXNjcElJcnF5eXBleHVvTnJiTlU0OVFyOUl2WHhMTzBhNzJnNFhBUjBrdW9jOWNOS3hFb0Q1SFEwUmI1SGlqbTMtSDJCOXlJVU5DVGpsMXJQbG5uNzBIRGdTNHJWMlk0TGk3cUdDT3poQ1hobjJMak9oTjBETTlkOE5iSmw0OHpuZ3NOOFpYdG1rc0VGSHU3RW1vWUUxTHIxak1yX0tNNmhjOGVTUi1tZkh6cGtvX2t0REhSSHJRcEs1bm04OTVlNXFwekJtNUtfV09kRkt2YmZXVWxfb2Y3dmtqV0Z4LWdKRTB1UG1NaEF0Z3I3VXlqbTNIcHpZazNzUmwtRQ?oc=5",
+          "source": "Yahoo股市",
           "published_at": "2026-12-15T14:24:00+00:00"
-        },
-        {
-          "title": "ETF AI多維度週績效排行上週主動安聯台灣高息(00984A)與被動兆豐永續高息等權(00932)奪冠",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GUzE4MmF4RW1MRDhuZmZ4VjBXUE9jN2FHVS1obVM1azZZdk95YlZJeDRJX3pFWWdkWHhCeFYwT1hDU0h4NkR5ZnNVNzVWMWE3enA2RGpueHRjZ1pPSjc2dWVNVEJHYnI4Y1pWaEFJMA?oc=5",
-          "source": "理財周刊",
-          "published_at": "2026-12-15T10:28:48+00:00"
         },
         {
           "title": "主動式ETF唯一打敗大盤！ 00985A今年漲31.74%稱霸",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IYlRiUFIxbnRfdV94N0JZNXI1TDNpTHAxZ2Y4Tm1obXRVdENjSTA1QmFwM0UzcnZXZkJaRkl3MHRDYjh5UVdNeldjcXhIYWlVS2fSAVBBVV95cUxNYzFiYlB5TjZlell2WWx6TmxHb1RacG04U29Ubzl5dkJTM19yS0JFVHFiakNMVDladDJpUHoxSXBpZ2dUeXFiS0EwWHM0X3RtaQ?oc=5",
           "source": "ETtoday財經雲",
           "published_at": "2026-12-15T03:46:00+00:00"
+        },
+        {
+          "title": "ETF AI多維度週績效排行上週主動安聯台灣高息(00984A)與被動兆豐永續高息等權(00932)奪冠",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdm1mTjk5MmNNS0tOMVVnSFA1a3FzNGwwTzhPd29HdldmYVRrOXc4cWdrNXZfWFZiUTlKU2RpTmsxTFlZLXRNdnlESktGczhpbmc?oc=5",
+          "source": "蕃新聞",
+          "published_at": "2026-12-15T00:00:00+00:00"
         },
         {
           "title": "主動安聯台灣高息(00984A)ETF型基金的基本資料",
@@ -1444,16 +1426,16 @@
           "published_at": "2026-12-10T10:58:12+00:00"
         },
         {
-          "title": "00940開盤秒填息、全年配息創歷史新高！今年已3度調升配息金額下半年績效狠甩多數主動式ETF",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50aXVpRDUtQzFKRGo1T1RZQ2prNlJDVV82ZDZYeHo2ZGM5RWRiYzN5VThhbHVDUWF2R1JFR2p0Q2E1SWVQVDltMUpnZw?oc=5",
-          "source": "FTNN 新聞網",
-          "published_at": "2026-12-10T08:05:00+00:00"
-        },
-        {
           "title": "00940全年配息0.605元創新高！今開盤秒填息",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1teEtTaGFTeEM4Z3RPWFprMnpIVVRkLWJQOE9TSzJrbzdsdEhwQkVZUjdnUXFHNDhSSHhKLS1PLU9xM2FIYklPVEZYclpEX0U?oc=5",
           "source": "TVBS新聞",
           "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "title": "00940三度調高配息金額！今天開盤秒填息 | 太報",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OZkVYamZtWE14ZkV0U1BYRHJKazR5ZTMwZVA2NU15dHg5OHpXVzRwUWxoUUpSVGhBclpGdE1WeEpBSVJPMk12YUFYYnAtc0RsbnBzdVhB?oc=5",
+          "source": "LINE TODAY",
+          "published_at": "2026-12-10T06:16:44+00:00"
         },
         {
           "title": "選股神話破滅？台股 17 檔主動式 ETF 僅 2 檔真正贏過大盤表現",
@@ -1486,6 +1468,12 @@
           "published_at": "2026-12-04T08:00:00+00:00"
         },
         {
+          "title": "瑤池金母借過！這檔ETF績效衝破51% 主動選股拉出差距",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NS3dPS081eEQ3ZVRCR1ROZV9fdi1OS0E2TThuQ1FLcGNVMjU4NVFMRmR1dnlCRnAyYldqQWRVa3pLWW8xaDhfVUJVbw?oc=5",
+          "source": "三立新聞",
+          "published_at": "2026-12-03T08:00:00+00:00"
+        },
+        {
           "title": "主動式台股ETF今年成績單出爐！00985A報酬51.81%登頂 4檔漲幅逾4成 | 蕭宥宸 | 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82UmpaUC1iakFKRDZKUFZ6ZGYyS203ZjNHNjNENHVwd0tEakZUb18weVp2ZUtONkJHWm9FZ2tFaTN3US1FeVcwN2ZCNGF0QQ?oc=5",
           "source": "風傳媒",
@@ -1496,12 +1484,6 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12WWtoOHhSYzJXVVdJR2JmRGhnMHhnSTNHenNsdm9aUlVpSENzWk14Y0ptRTJBUmlhRW1UNkd5cDJUZWwwOFBJSWJwMWtjdlE?oc=5",
           "source": "TVBS新聞",
           "published_at": "2026-12-03T08:00:00+00:00"
-        },
-        {
-          "title": "瑤池金母借過！這檔ETF績效衝破51% 主動選股拉出差距",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NS3dPS081eEQ3ZVRCR1ROZV9fdi1OS0E2TThuQ1FLcGNVMjU4NVFMRmR1dnlCRnAyYldqQWRVa3pLWW8xaDhfVUJVbw?oc=5",
-          "source": "三立新聞",
-          "published_at": "2026-12-03T03:53:15+00:00"
         }
       ]
     },
@@ -1534,6 +1516,12 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxQWtQaXBEQ28tU2VWTFpIMmE1MnBjeVFnX051c2VvdFptMGdpWlpla1VOQ0xwRWQ3MG13eHBSR1pGaGdnUHNxSlc2OHhGdG8?oc=5",
           "source": "TVBS新聞",
           "published_at": "2026-12-17T06:37:00+00:00"
+        },
+        {
+          "title": "主動野村台灣50(00985A)ETF型基金的基本資料",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrVTFpR1VNSWJIRzl5VmQ5ak93bTdPd2x5UkFaLXF0RVcxbjJMd2xlRHFKeVNkY0NyNVIyV1JZVElvVDFFRDltNFlJTG5wemF2SThhXw?oc=5",
+          "source": "口袋證券",
+          "published_at": "2026-12-16T08:00:00+00:00"
         },
         {
           "title": "00981A、00406A、00403A…抱它半年賠掉快4成、滿手主動式ETF股災怎麼處理？這檔跑贏大盤如何辦到",
@@ -1573,13 +1561,13 @@
         },
         {
           "title": "00981A配息剩0.16元！00985A年化配息18.58％、報酬31.74％奪雙冠王唯一跑贏大盤| 存股族愛ETF | 股市",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mWF9ab2NCSk02Rnc4TjJIZi1JSGhOc182Si1mYXJjTnpqX0xweUZMbGViN2t6VFhaRzlqQjItdk4xMHhPWHd2SUprYW1uOWtXN25nRjZHQktYdlgtR0UzSEl1U0RSRDRXS0hpMlV3NmtOV2plVEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OSFhOTmV1STNrVkRwYkxGVkI4MndMUTBKZVRFWVlnOUxfTVVER1E3bzVTN0VnNFV0cE85V3RYNjVsQTNkbDJzMHhUQjJiVm9QWmNn?oc=5",
           "source": "UDN",
           "published_at": "2026-12-15T03:21:26+00:00"
         },
         {
           "title": "同主打「主動版0050」買錯差很多！00985A今年漲31.7％奪冠 績效海放00991A近20％",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qWnczLVR3dFJlQ2dGV1ZWbzEzc0Q5RndjaVVULWNRWXVtbG11OUFuZUlFV0dXY0NGaXRoOEFQVUk0OFpWb1RSMVFEVTlGRDNqR3pVSHl2RkVKQkJHQ0RLTHRhR05XdnhaRkY1Y2IwVWtCU3JYUnFyNmJ4LXRJQdIBWEFVX3lxTFBsSDlRSVp4b2VNUURwajVCN0RhOUZFVWwwckJRcUhLYmNJSENRZWJIeXhQdTNHalF4WUs5Q2ZtZUMzeWU5aG55MEhHMmhXajBCSmFCTnhRaEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsSDlRSVp4b2VNUURwajVCN0RhOUZFVWwwckJRcUhLYmNJSENRZWJIeXhQdTNHalF4WUs5Q2ZtZUMzeWU5aG55MEhHMmhXajBCSmFCTnhRaEHSAVhBVV95cUxQbEg5UUlaeG9lTVFEcGo1QjdEYTlGRVVsMHJCUXFIS2JjSUhDUWViSHl4UHUzR2pReFlLOUNmbWVDM3llOWhueTBIRzJoV2owQkphQk54UWhB?oc=5",
           "source": "UDN",
           "published_at": "2026-12-15T02:40:59+00:00"
         },
@@ -1593,7 +1581,7 @@
           "title": "主動式ETF績效前5名出爐！「這檔」超越00981A奪冠 股添樂揭關鍵：空頭比抗跌",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wNThYM3R4YkdSUkp3aDdaWHU5ZlFDbkwxbU1pbWZKTUVvMzFaZVhSbnpuRFE5c2JNVlh1RThrdDZYR3FCMjczX2hGaw?oc=5",
           "source": "FTNN 新聞網",
-          "published_at": "2026-12-11T03:05:00+00:00"
+          "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
           "title": "TWA00 加權指數- 股市震盪ETF大洗牌！00985A逆勢奪冠- 股市爆料同學會",
@@ -1618,12 +1606,6 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TZW5sOG5JNzBSM2JQaXJVRFlkdmVsZktYckRUdF9EOVhkX3Rpcy1GX0dhbEhNN1RPSE9VZjJISmtycXNNWVdQLW5mVXUwcjMwVFNR?oc=5",
           "source": "UDN",
           "published_at": "2026-12-10T08:00:00+00:00"
-        },
-        {
-          "title": "00985A 主動野村台灣50 - 蝦仁豬心了，經過10月分以來的修正，主動ETF這波可說是受傷... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CcUtvbkxrX05vRXFUcVM3cFpSbkR4Y3hlWEg1eEduSmtZR00weDFOeWlVSTllTnByZFZ0WnR6R3hDb05QMEtEekk1c1c1UkpJSnd5WGNWLTQ?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-10T04:46:23+00:00"
         },
         {
           "title": "00985A唯一明顯贏大盤的主動式ETF！今年飆40.38％居冠00981A以34.89％居次| 存股族愛ETF | 股市",
@@ -1700,6 +1682,12 @@
           "published_at": "2026-12-09T08:00:00+00:00"
         },
         {
+          "title": "瑤池金母借過！這檔ETF績效衝破51% 主動選股拉出差距",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NS3dPS081eEQ3ZVRCR1ROZV9fdi1OS0E2TThuQ1FLcGNVMjU4NVFMRmR1dnlCRnAyYldqQWRVa3pLWW8xaDhfVUJVbw?oc=5",
+          "source": "三立新聞",
+          "published_at": "2026-12-03T08:00:00+00:00"
+        },
+        {
           "title": "主動式台股ETF今年成績單出爐！00985A報酬51.81%登頂 4檔漲幅逾4成 | 蕭宥宸 | 新聞",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82UmpaUC1iakFKRDZKUFZ6ZGYyS203ZjNHNjNENHVwd0tEakZUb18weVp2ZUtONkJHWm9FZ2tFaTN3US1FeVcwN2ZCNGF0QQ?oc=5",
           "source": "風傳媒",
@@ -1712,21 +1700,15 @@
           "published_at": "2026-12-03T08:00:00+00:00"
         },
         {
-          "title": "瑤池金母借過！這檔ETF績效衝破51% 主動選股拉出差距",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NS3dPS081eEQ3ZVRCR1ROZV9fdi1OS0E2TThuQ1FLcGNVMjU4NVFMRmR1dnlCRnAyYldqQWRVa3pLWW8xaDhfVUJVbw?oc=5",
+          "title": "外資狂買「7檔ETF」！兩天敲進它13萬張 股價飆8.80%",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44bUxRN2MzOEpDdXNjM1Rmb3Q2LUdMbXlFanhwaFF6c1JIYXNNd1ljZHhXaURMMGIxV2xCQTg1TlJZX1RPaTNZT0w3WQ?oc=5",
           "source": "三立新聞",
-          "published_at": "2026-12-03T03:53:15+00:00"
+          "published_at": "2026-12-01T10:19:41+00:00"
         },
         {
           "title": "外資買超前10名 主動式ETF占6席 「這檔」被砍18.8萬張最慘",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEZ2JmUXRvcUw3S0VjNEtUUU1kM09maHA0ZXczQVdKM2RZdENTMG91OTgzRDB3Z0ZrNVAtaVJ5cE5hWVIwc2xIVnNGU0hJT21kMGtHV2RXWVpXQQ?oc=5",
           "source": "東森電視",
-          "published_at": "2026-12-01T08:00:00+00:00"
-        },
-        {
-          "title": "外資狂買「7檔ETF」！兩天敲進它13萬張",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85aGk0YVNWZjB1eTRXd0oyRnhFQUFNa1lCWU9IQzFocHgzaFNHM29neDBoWXVheEVDaE1UYmZhd0wwSnp2LXNabk9iYjdZSEpaTDdVRExQLXc4RThx?oc=5",
-          "source": "鏡週刊Mirror Media",
           "published_at": "2026-12-01T08:00:00+00:00"
         },
         {
@@ -1885,9 +1867,15 @@
         },
         {
           "title": "台股連兩日漲 這「17檔」主動式ETF成績亮眼！ | 民視新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTlVYSkVlVDE2Ym5vMkt6bHA1TFZycXk0NXhGLWQ2emZScGNCZWoxbFJlUTgwa0ZUMjZiZTdnckZYTFdHYW9TNGpMSVFvd0hCc3VqSE9R?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zbG1FSGJGZi1SSFBxdlNJYWlHUW1CaE9MV0Y4MmhXdHN3Um9aNi04dHZXOUwyRmxaZlJlYjBKMWtaQU9QMmltd2E2TTdYMkplbWZPNTVsS3dHNFB1dElrSzZmOTZlRG81YjZIMVVVMlh5N0JYbjVJd0hyQU1FZw?oc=5",
           "source": "LINE TODAY",
-          "published_at": "2026-12-19T07:41:01+00:00"
+          "published_at": "2026-12-19T07:37:20+00:00"
+        },
+        {
+          "title": "台股連兩日漲 這「17檔」主動式ETF成績亮眼！",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xQV9tT2lnblE2Y2Y3anotZVM1bmN2enJ1QkhDa2R0RW9LOURlV2RJMGVESkdGM0UwTGNpbzlfMkxmWURyUlIyQ0Y4U3dRRE9uci1nZ0dkSzN4U1ZFYVNlMlNXcTNmdw?oc=5",
+          "source": "民視財經網",
+          "published_at": "2026-12-19T07:13:19+00:00"
         },
         {
           "title": "17檔主動式ETF 績效亮眼",
@@ -1971,7 +1959,7 @@
           "title": "台股血洗2千點17檔ETF現跟崩潮...0050見8字頭、00981A丟20元能撿？內行策略大公開：別自己嚇自己- 基金",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ROVctRGNpSlIwWmRyeUZYLUEydE5yOTdxbVkxdk5WZGhCSkdsRkkzYktDTlBvYTZySUpHV0huUTcyZWM5NDJtZTl3WmJLSl9jdVcwMDRyOXpyOE5PRnF4TC1xMjluOE5HUXc?oc=5",
           "source": "旺得富理財網",
-          "published_at": "2026-12-11T02:54:53+00:00"
+          "published_at": "2026-12-11T08:00:00+00:00"
         },
         {
           "title": "台股跌 ETF 誰最熱門？這檔成交量突破40萬張 暫居第一 | 經濟日報",
@@ -1980,16 +1968,10 @@
           "published_at": "2026-12-09T08:27:29+00:00"
         },
         {
-          "title": "台股跌 ETF 誰最熱門？這檔成交量突破40萬張 暫居第一",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CV3NoVzVDdjEtaDMtLUg5SW1jQWZVcXRGT3dLMVNNWHItN0FScGZmUXhzYTNKNHJ1UkJuaC1ZNlN2VnNhMWhMT2dVdjNKTzB6WVFCTU1JZnFrQdIBX0FVX3lxTE9OTTBQcTItNXBmVVREUkF0cWg0RmszRXVMWm1fSkEtX2Y0ang3NXNBSzVCN0hBUjZqYUtxZEZhSmJEd0ZjZnlpckctSXhCM3hMd0lrdEpNODB5Nl9ZbUc4?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026-12-09T08:00:00+00:00"
-        },
-        {
-          "title": "選股神話破滅？台股 17 檔主動式 ETF 僅 2 檔真正贏過大盤表現",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WjBXR19jbVE3TXJ0UENLeGVFeGVlVDh0MjhzUUhMamRETjFNY3lLQXhlczBxdG9xRHJtbTB5Nzgxc2VUamUwS3k4RTd4cEt2TnJOdlh3UzhOLVdZMUZzRU1wZjRDdw?oc=5",
-          "source": "TechNews 科技新報",
-          "published_at": "2026-12-09T08:00:00+00:00"
+          "title": "【00992A】12/07 操作日報｜股價重挫8.70％，僅微幅加碼台光電",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5WmFRU0FValVsYnhzY0ZPR2gydlRBV21USUtSc0pTMXlIR3BCWHg1aGZpZFZWYXQ4WWJCVnZLQi12emtuN2c0WkVkLXhwUlY0TDNJRGR4TVU2WnZjNVBGc2NaQ3hIUQ?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-07T11:01:53+00:00"
         }
       ]
     },
@@ -2000,16 +1982,16 @@
       "count": 20,
       "news": [
         {
-          "title": "台股連兩日漲 這「17檔」主動式ETF成績亮眼！ | 民視新聞網",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zbG1FSGJGZi1SSFBxdlNJYWlHUW1CaE9MV0Y4MmhXdHN3Um9aNi04dHZXOUwyRmxaZlJlYjBKMWtaQU9QMmltd2E2TTdYMkplbWZPNTVsS3dHNFB1dElrSzZmOTZlRG81YjZIMVVVMlh5N0JYbjVJd0hyQU1FZw?oc=5",
-          "source": "LINE TODAY",
-          "published_at": "2026-12-19T07:37:20+00:00"
+          "title": "台股連兩日漲 這「17檔」主動式ETF成績亮眼！",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xQV9tT2lnblE2Y2Y3anotZVM1bmN2enJ1QkhDa2R0RW9LOURlV2RJMGVESkdGM0UwTGNpbzlfMkxmWURyUlIyQ0Y4U3dRRE9uci1nZ0dkSzN4U1ZFYVNlMlNXcTNmdw?oc=5",
+          "source": "民視財經網",
+          "published_at": "2026-12-19T07:13:19+00:00"
         },
         {
-          "title": "台股連兩日漲 這「17檔」主動式ETF成績亮眼！",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvb0ppSmF5T2Fkd1FSaHZJLXkzdnA4WWdBMzQ3cEJpU2loWW5CcEhpVXBDRnNxZ2dsbXMxUDJTelVOZ05XVDlKaktBY1d3a0RENF9xeXZLU24xSTJObGpPTQ?oc=5",
-          "source": "民視新聞網",
-          "published_at": "2026-12-19T07:13:19+00:00"
+          "title": "主動式 ETF 上周加碼 TOP10 電子高達七檔 這檔獲5,380張加碼最多",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QNl90cVhCZXhRdkRnby1yQXRqWE95dWlTbFdtOGVVSWNjNk54YkViWktKTktXazBnZEg0b180OHFiUXE0VVl4TVc4YUcyYmFNM0VfSXk0UmlYUdIBX0FVX3lxTE9Kd2hVX20zUUQyVWVRRjVpZXZ3ZUJOOWs1M0xyNFkyMnFWdDVPSHBzdEtmdnFnVDVzQldLYktGRGhFWll5NFZHcFp6c2hWc3VVaUJvOGtneUxRdzhKamVV?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026-12-18T08:00:00+00:00"
         },
         {
           "title": "17檔主動式ETF 績效亮眼",
@@ -2024,16 +2006,16 @@
           "published_at": "2026-12-16T08:04:52+00:00"
         },
         {
-          "title": "ETF AI多維度週績效排行上週主動安聯台灣高息(00984A)與被動兆豐永續高息等權(00932)奪冠",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GUzE4MmF4RW1MRDhuZmZ4VjBXUE9jN2FHVS1obVM1azZZdk95YlZJeDRJX3pFWWdkWHhCeFYwT1hDU0h4NkR5ZnNVNzVWMWE3enA2RGpueHRjZ1pPSjc2dWVNVEJHYnI4Y1pWaEFJMA?oc=5",
-          "source": "理財周刊",
-          "published_at": "2026-12-15T10:28:48+00:00"
-        },
-        {
           "title": "主動式ETF唯一打敗大盤！ 00985A今年漲31.74%稱霸",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IYlRiUFIxbnRfdV94N0JZNXI1TDNpTHAxZ2Y4Tm1obXRVdENjSTA1QmFwM0UzcnZXZkJaRkl3MHRDYjh5UVdNeldjcXhIYWlVS2fSAVBBVV95cUxNYzFiYlB5TjZlell2WWx6TmxHb1RacG04U29Ubzl5dkJTM19yS0JFVHFiakNMVDladDJpUHoxSXBpZ2dUeXFiS0EwWHM0X3RtaQ?oc=5",
           "source": "ETtoday財經雲",
           "published_at": "2026-12-15T03:46:00+00:00"
+        },
+        {
+          "title": "ETF AI多維度週績效排行上週主動安聯台灣高息(00984A)與被動兆豐永續高息等權(00932)奪冠",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdm1mTjk5MmNNS0tOMVVnSFA1a3FzNGwwTzhPd29HdldmYVRrOXc4cWdrNXZfWFZiUTlKU2RpTmsxTFlZLXRNdnlESktGczhpbmc?oc=5",
+          "source": "蕃新聞",
+          "published_at": "2026-12-15T00:00:00+00:00"
         },
         {
           "title": "主動安聯台灣高息(00984A)ETF型基金的基本資料",
@@ -2048,16 +2030,10 @@
           "published_at": "2026-12-14T07:24:15+00:00"
         },
         {
-          "title": "主動式 ETF 上周加碼 TOP10 電子高達七檔 這檔獲5,380張加碼最多",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QNl90cVhCZXhRdkRnby1yQXRqWE95dWlTbFdtOGVVSWNjNk54YkViWktKTktXazBnZEg0b180OHFiUXE0VVl4TVc4YUcyYmFNM0VfSXk0UmlYUdIBX0FVX3lxTE9Kd2hVX20zUUQyVWVRRjVpZXZ3ZUJOOWs1M0xyNFkyMnFWdDVPSHBzdEtmdnFnVDVzQldLYktGRGhFWll5NFZHcFp6c2hWc3VVaUJvOGtneUxRdzhKamVV?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026-12-12T08:00:00+00:00"
-        },
-        {
-          "title": "選股神話破滅？台股 17 檔主動式 ETF 僅 2 檔真正贏過大盤表現",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WjBXR19jbVE3TXJ0UENLeGVFeGVlVDh0MjhzUUhMamRETjFNY3lLQXhlczBxdG9xRHJtbTB5Nzgxc2VUamUwS3k4RTd4cEt2TnJOdlh3UzhOLVdZMUZzRU1wZjRDdw?oc=5",
-          "source": "TechNews 科技新報",
-          "published_at": "2026-12-09T08:00:00+00:00"
+          "title": "台股回神主動ETF表現更勝一籌- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUzM4aHFybUJQUWhHVUdzT3ZrZXZPSUZBYllzWjduTXlKc3k1aGxVT2ZLUFJ0Q25kZjk2cDJmaGdvTUl6ZFB0dktpdE1jRGYxb0JHaDVaYm40SmVhcnFR?oc=5",
+          "source": "工商時報",
+          "published_at": "2026-12-06T19:00:00+00:00"
         },
         {
           "title": "超車大盤、力壓0050！「這ETF」搭低軌衛星順風車7天彈27% 阮慕驊揭反攻關鍵",
@@ -2066,9 +2042,15 @@
           "published_at": "2026-12-06T08:00:00+00:00"
         },
         {
-          "title": "主動式 ETF 上周加碼 TOP10 傳產高達六檔 這檔獲1.3萬張加碼最多",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcERfM2VRY2tuMUR0X1RuX0xtT042SFdYZUlKQy1LdzkzNU56RVJ0MGctMjh2SGlkZzRGWVNNTXd3TEtubWdUVHQwaExrc3djUnhpM1VJclpOd9IBX0FVX3lxTE81TTVpeG9xQnEwbnhIV1RER1AzVDRpeVQ0enhxUElvYWtDekRTUFVhOGJOT19Uc3NxbDRyNkpPR2V5NlZrcnVpQVlrbGRNSXdfQ1g5UTE3WjNMNERibk13?oc=5",
-          "source": "經濟日報",
+          "title": "00993A 主動安聯台灣- 台股千點震盪、類股分化加劇Fed、CPI牽動市場風向- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oOVV1UEkxUXNZNWdOaDZLYVdCeGtRdmRUdVhHWmpCX0pmUE05c1ZRZ284MXN6c2F3UHZRZk1sTExSQVlzU1lBRGhLUG5pTHljeXh0czB1RU0?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-06T08:00:00+00:00"
+        },
+        {
+          "title": "主動式ETF上周加碼TOP10傳產高達六檔 這檔獲1.3萬張加碼最多",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NRlJPS19hYURkRmRELXhuZnQ3WUQ4S1NuODdxWUhuZzkxQ0Nkb1lWeHlQNTdOWjExT1hzaG5Ec2FmVk1CY1czT1F0T3lGLVpBUUFV0gFYQVVfeXFMT2FjY1MwQWZsRmx6Zzh3WDAybjFiTkl0aWJuUEtJNjFtOVNpN0xBTkg5UDlFU3JrU1R1QWEzb25UM0N4YVRaV0E4bWVJRjRNdXZxdDY4d1pveA?oc=5",
+          "source": "UDN",
           "published_at": "2026-12-06T08:00:00+00:00"
         },
         {
@@ -2108,15 +2090,15 @@
           "published_at": "2026-11-30T08:00:00+00:00"
         },
         {
+          "title": "主動式ETF成最大提款機！「這7檔」遭外資盯上出清 大砍00406A逾15萬張、抽回10億元",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ycWstOTR5T2tmSTZ6TnZPXzlfeHJabFRwQ0dQTmpqeFhlWUlfejBMb1VVX19FLVJyY19NdlFuczBIV2I0Z2NzQmRZaw?oc=5",
+          "source": "FTNN 新聞網",
+          "published_at": "2026-11-27T08:00:00+00:00"
+        },
+        {
           "title": "18檔台股ETF盤中殺跌停！0056中箭 主、被動倒地後全打開",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNZ0RzSFV1dTFRM1RIX3M2RFV4MGszX3lPMmlPVGhMaDc0RnJwbHc4cF9zYW9Ud3NnbkpyZlF2eThxUW9oWkxzNjNJb2FOaVZrdnfSAVBBVV95cUxOSGJkUVRPcmlSeWRCTVFEdjNwd2YwbWx1UmtfREVLUFhxbHZDTHh1akFCNkV4MHNnbF9ES2NjWXdyWlJpNHJvZFVyWUVkeDFHcg?oc=5",
           "source": "ETtoday財經雲",
-          "published_at": "2026-11-25T08:00:00+00:00"
-        },
-        {
-          "title": "18檔ETF盤中摜跌停 0056、00981A都失守",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdm9zMHpDa09HMGtpMEllZlBmVVc4NTRMemdyVmJKdFMtYUtrUHRhSGJ5TjAzWTRndnk4RnNVLWFYUm9YYzZIMmFHeDlEOHd4empUVm9mVTFEZ2FKYTVZZ1BncXhkZXE0eTB2UDZRSzlKYklpUFBsZjdkRFRBMmc1RmNlMlVMRm9uODhz?oc=5",
-          "source": "PChome Online 新聞",
           "published_at": "2026-11-25T08:00:00+00:00"
         }
       ]
@@ -2125,7 +2107,7 @@
       "code": "00994A",
       "name": "主動第一金台股優",
       "issuer": "第一金投信",
-      "count": 15,
+      "count": 17,
       "news": [
         {
           "title": "3036 文曄- 12/18主動式ETF籌碼週報- 股市爆料同學會",
@@ -2143,7 +2125,13 @@
           "title": "昨天怕買不到、今天急著賣！主動式 ETF 一夕由溢價轉為折價",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QRnlXekN2d1hxOFM2aXBsenpmRXFJU1dBaEV5SWZicDV1MFpaeG9MNVBZazZVVHBnVThoUldaU3dzRURPYk8yQjl5RThULWxYbnRHMGJTczlkZ9IBX0FVX3lxTFBtSnZ2NVN0UG85emJxQ0MwaWF3Tm1sOWVUUTBVSnNjOE1jVWhTQkhYT19JTHZKZjJaVTZSak1ZWkV0QzBNdkUzWkRVWTN0cDdDRUQ0dWNvbVBUbnBuSFg0?oc=5",
           "source": "經濟日報",
-          "published_at": "2026-12-15T08:00:00+00:00"
+          "published_at": "2026-12-17T08:00:00+00:00"
+        },
+        {
+          "title": "主動式ETF期貨今上市！00981A、00991A打頭陣 1口相當10張ETF",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmc0FXSVB2eUdJN1NMY3B0c0RrSVZEM1lrVExxeW5UVzVWanAxbjJoUURTNnVNeHRaSVRRNVczcHFqSnRQYXN5bTVR?oc=5",
+          "source": "威傳媒",
+          "published_at": "2026-12-14T06:02:00+00:00"
         },
         {
           "title": "6檔主動式ETF降息還有人慘掛蛋！「這檔」今爆量73萬張崩7% 連4配0.138元恐怕不保",
@@ -2161,6 +2149,12 @@
           "title": "12月ETF配息｜00728配息暴增3.5倍，00919也創新高！34檔一次看",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKeEpOYmVPa3RfcUNEUVc1ZmFvVUNYNU5DTldUSE5GY0l0UkZSdGZjZW1jZU5maXY3MkpVRHlPZFpLWHZPZmdsNHlvbTg4eExidUd0WEVQYWhzSmpPNEplVDNuckdwNzRpbVFYZEJhM3pQWHc?oc=5",
           "source": "數位時代",
+          "published_at": "2026-12-04T08:00:00+00:00"
+        },
+        {
+          "title": "2303 聯電 - 12/4主動式ETF籌碼週報- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UOU50S3pOSHZsemt4QUNkYU83X0lhNlp5NGxLQXlZa3lac1VLZ0VzcXpLWmRxc3JfNlpnSUxpV25nbXRaR1BHWjBON3lRaXpQNTcyWFRQcC0?oc=5",
+          "source": "CMoney",
           "published_at": "2026-12-04T08:00:00+00:00"
         },
         {
@@ -2267,7 +2261,7 @@
       "code": "00996A",
       "name": "主動兆豐台灣豐收",
       "issuer": "兆豐投信",
-      "count": 17,
+      "count": 19,
       "news": [
         {
           "title": "3036 文曄- 12/18主動式ETF籌碼週報- 股市爆料同學會",
@@ -2294,10 +2288,22 @@
           "published_at": "2026-12-17T23:33:12+00:00"
         },
         {
+          "title": "373萬投資人看過來 31檔10月除息 ETF 搶先看、四檔年化配息率飆破20%",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Yzh3dlJEcjBQb3o2VHNHV3dxcDhrdm1vZ3FudHZFRjE1MXFXV0ZERWI1U1F6WkhwdmRGM2NLYWxsUzMxcWRpcmN2XzdWemxEMDNSUTQ1TlpTQdIBX0FVX3lxTE5XOF9WWG9vRXUybXg2VmdPaTBjbm9vcWRCQ0lQRmx0RWhVdmJUX0Z0ak5uOG1vV0pkdkwwNWxqa2JXbUZaeThnQVUtR1hCNm1qTm51Z2FNR0QzZ0ZDdERz?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026-12-17T08:00:00+00:00"
+        },
+        {
           "title": "台股V轉兩日強彈 27檔主動 ETF 全勝大盤",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MRy1aMDlZbEc2bUZaU0V0eEItMmZyVXRNSEpoWWRrR3l1ekRYb3NZTE5OOXIwOWRYY1hjRldvRmNMZTFqRzZKV19kUGx1ZGtUa1FvTUpIYk40UdIBX0FVX3lxTE9ac3RvMGN0Vm5MVDVrTTRMSEQxSVBoUkFNN0VBdTBGVmZPYTdnSFI5MFNURzh3STZoTmt0Q04wYmxvakhPcUtqalFBWnN0Y1FWY1luelVrVmtoS29GejFN?oc=5",
           "source": "經濟日報",
           "published_at": "2026-12-17T08:00:00+00:00"
+        },
+        {
+          "title": "主動兆豐台灣豐收(00996A)折溢價、淨值總覽",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xVU5XZjM0UHVqSDFLSWpRVVJRWVFrUk1lM09xbUZoT0hJYUpCdVUyRnI2NlVKQ0t5Y2toYjFzaDNQME51SE1YbGdKVENyVnJvN054cGxhMjcxNzdQTzl4UTNR?oc=5",
+          "source": "口袋證券",
+          "published_at": "2026-12-16T08:00:00+00:00"
         },
         {
           "title": "2890 永豐金- 12/15主動式ETF籌碼日報- 股市爆料同學會",
@@ -2377,7 +2383,7 @@
       "code": "00999A",
       "name": "主動野村臺灣策略高息",
       "issuer": "野村投信",
-      "count": 12,
+      "count": 11,
       "news": [
         {
           "title": "主動野村臺灣高息(00999A)配息、現金股利發放日總覽",
@@ -2404,9 +2410,9 @@
           "published_at": "2026-12-01T08:00:00+00:00"
         },
         {
-          "title": "ETF有望再迎新兵！野村投信推台股科技主動ETF獲准募集",
-          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPRzR6TFktNEU3SEI5c0Q3dkJidmdUOTE5TlRUTzJ3MWtZb0xnOEh6dDFkWGdpX0JVRG43UEdzSDF1RDZOWUhHbUxWamdNNFhabFJhRTI1eFhIeFY4ZTc4ZFlEMjhJYm1Ba0tBRFVLeTNNMlpHZklSbURQd3ktczg2ekZRVTk0TXZ3TXJtWm8tVzdtc05TR2RyX3NEamQtWTZUYkZBUjZ0MXNCUG5YdG96SUZwS1RPcHpuSW0teXp5YmxWamhtamxJY2FrMTBOcHI4c0s3ZHJ5dS11SkUwZUY0MXlDZE1PWURTQ3hKbzVIVTNHQ1NDdlpMZ01XNE11S0lIbGxwYkExSzBKZHpYQ3ZTUC1EZHByOGJXWmRHdzRoY3BqQ2EtbDQtUFc3UHZnaWF5aHF2U3RuNEh1UTdMcXllWHBoY3FKNTBicHJwa0N5LTBJb2hqbkdzZkl0aXI4ejQ4SEVwZGxfOVNiSmM?oc=5",
-          "source": "Yahoo股市",
+          "title": "00999A 主動野村臺灣高息- 第二次預估配息0.132 元，較上期減少54.48% - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9raFlUX1NqM011UXN5a0wyb20xcFdWcW9qQnJnLWVsOUhrNk1nVFptTUZ5aUxGTk1XRFJLOUJXTjg2Tk9OOVdPeGRja0pWVHpVZlFtLThac1M?oc=5",
+          "source": "CMoney",
           "published_at": "2026-11-30T08:00:00+00:00"
         },
         {
@@ -2414,6 +2420,12 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPNVA2WHNKb242WTc1N2hmSUdHWTF2NHh0dk5uTHRqTHJMWnpDUEVwSlJaeU93a0E5aGJJYkUwVGprMHFfVm5QY3JMS2JwQ3hnRHhn0gFYQVVfeXFMTjNTOUIzT1ZQZnZvc1hlOERfNUNhbUxtQzV2YVR1RjB1ZUstSnJmSmJfaEh1YUtCdjRYb1pSSXRuRE1vYWdhbWxHWERiVVJIaUpjS2JHLURlNQ?oc=5",
           "source": "UDN",
           "published_at": "2026-11-30T08:00:00+00:00"
+        },
+        {
+          "title": "ETF有望再迎新兵！野村投信推台股科技主動ETF獲准募集",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPRzR6TFktNEU3SEI5c0Q3dkJidmdUOTE5TlRUTzJ3MWtZb0xnOEh6dDFkWGdpX0JVRG43UEdzSDF1RDZOWUhHbUxWamdNNFhabFJhRTI1eFhIeFY4ZTc4ZFlEMjhJYm1Ba0tBRFVLeTNNMlpHZklSbURQd3ktczg2ekZRVTk0TXZ3TXJtWm8tVzdtc05TR2RyX3NEamQtWTZUYkZBUjZ0MXNCUG5YdG96SUZwS1RPcHpuSW0teXp5YmxWamhtamxJY2FrMTBOcHI4c0s3ZHJ5dS11SkUwZUY0MXlDZE1PWURTQ3hKbzVIVTNHQ1NDdlpMZ01XNE11S0lIbGxwYkExSzBKZHpYQ3ZTUC1EZHByOGJXWmRHdzRoY3BqQ2EtbDQtUFc3UHZnaWF5aHF2U3RuNEh1UTdMcXllWHBoY3FKNTBicHJwa0N5LTBJb2hqbkdzZkl0aXI4ejQ4SEVwZGxfOVNiSmM?oc=5",
+          "source": "Yahoo股市",
+          "published_at": "2026-11-29T08:00:00+00:00"
         },
         {
           "title": "台股修正期ETF怎麼選？看懂「這指標」檢視配息底氣，五檔12月除息ETF實測",
@@ -2438,18 +2450,6 @@
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fRFprNmI0UkVpcFdGalVRNmVGVzBEbmc4VE5ubW1nMXJfVnp2ZS1YSVk5c0t4dzJWY2xPemxfaXZCQkRwemFsdVZPTWxrVDg?oc=5",
           "source": "鉅亨網",
           "published_at": "2026-11-24T08:00:00+00:00"
-        },
-        {
-          "title": "19檔台股主動式ETF盤中破歷史最低收盤價！00406A爆量72萬張",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNM0tGR1hTMklFLThSNEYtUFNvUUpTc0lXLWtNc1dicHozVnVsU1FHTWR0Uy1ZUVBUVmI4THJPVWJLaTgxTk1wQ3NOYUZUNWV1LUHSAVBBVV95cUxOOGwwX3lxMHBOWDAxQklyYk5BVkZCTkF3U2hLT0w3Rk9mbVJZQzRER3dCeTNEU0FhNkNobngyT3FRUEVEZ1Z5X3paTnhzUzZtNg?oc=5",
-          "source": "ETtoday財經雲",
-          "published_at": "2026-11-23T08:00:00+00:00"
-        },
-        {
-          "title": "19檔主動式ETF 盤中破歷史最低收盤價- 財經新聞",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2NWMnA1Y2FUZXE5ZTlnNEVZUjJOZVF0SEROTVFyY3c3dkVmSXQ1XzFMcm12eFJnZ0lXTGpCMG4ybUNKQWtUSHVrS25KeGRwRXhtakcyS2RrMmNjZlY1QlVYd0trX2xuT1l2T2tqczE4ZXNPUE5zSUdlVFpOOVJVNlJJc01oYW5wRkFj?oc=5",
-          "source": "PChome Online 新聞",
-          "published_at": "2026-11-23T08:00:00+00:00"
         }
       ]
     }
