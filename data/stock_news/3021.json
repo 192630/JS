@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-10T18:32:05.667777+08:00",
+  "updated_at": "2026-12-20T09:15:29.107575+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3021",
   "name": "鴻名",
-  "count": 0,
-  "news": []
+  "count": 1,
+  "news": [
+    {
+      "title": "鴻名11月營收2.91億元年減12.68% 1—11月達28.07億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IMXpnMHJYYUpZSlZNbnViWmpWQ19kVnd1YzhtSlJoQzEtNVZBc2tOX3hOczhpOTQ1RF9YZ05taVRiM0ZwTHFDVGpFVGNhaTA?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    }
+  ]
 }
