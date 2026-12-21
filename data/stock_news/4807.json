@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-14T17:00:28.027407+08:00",
+  "updated_at": "2026-12-21T17:20:06.322270+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4807",
   "name": "日成-KY",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "下班 1 分鐘：《日成-KY》12/18 的 K 棒在說什麼？",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUDVvMjJ3OHhoM3IwZmVZZjNHeU1sNlg0MUR5U0xRZXZjTHY1WXhVbEZ5em9SNVA5ZktUdmZiejV3SWFpdW9LR1ViaTlNSG1JazlKTHRXME8?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-21T00:06:52+00:00"
+    },
+    {
+      "title": "日成-KY 2026-12-15 法說會",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDhPd2pxQXE1WWFhWmpsX1pvd21HQlhmaFNua1JfVXpqMW0yNWZRZm1WTnZrQ0c1YzlYOFJLTWs2NHAtakFsUTFYSVJ6ZW1oM0N2V0ZiaDhTWHV4MHJVM0JnODJEZ25SZlY0d0I5a3hzZ3laclo5bklQa3JLUnltZVd2b2U?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-15T22:13:54+00:00"
+    }
+  ]
 }

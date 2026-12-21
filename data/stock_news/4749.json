@@ -1,63 +1,81 @@
 {
-  "updated_at": "2026-12-01T10:43:57.328622+08:00",
+  "updated_at": "2026-12-21T17:20:00.999991+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4749",
   "name": "新應材",
-  "count": 9,
+  "count": 12,
   "news": [
     {
-      "title": "盤中速報 - 新應材(4749)股價拉至漲停，漲停價645.0元，成交454張",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rOExNWU1hWlluYkN5RlNPb3lURjYwRFltbzV0ekFxcms1dkVJVFRsbG1zamN2Ul9qVXpDZkI0am9pOTdpZ3g3WDdWcngtSkk2b3RHVGs1Vm9QSnFzeGVmZjFrbVc?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-30T01:23:00+00:00"
+      "title": "新應材與東麗合資落腳桃園，2027年2月啟動聚醯亞胺材料在地生產",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ZWNfOFNnanlZSGIzZVE4VnVELTlxV2ZsN0ZuZmo5VXRqdVRiV2dSQkFxRXBpVUJTQXZHSUFubG1HX1JGc0RBU2E0QklQQS1vaFpmZzZ2Uk9kVndnODhoT1M0SXJIZm5fYW9fMHVIZF9wRzBQWU5tR25R?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-21T09:05:00+00:00"
+    },
+    {
+      "title": "新應材攜手日本東麗在台成立合資公司 搶攻半導體聚醯亞胺材料商機",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zVVNSVE83dVNiRHN2Sm9UQkpKSWMzNUxsQmNybGVOYVFLYkx2UWV3WExSbEl6bGl6Tk1wOUYtZGExdnRZd1hFTXhUSmtOWTA?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T08:42:57+00:00"
+    },
+    {
+      "title": "《半導體》新應材結盟日本東麗 在台合攻先進半導體材料商機",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2FsQ1NYSnpFVmY1V3V5U2tPaGNRWnpGOXhBcDNCM0lpQ3dscUNmaEl4SjB1SW1fMXhSY2hWU3NfSjZ0RDd1anRiRy1ZSVpVa2tqMUpVZUl0bFFqTm9MNGxlTGlaV0RweGU0RzFZcGdNeURHN05XWFJic245MnY0V0hSNEstQ3d5?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-21T08:21:00+00:00"
+    },
+    {
+      "title": "新應材攜手日本東麗設合資公司 砸新台幣1.97億元攻半導體聚醯亞胺材料",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42X0tuaDlSaG9RNTZkeFlyX0ZvVmdUY3ZLZ0JLRDhEX2RYcDdYa2treDQyWjlFNURNd29VYTlHWmhtc0hnd1JobWFyZThLZklhN0dXTmdRUEp2bFJhU0pVTGMzVVVpZ0hucDBZbmxaaXJpenRkeDhV?oc=5",
+      "source": "VOCO News",
+      "published_at": "2026-12-21T08:06:03+00:00"
+    },
+    {
+      "title": "東麗攜手新應材 合資布局台灣半導體材料市場",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xeWRmUm9Sb1BNdXpMQklaeWYxRWlDX3pjWXMwY25meFkzdU94MkpFRkhOTkdhdWNBcW4wLVNxTmlaaWlfNEpwb2FOX1RROGFyMU5Sa2hfdlk?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-21T07:55:54+00:00"
+    },
+    {
+      "title": "新應材與東麗設合資公司攻半導體用聚醯亞胺材料| 科技產業| 產經",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OZFF4YndGYUx2SlVFMTM3eTJxcmxJc0pNa3BBcjR5blIyVVFYZDhxcUxUOERqRXNId0Jrd0J4QjRFNjV4QU03MTRkY3BrU3hM?oc=5",
+      "source": "UDN",
+      "published_at": "2026-12-21T07:53:09+00:00"
+    },
+    {
+      "title": "新應材攜日本百年材料大廠東麗成立合資公司！搶攻聚醯亞胺材料商機 明年2月成立",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Od01DWGFkNnFiWWVsZDlsN0lvYnZJMGlxVEJfd2VveHhrVWJIUW5MRTdjN1JuWlU5SnRXX0o3YmVPRGt2dHQ3TTk1UFR4N2gwTE1rUDczME5ubWc?oc=5",
+      "source": "鏡新聞",
+      "published_at": "2026-12-21T07:20:00+00:00"
+    },
+    {
+      "title": "新應材:公告本公司董事會決議與東麗株式會社共同投資設立新應材東麗股份有限公司",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0d1NyWTRrOWdGN2dWdFRscmU3WFlGeXpZRU82SVplaDNnT1VsbXdJU3NOX0dsdmQ4NkdFS0ZSSXZPYTk4THh0a29FUFRQRHM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T07:01:07+00:00"
     },
     {
       "title": "新應材(4749)成分股、持股明細總覽",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WdFljM05XZGU0RGttUWdiS3FNdzh2RXRHT3F5ZHhYUzdfNjdBUjlnbmRjZFp6Q1N3dkNXTUxBUU1zWUxzbGIyYnFn?oc=5",
       "source": "口袋證券",
-      "published_at": "2026-11-27T08:00:00+00:00"
+      "published_at": "2026-12-18T08:00:00+00:00"
     },
     {
-      "title": "權證市場焦點－新應材 後市成長可期",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03VzByWVlIMXlRNzJaem8yUUptUk90SjFfQThlTkVXaldkVTdOc0RhSDhyN3d6RWZEaTZERUZCTVhxb3kxY3pYSlY4MWJaejFpWE41LTVya3BEYTgzeU9FZVhINnFVLUFOdmJJ?oc=5",
-      "source": "中時新聞網",
-      "published_at": "2026-11-25T20:10:00+00:00"
+      "title": "AI對新應材的分析展望，請參考",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNb2J4U1QwQnBEQnVZb0Zpd2YwTEpaSDFaM0tLS3JRMDB3bjZEemZRQkhROHlJODBiNEZ5Z0FaWk53cmpVVm1pOWVMUVZ0ZmZsT1BQX0Y2Nm8?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-14T03:16:00+00:00"
     },
     {
-      "title": "2027年塑化看轉型、特化迎擴廠！金控一哥出報告了台塑、南亞、新應材...塑化6寶目標價1表看- 上市櫃",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wUWM0NjhyZ3VvT1VNTmQ0d1N2Tm5MaHlDZXJ3bVRFcFdGekVwVFJhdTRVT3BFMmRwYmV5ZS1ZZWg2TVItMW14U1pBb2t1YjZrcmlDdkhsaE9wV0sxazNRRkgxVTRjNkFKQ3c?oc=5",
-      "source": "旺得富理財網",
-      "published_at": "2026-11-24T21:04:11+00:00"
+      "title": "鉅亨速報 - Factset 最新調查：新應材(4749-TW)目標價調升至950元，幅度約3.49%",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0ejF1cGhjUU84dkVORmt5a2VtbXZxMEdpMkx4MVVZTDFUc2xhMDJpckRIY0tKckRRLWxLLXA4dWM1YmVDYmdVWEEyX2ZxU3RSUjVoUE1ramtYdmVlTEJMSGhKZUQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-10T00:10:22+00:00"
     },
     {
-      "title": "【11:46 即時新聞】新應材(4749)盤中小漲，法人與主力買盤延續成焦點",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbk54bHVlZGNKQzA3eGpjdC1oLWJocS11YW90bVNHMkg0X3FtaTNUZ2ptTTk5X1VsQWRJX3NwOS13T3lwaUNtLU10aV93QXNWdVJJenhKOHd3RWpDT3doZzhIenh5aDU0a0FlbEpTSGVTM0JRWGlBUWt2RlpsRm5KMW9JVFZCaXM5dDRPNURB?oc=5",
-      "source": "CMoney投資網誌",
-      "published_at": "2026-11-19T08:00:00+00:00"
-    },
-    {
-      "title": "新應材Q3獲利創高，每股賺5.87元",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1R2V2liZ242RTFkSE1LLXRPSXIwY0FaTlhzSm16dEpILXhHUS1faTdzVlVYM2lfMExfVWI1NnVneUF5LWdHS2VqNTJpM3AtNUg4Yzhqc2ZtRGV3N1J5TG5wNWxRQzVSUWF0cVNRcHQtX3NqTkp4MDZpTDlJNWdYRFdJZXNjNkQ2SnZBSFU4RjdDUQ?oc=5",
-      "source": "台視全球資訊網",
-      "published_at": "2026-11-10T08:00:00+00:00"
-    },
-    {
-      "title": "【即時新聞】新應材最新Q3財報驚艷，EPS高達5.87元創單季新高！",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDlNb2NVN1ZNOHU5N0VuTDhEdGltdFBqWWM0dk5GRVJyUDRYMHVZdDZWTklSYVlBYWxPSnR5LUNwYko5V2NuLUdBZDZ4b0xUQkFORkJBTW9mYWlxQVBmRXpzZGE3ZVkyN2VZbkNWOXpuMlVaSTF1UGx5dTZydzgtQnUyRjNTcVY5T1lLZkg0VVY?oc=5",
-      "source": "CMoney投資網誌",
-      "published_at": "2026-11-10T08:00:00+00:00"
-    },
-    {
-      "title": "新應材Q3每股賺5.87元",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OZG1XckNoNE1wTGhzUUZJZ0hRNU50S3NWRmpFQlYtZ3R1U1NueHdWS21aNHdreEJjbDdxVnYycTVkYTZxaUJodERLRUZYalhYX1JjSFM0Zk1zU2_SAWBBVV95cUxOQzlRaGRpNmZzTGZwV19MWEx6RGRaamtULTR2TE5SbllSVDdOQW5qYTQwcGVPcUplZV84cll5blBRUVpyeG5NS3JsblFRNXpRZTdtbEFpX0tUUlBxY1M5LTc?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-10T08:00:00+00:00"
-    },
-    {
-      "title": "新應材Q3每股賺5.62元",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5cmVzRVBLa0E4WlprLVNBMFZBRU1ucmhZU1JoOVl6ZEY5RUVSdGw5dXJCSmlsZDR6dklRUGw1ZzFWYWVLcVVPQUpQOXlDd29uSXJ5Zkx0MDQxSGvSAWBBVV95cUxPZm1VSXJVR2VjVTJ1c0dvT1pxWkYwOVVwRE03RHhMOU5UQzkxYTNfN0JTX3pfRXo1bkxsYkhtNHpyNFZDSWlqTXNOR1hXU2JWRGp4enRMZEx6eFBpLTNDdGw?oc=5",
-      "source": "經濟日報",
-      "published_at": "2026-11-02T08:00:00+00:00"
+      "title": "中砂、新應材業績題材撐腰- 日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qV2dQMjhwUFlwU25LVUFlekNnNkZJUV85MDNzQ1YzR2pGd3BPRE9SYVRuT3A0T1ZsQjRsY0RoQ0RIcDVZREhYRmJtMllWVXlINnFyQWpnem40LURfcHhJ?oc=5",
+      "source": "工商時報",
+      "published_at": "2026-12-07T08:00:00+00:00"
     }
   ]
 }
