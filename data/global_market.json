@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T23:43:17.246331+08:00",
+  "generated_at": "2026-12-22T07:05:27.887515+08:00",
   "taiwan_market_phase": "盤後",
   "update_status": "更新完成（延遲行情）",
   "risk": {
-    "score": 30,
-    "status": "中性",
-    "color": "yellow"
+    "score": 24,
+    "status": "偏多",
+    "color": "green"
   },
-  "summary": "盤後整理：全球風險溫度 30／100（中性）。BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。",
+  "summary": "盤後整理：全球風險溫度 24／100（偏多）。BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。",
   "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 45061.0,
-      "change_percent": -2.8253722585509218,
-      "data_time": "2026-12-21T23:42:19+08:00",
+      "price": 45011.0,
+      "change_percent": -2.4008318726031432,
+      "data_time": "2026-12-22T07:05:02+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1475.85,
-      "change_percent": -3.615911134381739,
-      "data_time": "2026-12-21T23:42:24+08:00",
+      "price": 1479.8,
+      "change_percent": -3.2357436711166017,
+      "data_time": "2026-12-22T07:05:02+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -43,9 +43,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "NQ=F",
-      "price": 28077.5,
-      "change_percent": 6.965979656367861,
-      "data_time": "2026-12-21T23:33:14+08:00",
+      "price": 28171.0,
+      "change_percent": 7.322183702236276,
+      "data_time": "2026-12-22T05:59:58+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -56,9 +56,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "ES=F",
-      "price": 7410.5,
-      "change_percent": 6.285632328158056,
-      "data_time": "2026-12-21T23:33:17+08:00",
+      "price": 7416.0,
+      "change_percent": 6.3645164760299755,
+      "data_time": "2026-12-22T05:59:58+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -69,9 +69,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "^SOX",
-      "price": 10024.988,
-      "change_percent": 12.81676509777089,
-      "data_time": "2026-12-21T23:43:15+08:00",
+      "price": 10125.616,
+      "change_percent": 13.949187943390113,
+      "data_time": "2026-12-22T06:15:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -82,9 +82,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "^VIX",
-      "price": 17.37,
-      "change_percent": -31.61417322834645,
-      "data_time": "2026-12-21T23:28:16+08:00",
+      "price": 17.0,
+      "change_percent": -33.07086614173228,
+      "data_time": "2026-12-22T05:15:01+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -95,9 +95,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "CL=F",
-      "price": 81.88,
-      "change_percent": 4.518764360479949,
-      "data_time": "2026-12-21T23:33:17+08:00",
+      "price": 81.81,
+      "change_percent": 4.429410262956343,
+      "data_time": "2026-12-22T05:59:58+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -108,9 +108,9 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "GC=F",
-      "price": 3637.7,
-      "change_percent": -0.030229746070143004,
-      "data_time": "2026-12-21T23:33:17+08:00",
+      "price": 3634.6,
+      "change_percent": -0.11542266681324263,
+      "data_time": "2026-12-22T05:59:56+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -121,9 +121,9 @@
       "unit": "點",
       "source": "yahoo",
       "symbol": "DX-Y.NYB",
-      "price": 106.154,
-      "change_percent": -0.43706621646971316,
-      "data_time": "2026-12-21T23:33:15+08:00",
+      "price": 106.139,
+      "change_percent": -0.4511348715062922,
+      "data_time": "2026-12-22T06:55:26+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -134,25 +134,25 @@
       "unit": "%",
       "source": "yahoo",
       "symbol": "^TNX",
-      "price": 5.024,
-      "change_percent": 3.823103947096499,
-      "data_time": "2026-12-21T23:28:12+08:00",
+      "price": 5.01,
+      "change_percent": 3.5337879727216235,
+      "data_time": "2026-12-22T03:59:52+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
     }
   ],
   "confirmed_data": [
-    "比特幣 45,061.00，漲跌幅 -2.83%",
-    "以太幣 1,475.85，漲跌幅 -3.62%",
-    "納斯達克100期貨 28,077.50，漲跌幅 +6.97%",
-    "標普500期貨 7,410.50，漲跌幅 +6.29%",
-    "費城半導體指數 10,024.99，漲跌幅 +12.82%",
-    "VIX恐慌指數 17.37，漲跌幅 -31.61%",
-    "WTI原油 81.88，漲跌幅 +4.52%",
-    "黃金 3,637.70，漲跌幅 -0.03%",
-    "美元指數 106.15，漲跌幅 -0.44%",
-    "美國10年期公債殖利率 5.02，漲跌幅 +3.82%"
+    "比特幣 45,011.00，漲跌幅 -2.40%",
+    "以太幣 1,479.80，漲跌幅 -3.24%",
+    "納斯達克100期貨 28,171.00，漲跌幅 +7.32%",
+    "標普500期貨 7,416.00，漲跌幅 +6.36%",
+    "費城半導體指數 10,125.62，漲跌幅 +13.95%",
+    "VIX恐慌指數 17.00，漲跌幅 -33.07%",
+    "WTI原油 81.81，漲跌幅 +4.43%",
+    "黃金 3,634.60，漲跌幅 -0.12%",
+    "美元指數 106.14，漲跌幅 -0.45%",
+    "美國10年期公債殖利率 5.01，漲跌幅 +3.53%"
   ],
   "rule_signals": [
     "BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。"
@@ -191,11 +191,6 @@
   ],
   "commercial_use_note": "目前免費來源僅供研究站原型驗證。正式會員制上線前，必須逐項確認商用展示、重分發及即時行情授權，必要時改接付費授權 API。",
   "risk_history": [
-    {
-      "generated_at": "2026-12-15T10:06:11.228337+08:00",
-      "score": 85,
-      "status": "高風險警報"
-    },
     {
       "generated_at": "2026-12-16T05:48:59.795472+08:00",
       "score": 64,
@@ -315,8 +310,13 @@
       "generated_at": "2026-12-21T23:43:17.246331+08:00",
       "score": 30,
       "status": "中性"
+    },
+    {
+      "generated_at": "2026-12-22T07:05:27.887515+08:00",
+      "score": 24,
+      "status": "偏多"
     }
   ],
-  "risk_change": 6,
+  "risk_change": -6,
   "risk_history_sample_count": 25
 }
