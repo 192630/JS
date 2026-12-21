@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-14T18:10:57.453839+08:00",
+  "updated_at": "2026-12-21T09:31:14.170129+08:00",
   "source": "TWSE OpenAPI / TPEx OpenAPI",
-  "count": 1998,
+  "count": 2005,
   "sources": [
     {
       "market": "上市",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-      "count": 1098
+      "count": 1102
     },
     {
       "market": "上櫃",
       "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-      "count": 900
+      "count": 903
     }
   ],
   "profiles": {
@@ -5653,7 +5653,7 @@
       "industry": "航運業",
       "founded_date": "1972-12-29",
       "listed_date": "1992-04-20",
-      "address": "基隆市七堵區明德一路271號",
+      "address": "台北市南港區昆陽街60巷66號",
       "phone": "02-2455-9988",
       "website": ""
     },
@@ -8365,7 +8365,7 @@
       "code": "3708",
       "market": "上市",
       "company_name": "上緯國際控股股份有限公司",
-      "short_name": "上緯投控",
+      "short_name": "上緯控股",
       "industry_code": "35",
       "industry": "綠能環保",
       "founded_date": "2016-08-31",
@@ -12885,6 +12885,19 @@
       "phone": "02-29125566",
       "website": ""
     },
+    "7843": {
+      "code": "7843",
+      "market": "上市",
+      "company_name": "英柏得科技股份有限公司",
+      "short_name": "英柏得",
+      "industry_code": "24",
+      "industry": "半導體業",
+      "founded_date": "2013-06-25",
+      "listed_date": "2026-12-18",
+      "address": "新竹市金山八街1號7樓",
+      "phone": "03-5798928",
+      "website": ""
+    },
     "7855": {
       "code": "7855",
       "market": "上市",
@@ -12898,6 +12911,19 @@
       "phone": "02-2502-5686",
       "website": ""
     },
+    "7861": {
+      "code": "7861",
+      "market": "上市",
+      "company_name": "貝爾威勒電子股份有限公司",
+      "short_name": "貝爾威勒",
+      "industry_code": "28",
+      "industry": "電子零組件業",
+      "founded_date": "2007-07-16",
+      "listed_date": "2026-12-18",
+      "address": "桃園市桃園區中正路1071號9樓之1",
+      "phone": "886-3-3587777",
+      "website": ""
+    },
     "7867": {
       "code": "7867",
       "market": "上市",
@@ -12909,6 +12935,19 @@
       "listed_date": "2026-10-30",
       "address": "台北市內湖區新湖三路23號5樓",
       "phone": "02-8791-6668",
+      "website": ""
+    },
+    "7901": {
+      "code": "7901",
+      "market": "上市",
+      "company_name": "大大寬頻股份有限公司",
+      "short_name": "大大寬頻",
+      "industry_code": "27",
+      "industry": "通信網路業",
+      "founded_date": "2002-05-15",
+      "listed_date": "2026-12-18",
+      "address": "新北市土城區中華路2段207號3樓之1",
+      "phone": "(02)8253-8866",
       "website": ""
     },
     "8011": {
@@ -13013,6 +13052,19 @@
       "listed_date": "2006-04-07",
       "address": "桃園市蘆竹區南崁路一段338號",
       "phone": "03-3223751",
+      "website": ""
+    },
+    "8058": {
+      "code": "8058",
+      "market": "上市",
+      "company_name": "耐特科技材料股份有限公司",
+      "short_name": "耐特",
+      "industry_code": "31",
+      "industry": "其他電子業",
+      "founded_date": "1988-05-03",
+      "listed_date": "2026-12-17",
+      "address": "彰化縣埤頭鄉興農村彰水路4段468巷6號",
+      "phone": "04-8926225",
       "website": ""
     },
     "8070": {
@@ -18399,6 +18451,19 @@
     },
     "4563": {
       "code": "4563",
+      "market": "上櫃",
+      "company_name": "",
+      "short_name": "",
+      "industry_code": "",
+      "industry": "",
+      "founded_date": "",
+      "listed_date": "",
+      "address": "",
+      "phone": "",
+      "website": ""
+    },
+    "4565": {
+      "code": "4565",
       "market": "上櫃",
       "company_name": "",
       "short_name": "",
@@ -24312,6 +24377,19 @@
       "phone": "",
       "website": ""
     },
+    "7801": {
+      "code": "7801",
+      "market": "上櫃",
+      "company_name": "",
+      "short_name": "",
+      "industry_code": "",
+      "industry": "",
+      "founded_date": "",
+      "listed_date": "",
+      "address": "",
+      "phone": "",
+      "website": ""
+    },
     "7805": {
       "code": "7805",
       "market": "上櫃",
@@ -24483,6 +24561,19 @@
     },
     "7869": {
       "code": "7869",
+      "market": "上櫃",
+      "company_name": "",
+      "short_name": "",
+      "industry_code": "",
+      "industry": "",
+      "founded_date": "",
+      "listed_date": "",
+      "address": "",
+      "phone": "",
+      "website": ""
+    },
+    "7872": {
+      "code": "7872",
       "market": "上櫃",
       "company_name": "",
       "short_name": "",
