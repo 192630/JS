@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-30T19:55:37.442091+08:00",
+  "updated_at": "2026-12-21T10:23:18.904902+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4413",
   "name": "飛寶企業",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "飛寶企業11月營收0.27億元年減3.76% 1—11月達4.42億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5X1VmeHdGRlBJakpBOE8tMWcwTGIxSklZMlBwSHdLbTVyd19Ib2E2UzNhUkpqQXJuM0xuZGN0UVFoZEgzZHFtR2V3eE5ob28?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    },
+    {
+      "title": "飛寶企業 2026-12-08 法說會",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblI0WXptNzhyWHFvajNyX2ZmaW14bW9kcDdtOGY5cDZOMU8tODhyNm5TZHpleVl1N3ZueEdyYTBpSF84TXhRMlZDZzRZVXc4aGZnN0tvY3pJYkExVkpsRjl5UE13bDhJTmdTWVhiRHpGS1JGZmMxRTVfRVNvTkZwWjRJZXA?oc=5",
+      "source": "BigGo 財經",
+      "published_at": "2026-12-08T21:14:44+00:00"
+    }
+  ]
 }

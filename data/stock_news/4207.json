@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-14T04:06:04.598552+08:00",
+  "updated_at": "2026-12-21T10:23:15.414484+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "4207",
   "name": "環泰",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "環泰(4207) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsWUh5SDhUM19TM1IzVE90eGI2MnI4TF9lVDU2M3F5VV85U2pUM0NwY2pnV0RlbW93dkFucG5saFJNNjl0NWRXRDRKVXI2RWZKNmlZ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-13T14:41:15+00:00"
+    },
+    {
+      "title": "環泰:本公司受邀參加宏遠證券舉辦之線上法說會。",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjcGNwUlcwWnZ2ZDhZVEZkYXd2M3B4UUhnOFV0OTI4NGJ5dlYyRURWRTRwS3RQNExQT0JmbWprZDIzSzdBNlFlRnZJbURnbDg?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-25T08:00:00+00:00"
+    },
+    {
+      "title": "環泰:代子公司更正115年9月~10月份衍生性商品交易資訊",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55cFBRMzI3bTJhMUVnQWVkYm9TcGRseDFLel92eGNNMWpaTXJWYzgwbmhzUHNQdXU4Mnhmekp6NWVpUmNybkxJc2pIRWxMZEk?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-11-23T08:00:00+00:00"
+    }
+  ]
 }
