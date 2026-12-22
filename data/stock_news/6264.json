@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-17T06:42:01.079055+08:00",
+  "updated_at": "2026-12-23T01:00:26.441145+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6264",
   "name": "富裔",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "富裔:更正本公司115年10月自結合併營收公告",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQczBla2QyRkNlQWdEblctLWV5NlVJNXMteGstdzJWRENYSGZzMVRwdEtJa3JjdEJnVGpPM3FCZlFGZ0ltdjE0d1VxV19kN1k?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-18T13:16:47+00:00"
+    },
+    {
+      "title": "6264 富裔- 富裔更正本公司115年10月自結合併營收公告- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15U3NETzBoMF9zMnZCM0hoUzVrX3IwbXVIQkY2M1A0bW5CVTl4a29DTHRIaDQ0eENCaF9hT3BFdHBfZ2ZlamtldVdNLS1XYkxmbFNNMDQtWXE?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-17T21:33:35+00:00"
+    }
+  ]
 }
