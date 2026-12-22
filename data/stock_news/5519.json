@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-16T11:00:41.141952+08:00",
+  "updated_at": "2026-12-22T09:40:07.583611+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "5519",
   "name": "隆大",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "調查：比利時瓦隆大區科技產業總估值達171億歐元- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9teTNuenpRd3JKSkVGZnJjUjdQTjNHVnVZZjJsQWY5NkYzcGFodXRVRUFrYlNyeU5rQjRxX2NVUU1weDFBRnF3WkZTcUdaaTVqc2oyVEhuVmw?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-16T03:31:10+00:00"
+    },
+    {
+      "title": "隆大11月營收1.03億元年減76.97% 1—11月達16.60億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXNXdyMHFhbkRhSzIwTG1YWjRWZWt3MXdFMk4xZXFrZzhwV3pZOW5DLVVpdlV3TlJRVUlEeHZTTG92eEJUbGQ3YWg0Y3Fpc0E?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    }
+  ]
 }
