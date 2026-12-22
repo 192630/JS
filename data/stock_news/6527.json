@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-17T11:21:30.911755+08:00",
+  "updated_at": "2026-12-23T06:13:55.189311+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6527",
   "name": "明達醫",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "明達醫11月營收0.63億元年減22.1% 1—11月達7.89億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iT210cGttd01zdzlWQ2wwNjR1NktuMldUVUlUWEdVR1ZmR05xTzVaWmN2TEFlMnljM1V2Z2VxdmI2UExVTnd3NTl6ajQwems?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "title": "【營收快訊】明達醫(6527)公告11月營收",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mcU5vVzIyQzZYSU5STllXalhraHhfWkpNTFhqRGZ0UWx5S2lhN1BGXy13MHBjRjFsUEk0MDVHbWc5ZXpqWFpkU1dBMmtqTjgxUHd0Wm1jR2w?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-07T08:00:00+00:00"
+    }
+  ]
 }
