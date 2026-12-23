@@ -1,21 +1,63 @@
 {
-  "updated_at": "2026-12-17T11:21:43.651909+08:00",
+  "updated_at": "2026-12-23T10:38:36.159185+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6579",
   "name": "研揚",
-  "count": 11,
+  "count": 12,
   "news": [
+    {
+      "title": "研揚亮相2026巴塞隆納智慧城市展 邊緣AI應用引領創新智慧城市",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVVnMTRFT3lzMmd0UGV1N1QwNm1HT25ZUEI4bWs0U3g4Ql9kWTdJUW1QZlZLYVFfdUQ1MnBPUEE0aVotdmhkYUtDbkFMb1V6TmdZNWhFSEFudUk5TkJRZW1XSTVSS01TZzhDc0RkS1cyVzJJM2JMeGtYeUtidl91dkZyNXN5LWRLbDRGWXdn?oc=5",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T19:12:23+00:00"
+    },
+    {
+      "title": "研揚(6579) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tTTU1Y2EwZ1BGRlpsMXZ2N05oVnlJc0ZZUW5KMEhxWWRuLTN4cE14cUZoYi0zRXdBeTZFM0JUelNKeGVpN3FNLXpIV1psNWJQbXhz?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-18T22:34:28+00:00"
+    },
+    {
+      "title": "研揚文教基金會主辦教育基金會年會，以「跨界無界、創新互聯」啟動創新共融新契機",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpa1hzemNBSU9tbWFrdUMzR1ZfWDdMSmd3NnJMd3REVHhiQWtmdF9QRWw4LUx5RzFwMGtRbTcwUk11WWVOY2dvX0pRNE12UkVBU20tQg?oc=5",
+      "source": "TNL The News Lens 關鍵評論網",
+      "published_at": "2026-12-18T03:14:00+00:00"
+    },
     {
       "title": "研華、研揚前景有戲- 日報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XdF85SENTQ193YTNDWWE4eFN4UG1RYVRrMVpqYzVJTkhOR0JRYi1BeHZ1V25qM1d1emRIYmJuVE9pMW13NTV5RXdSYzdZemtla0REYXdfTUwyT1pWU040?oc=5",
       "source": "工商時報",
-      "published_at": "2026-12-13T19:00:00+00:00"
+      "published_at": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "title": "研華、研揚 前景有戲",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oSEpNVmZsUjY1d2xNSFJRdENDUnRKbUJOQlFZRXZtT0EtcVIxU0EzZ1dBQjVnME1sSG4wbWN1ZmdySHJuRU9zR0xvdFVIY0RrVXNhMU5mbkk4SFRRRkk3c3Y3SkEyRUk0ZnFj?oc=5",
+      "source": "中時新聞網",
+      "published_at": "2026-12-13T20:10:00+00:00"
     },
     {
       "title": "業績帶勁研揚、事欣科認購夯- 日報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wMExRWUU1cFl4cGhNUmxuU0ZUTHB1VEdlNjVNeG1GME5JZUx6dnRjelFVU1NQWE9yM3drOHoyYmo1aGNIS3Z0bzk5ek8xbURKUnV3OVFGRkR3ZnJrNUg0?oc=5",
       "source": "工商時報",
-      "published_at": "2026-12-08T19:00:00+00:00"
+      "published_at": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "title": "業績帶勁 研揚、事欣科認購夯",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Lcy1rZG4zZzBqY1psb0RCVi0tS090YkhxbVhfTWJUdHVjVl9FRjNBQnI5RDZTQWFLdUM2cU8tSDBYQXpSUG5tSWg0YlFDWTg3VDR5ZWlLc3VZcTBna2JKN3NUZVM5Z3VBUDFJ?oc=5",
+      "source": "中時新聞網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "title": "研揚科技營收突破百億大關 全球主要市場同步成長",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iUHFIMzFvX3d6M2RLR2gtS2lZd0hsTjAtTnRGeE1qQjdaTUNHZHlEck9WU0J2Zzg4MGhHWjFQMUFyNXhpSGFSaXoweEVwUzJJX2lPZHZQMlg0b2lmZFhnby1iWkpHS1h2SHRvNVZ1Z0hqYW05LS130gFfQVVfeXFMT0FnTnFqV3l2NFUxQVdRMFdENXdaSHBVZVR3cnhwMFZ4V3NGTHcwaDh0NEdQaUFvR09xaldjeTFGOUZvcERpZVdmb2hfYk5JOU9zSE4ybmxKbVd0aDVtbGc?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "title": "營收速報 - 研揚(6579)11月營收10.34億元年增率高達49.64％",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wSFdudzd0RFhsLS12NVp5QVFSZ0hoSnA4Z0c3Tzh5UHZUdF9pUjJjMWY3Tkh2TkpLSkM4cFMwUnJXeE5EVTZ3ODJTYnRhaF92VnhWT0dhS2dnSE9SZ0czdTZIbXI?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-07T05:54:08+00:00"
     },
     {
       "title": "研揚科技發表首款 Jetson Thor 工業電腦 AI 效能飆升 7.5 倍搶攻高階機器人",
@@ -34,42 +76,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TU1NpOFRpc3hIQy1hck8zcjQ2R2dLTi1VRExNSEVWS0RGbEdaVDBwbnFBVVhQSlNBa1V4ZEZCQTNTUjkybmI2Z3ZEeko2YUJSV2JMY2JmaC0?oc=5",
       "source": "自由時報",
       "published_at": "2026-11-25T04:01:37+00:00"
-    },
-    {
-      "title": "研揚推BOX PC新品搶攻實體AI商機 布局人形機器人新市場",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yRkNPeko2NE1lZ0cxZElYT0hwbm96R3E3VnVvTjZ0OHd6V3RWZDBUZGk5VEZpM3NjSjF4YWhoS0JEd3FBaFl0V0dzTGIxUFk?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-11-20T08:00:00+00:00"
-    },
-    {
-      "title": "研揚科技受惠邊緣AI與半導體需求 今年營收估突破百億大關",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNUnJ0RElFbHM1Nm9sdDBiNWppdXQxdlBQLVpTV2xGbFhLN1c5cjloM3NhalV0TjE5d0x5OXplNFF1NzdoRDNscllsMkNoeWUySFBTRHhsNWN2S1FHX3V0NXFxTzRlSjF0UVdqdlJZWkJoMEluSEtBNllTY0Z6Z01tNDdkQW9UcUczaUxoSzBJRlVkS3ZtbmlfSkZ4QW1jQ0VxdUVsSUNBNFV6RVhKdXpPVDR2U1FNLWJXZk5KaGVISWdoeHdBZmdFakhlSnJOZnNTVkIzS19ScXoxb19VcWE0TjVqTGwwa3NpOEw5cnRaRnNCVHBmT2lZZFhWVkxyMl9aekN4RzdlQkhVSVhXUHNIVENjRmVERklnQVRkV2ZBTWtpSVoxcjkyZlRXUWlsSW5TY0JGaDU1TUgzelJlU2M0bnJnbUdKb3RzLUNjanpxc1ZQVEZlek1Wc21FcTI4b0hjY3UxS0xCSHdpZVczekN6cTB3N3EteHJGY3NDOTFSNThFOVM2UG9GT1g5OA?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-18T08:00:00+00:00"
-    },
-    {
-      "title": "研揚訂單能見度到下季，明年單季營收挑戰40億",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPaHQ4REctUDVwcWg1WWZyR3lFNlJRYjJUM3l3VC1TdEhjNDhIblRCXzl5c01kaktMamk3TUlnNVVfaEJnSGQ2LXhGWEY3anlqNS1tWFk2MnpwWUh6UXVLckYxdUdSN2lXaHNPT0szTllMR3Zzd0VRbVY0V1VVd1BGQ0JwaUw0TUV1NkdwWHFMZDJQNXpKSFcyVVhYWlEyOXd3Z0djOE9wNG9UWFdvdVJ5QnpVUENfa1ZoSktJRDUwWkhvUGJZSFVpQ3BKR2hTVUhKdUsyX3FvdXJVc3duQzlLeGlXVm96WlN1ZnBGVW1kZEpuQ2NSVnBJakdIc1V1Y0Q2RzhyalVKWTBtdEZEUVpIN1c0T3lDa2RoM1pTNWlKRXFtdEM1ZkctZUFaRlVSZkNFVTZ6NHF0MFdxUjNyS1oyelVNbw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "title": "研揚 2026-11-17 法說會",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnVpaGtzMlJTR0ZrMUdQT3VnOTFaSlBodDlCLWJpaFhTR1RwRVpaZzhienM3UEJBNkJ2N2E2U0laaDUyLTNZN3pBb2RYd2kxRjdUOUZ6Z2QxMHZ5WkZHU2hsaFFBbVBoRGh2TVdMdENQQi1hc05pODIwTndiZmk0R29HeUk?oc=5",
-      "source": "BigGo 財經",
-      "published_at": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "title": "研揚法說會／今年營收篤定破百億元 訂單能見度達明年首季",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFc3Q4Mi1hTmxNR3dFTFlkVFd0c2tBXzNVUWV4VU0wZmVEd2hzWnJUTVlrQ2tTanVmMW5WNlkxelNUUGtjdWRNenVfZm1vamZU0gFWQVVfeXFMTXRTZUdDRmp2al9tZFB0Q1loa1NTV2VkR0FRWnZRTm41dnB3M2xybVhBVndhNWJSd25Zb3VVU2V2MzdMeFB2NDZVUUV6MzI5S1NDTVFLeHc?oc=5",
-      "source": "UDN",
-      "published_at": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "title": "研揚BB值持穩1.5接單狀況健康 明年單季營收拚40億元",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMN3VGa1prc20zZXNxNkFkdzZzRFZvS2hBNklLdWo5OFpKaVBMMDl2TVFhSnhET2J2cTBZOWV6VWQybXFwZE5oX1k5Wk5ZaEE?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-11-17T08:00:00+00:00"
     }
   ]
 }
