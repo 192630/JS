@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-18T05:23:13.459325+08:00",
+  "updated_at": "2026-12-24T01:59:46.032878+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6971",
   "name": "惠民實業",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "惠民實業:本公司網路資安事件說明",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01RTIyblg0a0NxWEEtSkNRcl9ESHNHbUVlYU1aS2JZUFpxSVVEa0duS2JBNTRsdTBqandGZG1oWjk0VlQwN0JTZUJyUUliTGM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-14T09:33:46+00:00"
+    },
+    {
+      "title": "惠民實業11月營收1.83億元年減18.07% 1—11月達18.77億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qLWE1SEVpdGxfWDJfekRPekJOTDdjb1JSQ09qd1FhSFZTWF9nLXZ2ajhBZ091eFhaRHRCU0EzQ0NaWkxoRlBxTVVlQmRwelU?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    }
+  ]
 }
