@@ -3606,15 +3606,15 @@
           "weight": 0.48
         },
         {
-          "code": "2049",
-          "name": "上銀",
-          "shares": 11000,
-          "weight": 0.39
-        },
-        {
           "code": "3264",
           "name": "欣銓",
           "shares": 30000,
+          "weight": 0.39
+        },
+        {
+          "code": "2049",
+          "name": "上銀",
+          "shares": 11000,
           "weight": 0.39
         },
         {
@@ -3760,7 +3760,7 @@
       "code": "00401A",
       "name": "主動摩根台灣鑫收",
       "issuer": "摩根投信",
-      "holdings_date": "2026-12-25",
+      "holdings_date": "2026-12-26",
       "source": "J.P. Morgan Asset Management Taiwan",
       "status": "success",
       "holding_count": 55,
@@ -6386,10 +6386,11 @@
     }
   },
   "_meta": {
-    "updated_at": "2026-12-26T03:58:23.364254+08:00",
-    "database_version": 5,
+    "updated_at": "2026-12-26T04:23:24.377704+08:00",
+    "database_version": 6,
     "description": "Taiwan active ETF daily holdings database",
     "history_enabled": true,
-    "successful_fetches": 6
+    "successful_fetches": 6,
+    "batch2_successful_fetches": 7
   }
 }
