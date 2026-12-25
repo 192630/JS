@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T07:02:49.401911+08:00",
-  "taiwan_market_phase": "盤後",
+  "generated_at": "2026-12-25T11:12:01.936908+08:00",
+  "taiwan_market_phase": "盤中",
   "update_status": "更新完成（延遲行情）",
   "risk": {
     "score": 35,
     "status": "中性",
     "color": "yellow"
   },
-  "summary": "盤後整理：全球風險溫度 35／100（中性）。主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。",
+  "summary": "盤中追蹤：全球風險溫度 35／100（中性）。主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。",
   "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 49084.0,
-      "change_percent": 4.589969104373701,
-      "data_time": "2026-12-25T07:02:11+08:00",
+      "price": 49243.0,
+      "change_percent": 4.597316771423137,
+      "data_time": "2026-12-25T11:11:07+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1557.72,
-      "change_percent": 2.8203771435048695,
-      "data_time": "2026-12-25T07:02:02+08:00",
+      "price": 1559.82,
+      "change_percent": 1.9369135424084392,
+      "data_time": "2026-12-25T11:11:07+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -123,7 +123,7 @@
       "symbol": "DX-Y.NYB",
       "price": 106.064,
       "change_percent": -0.09042954031650682,
-      "data_time": "2026-12-25T06:52:47+08:00",
+      "data_time": "2026-12-25T07:04:34+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,8 +143,8 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 49,084.00，漲跌幅 +4.59%",
-    "以太幣 1,557.72，漲跌幅 +2.82%",
+    "比特幣 49,243.00，漲跌幅 +4.60%",
+    "以太幣 1,559.82，漲跌幅 +1.94%",
     "納斯達克100期貨 28,272.50，漲跌幅 +0.34%",
     "標普500期貨 7,494.25，漲跌幅 +1.07%",
     "費城半導體指數 9,743.25，漲跌幅 -4.29%",
@@ -314,8 +314,13 @@
       "generated_at": "2026-12-25T07:02:49.401911+08:00",
       "score": 35,
       "status": "中性"
+    },
+    {
+      "generated_at": "2026-12-25T11:12:01.936908+08:00",
+      "score": 35,
+      "status": "中性"
     }
   ],
   "risk_change": 0,
-  "risk_history_sample_count": 26
+  "risk_history_sample_count": 27
 }
