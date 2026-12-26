@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T11:06:24.918846+08:00",
+  "generated_at": "2026-12-26T18:15:29.702984+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
-    "score": 40,
+    "score": 46,
     "status": "中性",
     "color": "yellow"
   },
-  "summary": "休市觀察：全球風險溫度 40／100（中性）。主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。",
+  "summary": "休市觀察：全球風險溫度 46／100（中性）。BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。",
   "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 49553.0,
-      "change_percent": 0.5088009056936704,
-      "data_time": "2026-12-26T11:05:56+08:00",
+      "price": 48820.0,
+      "change_percent": -3.097694593886829,
+      "data_time": "2026-12-26T18:15:02+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1572.38,
-      "change_percent": 0.7623372020003114,
-      "data_time": "2026-12-26T11:06:05+08:00",
+      "price": 1561.02,
+      "change_percent": -2.2741399639447097,
+      "data_time": "2026-12-26T18:15:12+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,8 +143,8 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 49,553.00，漲跌幅 +0.51%",
-    "以太幣 1,572.38，漲跌幅 +0.76%",
+    "比特幣 48,820.00，漲跌幅 -3.10%",
+    "以太幣 1,561.02，漲跌幅 -2.27%",
     "納斯達克100期貨 28,272.50，漲跌幅 +0.34%",
     "標普500期貨 7,494.25，漲跌幅 +1.07%",
     "費城半導體指數 9,743.25，漲跌幅 -4.29%",
@@ -155,13 +155,19 @@
     "美國10年期公債殖利率 5.03，漲跌幅 +0.98%"
   ],
   "rule_signals": [
-    "主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。"
+    "BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。"
   ],
   "inferences": [
     "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
+    "板卡與加密貨幣概念股：偏弱（依據：加密資產回檔）",
     "航運與原物料：留意成本與報價（依據：原油波動較明顯）"
   ],
   "affected_sectors": [
+    {
+      "name": "板卡與加密貨幣概念股",
+      "direction": "偏弱",
+      "basis": "加密資產回檔"
+    },
     {
       "name": "航運與原物料",
       "direction": "留意成本與報價",
@@ -314,8 +320,13 @@
       "generated_at": "2026-12-26T11:06:24.918846+08:00",
       "score": 40,
       "status": "中性"
+    },
+    {
+      "generated_at": "2026-12-26T18:15:29.702984+08:00",
+      "score": 46,
+      "status": "中性"
     }
   ],
-  "risk_change": 0,
-  "risk_history_sample_count": 26
+  "risk_change": 6,
+  "risk_history_sample_count": 27
 }
