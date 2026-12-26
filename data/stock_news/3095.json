@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-20T14:40:49.268771+08:00",
+  "updated_at": "2026-12-27T03:30:29.025416+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "3095",
   "name": "及成",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "及成獲利轉正 明年看增",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tSzY3SWp4LXV0c29fVTVBajlyM0R5Qm0tckpuZjFlQ2JkSGZzenNmb19JVm5mY2ZRZV8xMUQyVFEyZ1QtYlRtNGxWNjhLS1VqamtaR0RlQUJrYm04d0ZDWWVCa3ZZQW43dE9v?oc=5",
+      "source": "中時新聞網",
+      "published_at": "2026-12-21T20:10:00+00:00"
+    },
+    {
+      "title": "及成獲利轉正明年看增- 日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tNXBtcGlGTktvS3hsT201aVBSVjkxLVdMenJjMW5YQ09TZnduYmxZYWk2SUgybTc4VkN2dEZ5UzdIbW1Vbi0yUzRSRmNPV1lnZWVBeGdLT0cyMDVaOEM4?oc=5",
+      "source": "工商時報",
+      "published_at": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "title": "【及成法說會重點內容備忘錄】未來展望趨勢 20261210",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkd0VGOVBST2lwUXlwdndhVTNIdExnNmRPemZVdDNMTjZsZWJUSl8yMXJkblZYc0FHYW1DMUxLd3QyTDlJN3k3blBHZGtwT3I3VmFSa2lpT1hwb1dEdzRlWHZITnZ6cjA?oc=5",
+      "source": "富果直送",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    }
+  ]
 }
