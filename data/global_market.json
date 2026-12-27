@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T08:54:57.882195+08:00",
+  "generated_at": "2026-12-27T15:21:59.976800+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "更新完成（延遲行情）",
   "risk": {
-    "score": 46,
+    "score": 40,
     "status": "中性",
     "color": "yellow"
   },
-  "summary": "休市觀察：全球風險溫度 46／100（中性）。BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。",
+  "summary": "休市觀察：全球風險溫度 40／100（中性）。主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。",
   "taiwan_impact": "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
   "indicators": [
     {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 49313.0,
-      "change_percent": -1.311097888322991,
-      "data_time": "2026-12-27T08:53:55+08:00",
+      "price": 49465.0,
+      "change_percent": 0.9970873514684099,
+      "data_time": "2026-12-27T15:20:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1578.96,
-      "change_percent": -0.7324447782996844,
-      "data_time": "2026-12-27T08:54:06+08:00",
+      "price": 1585.0,
+      "change_percent": 1.6468034135936342,
+      "data_time": "2026-12-27T15:20:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -43,8 +43,8 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "NQ=F",
-      "price": 28272.5,
-      "change_percent": 0.33714843403424716,
+      "price": 28246.5,
+      "change_percent": 0.24487623103540057,
       "data_time": "2026-12-25T02:14:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
@@ -56,8 +56,8 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "ES=F",
-      "price": 7494.25,
-      "change_percent": 1.0721871944435077,
+      "price": 7490.25,
+      "change_percent": 1.0182406689369161,
       "data_time": "2026-12-25T02:14:59+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
@@ -108,8 +108,8 @@
       "unit": "USD",
       "source": "yahoo",
       "symbol": "GC=F",
-      "price": 3646.7,
-      "change_percent": 0.29703787232871437,
+      "price": 3651.5,
+      "change_percent": 0.429054704474818,
       "data_time": "2026-12-25T02:44:57+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
@@ -143,31 +143,25 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 49,313.00，漲跌幅 -1.31%",
-    "以太幣 1,578.96，漲跌幅 -0.73%",
-    "納斯達克100期貨 28,272.50，漲跌幅 +0.34%",
-    "標普500期貨 7,494.25，漲跌幅 +1.07%",
+    "比特幣 49,465.00，漲跌幅 +1.00%",
+    "以太幣 1,585.00，漲跌幅 +1.65%",
+    "納斯達克100期貨 28,246.50，漲跌幅 +0.24%",
+    "標普500期貨 7,490.25，漲跌幅 +1.02%",
     "費城半導體指數 9,743.25，漲跌幅 -4.29%",
     "VIX恐慌指數 14.82，漲跌幅 -12.82%",
     "WTI原油 80.63，漲跌幅 -1.60%",
-    "黃金 3,646.70，漲跌幅 +0.30%",
+    "黃金 3,651.50，漲跌幅 +0.43%",
     "美元指數 106.12，漲跌幅 -0.03%",
     "美國10年期公債殖利率 5.03，漲跌幅 +0.98%"
   ],
   "rule_signals": [
-    "BTC、ETH回檔但納指期貨上漲，規則判定較接近幣圈個別降溫。"
+    "主要資產目前未形成明確的跨市場同步風險組合，訊號偏混合。"
   ],
   "inferences": [
     "台股大盤暫偏中性，仍需搭配台指、成交量與法人資料觀察。",
-    "板卡與加密貨幣概念股：偏弱（依據：加密資產回檔）",
     "航運與原物料：留意成本與報價（依據：原油波動較明顯）"
   ],
   "affected_sectors": [
-    {
-      "name": "板卡與加密貨幣概念股",
-      "direction": "偏弱",
-      "basis": "加密資產回檔"
-    },
     {
       "name": "航運與原物料",
       "direction": "留意成本與報價",
@@ -315,8 +309,13 @@
       "generated_at": "2026-12-27T08:54:57.882195+08:00",
       "score": 46,
       "status": "中性"
+    },
+    {
+      "generated_at": "2026-12-27T15:21:59.976800+08:00",
+      "score": 40,
+      "status": "中性"
     }
   ],
-  "risk_change": 6,
-  "risk_history_sample_count": 25
+  "risk_change": -6,
+  "risk_history_sample_count": 26
 }
