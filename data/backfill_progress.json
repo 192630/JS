@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T08:13:19.387351+08:00",
-  "last_start_index": 1800,
-  "last_end_index": 1900,
-  "next_index": 1900,
+  "updated_at": "2026-12-28T05:04:55.251808+08:00",
+  "last_start_index": 1900,
+  "last_end_index": 2000,
+  "next_index": 2000,
   "total_securities": 2425,
   "run_size": 100,
   "processed_codes": 100,
   "successful_codes": 100,
   "empty_codes": 0,
-  "failed_requests": 2,
+  "failed_requests": 1,
   "retry_current_batch": false,
   "cycle_complete": false
 }
