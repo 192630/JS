@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:31:14.170129+08:00",
+  "updated_at": "2026-12-28T10:20:28.940999+08:00",
   "source": "TWSE OpenAPI / TPEx OpenAPI",
   "count": 2005,
   "sources": [
@@ -3523,19 +3523,6 @@
       "listed_date": "1990-07-24",
       "address": "桃園市蘆竹區新莊里大新路814巷91號",
       "phone": "(03)3231111",
-      "website": ""
-    },
-    "2314": {
-      "code": "2314",
-      "market": "上市",
-      "company_name": "台揚科技股份有限公司",
-      "short_name": "台揚",
-      "industry_code": "27",
-      "industry": "通信網路業",
-      "founded_date": "1983-03-31",
-      "listed_date": "1990-08-08",
-      "address": "新竹科學園區新竹市創新二路一號",
-      "phone": "03-5773335",
       "website": ""
     },
     "2316": {
@@ -10151,7 +10138,7 @@
       "industry": "光電業",
       "founded_date": "1989-10-13",
       "listed_date": "2006-09-13",
-      "address": "新竹縣湖口鄉光復北路20-1號",
+      "address": "新竹縣竹北市泰和里13鄰環科一路1號三樓之1",
       "phone": "03-5668000",
       "website": ""
     },
@@ -12935,6 +12922,19 @@
       "listed_date": "2026-10-30",
       "address": "台北市內湖區新湖三路23號5樓",
       "phone": "02-8791-6668",
+      "website": ""
+    },
+    "7874": {
+      "code": "7874",
+      "market": "上市",
+      "company_name": "開曼禾碩康股份有限公司",
+      "short_name": "禾碩康-KY",
+      "industry_code": "20",
+      "industry": "其他",
+      "founded_date": "2014-01-30",
+      "listed_date": "2026-12-22",
+      "address": "PO BOX 472,HARBOUR PLACE, 2ND FLOOR, 103 SOUTH CHURCH STREE,",
+      "phone": "02-28373280",
       "website": ""
     },
     "7901": {
