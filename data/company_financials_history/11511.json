@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:15:29.243289+08:00",
+  "updated_at": "2026-12-29T03:18:00.169459+08:00",
   "source": "臺灣證券交易所／公開資訊觀測站 Open Data",
   "source_urls": [
     "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -16511,7 +16511,7 @@
     },
     "3708": {
       "code": "3708",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "market": "上市",
       "industry": "綠能環保",
       "revenue_period": "11511",
