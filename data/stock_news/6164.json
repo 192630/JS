@@ -1,33 +1,51 @@
 {
-  "updated_at": "2026-12-22T17:14:50.358313+08:00",
+  "updated_at": "2026-12-29T06:47:09.688968+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "6164",
   "name": "華興",
   "count": 12,
   "news": [
     {
+      "title": "華興資本控股(01911.HK)12月28日耗資39.1萬港元回購8.55萬股",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5icEU4U3BMOFVtSHM5V2V3NEJzRU1FeUVNYmNaQzE1cmd6YVR6QU1Telpod2ozb3ppNlBOVVVzRDdXeE5JbUxPeTdMcW13blVkc2xGVGlvdExCeU9Yd29HQTdXQkRfY3N0dlE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-28T10:22:51+00:00"
+    },
+    {
+      "title": "華興資本(01911.HK)協助微珩啟元完成數億人民幣融資財經新聞Financial News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXJDY2ZSc3hjUG1PNGpROVdpdUNHZkdtUE1jbTZVLUJZOXR3aml2bnV2V2ZEazhSUUFodnZlV3VpRUdhdkVzWWZmVktuakcwd0hBOVZkNUdiblE0Vl81UzRxSUNrcFdNVnlDemNvdWVaNlljWDJ5YUZJdmUzYmlSMFZhQW1ndw?oc=5",
+      "source": "AASTOCKS.com",
+      "published_at": "2026-12-28T09:19:00+00:00"
+    },
+    {
+      "title": "華興資本控股(01911.HK)附屬成功協助微珩啟元先後完成Pre-A輪及Pre-A+輪融資，融資總額達人民幣數億元",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjXzczSTZGalh2cDNvemZqcTNRcXFtRWhSYTJ1NjVZME9IN0tVX3lfdnQ2Y0JsUW9yX01QVXJlOE81cllZdkFsTUd2V0NmcDNxWmJlMldUSFhlVkhsX2tDR0hRVUlKTEUxM3c?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-28T09:14:56+00:00"
+    },
+    {
+      "title": "《一週投信買超11-4》智易(6164)、楠梓電(5744)、聯茂(5715)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVNMQ1R6MUlFdzRzTEVTZC1ZNkVZYVlqeW9EdnMxTU15bDNaV0d1Y1BONGFNaFNqdEhIcG9fbFptTmJzbGJnaVBHTVFsMW50S3FjTzZPdTIwY2VqcXF3VnN4clQweF9JbmI5MjhxSVNEU0UwZ2hCaVgwUmw4TGswRXQ5bExYR3Nj?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-27T23:43:00+00:00"
+    },
+    {
+      "title": "華興資本控股(01911)股價下跌5.196%，現價港幣$4.47",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXA1cjJOTzE4c2I5Z0FmazZMTUxkQUxLQ1RMYmJ6bi1HdWplOTFTYzRldmhueVpxMEtWdTFORUVwdktaMUJBWE1kWUM0WWhOcm5xQmhLNkJPa2tNZkdSLWhOZTNPNFdrLS0wY0ZfTC0xOWZFMDItb29La2FacksyQ0N4WVdqdw?oc=5",
+      "source": "AASTOCKS.com",
+      "published_at": "2026-12-24T02:16:00+00:00"
+    },
+    {
+      "title": "華興資本控股(01911)12月23日斥資約49.86萬港元回購10.34萬股",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFlCQ2ZSWHVld3pnM1RMZ0xuUVBGeEdST1ZsUGFfMUttQjc4a05ERmphTEVJSTVnOXJiYTNkd05XSU5Eb2N0dThvYmc3cW85WlpfRjM4Z2ZWQkRvdjBNaVBOdnNsNkVKNlZYTEE1Y0g3dXJmbEZmdnF5NXVwNE9QeFFzVzB0alROZjZMVmVWRVBGZGNLTzg2OXNfUVpQTndsc1lIUjc4bw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-23T09:38:12+00:00"
+    },
+    {
       "title": "華興聚焦利基市場與利潤成長 深化低溫照明、高階封裝與 ESG 永續照明",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BQ2IwWjN6c05YcTNWcE1jRVd2bnFZQ2I2RUVza1B1TklLa3gtaXVhSm1NOG9aNmN4T1cxd3Q2QTE4ZjhYZ3NWMHhFYVFiQWFfZUhSelh6eUdqZ9IBX0FVX3lxTE1KYVpISlF5WVptN0lUZ21xejh3SVBEOVI1a1hJTGl4ekVKNkdPLWVvS3doZmM3a0Voc2NGaGVmMF9MRzZIU0ZwN3BUQ1lLaDBWSm81cjBNckZYTG04SEJv?oc=5",
       "source": "經濟日報",
-      "published_at": "2026-12-20T11:04:34+00:00"
-    },
-    {
-      "title": "華興資本控股(01911)12月18日斥資約4.93萬港元回購1.12萬股 作者 智通財經",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bGxkT2xja3duVW9sendTUk9ERVpsMVJ6d0Exb3ZnMmgtZUc4QmhiRktDbUpPTkJMU2NDZFJ3RzhLazJWQWZqZ09UUF9uNmZiVmFSaVJDZkp1emI2ZDFOaFFsYThueHVLZEMzNWNpU0I?oc=5",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "published_at": "2026-12-18T10:49:58+00:00"
-    },
-    {
-      "title": "華興資本控股(01911.HK)12月18日回購1.12萬股",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtT1pXMXp5SEFYQnlfMmVLeFc2UVEwc0VGTmtoWDNHaFhiWVZYQTVMZVlJZ19fVzk1RV9PQWNrUTBkQUIxa1hBVGdJYmdkdGdJdWQ5MEQ3TWMwUHV1WUFsYzRlMHlyQVgwSGc?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-18T09:40:03+00:00"
-    },
-    {
-      "title": "盤中速報 - 華興(6164)股價拉至漲停，漲停價10.55元，成交295張",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ndkJ5X2R0eU5yMDc4RlQ3UzV6LVQ4dnpTV3hMalRXME85b0YtanlUUTJUTFRPN3M5Ul9VWnloX1l3b2hwM1g3TVhPQQ?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T01:06:52+00:00"
+      "published_at": "2026-12-20T08:00:00+00:00"
     },
     {
       "title": "華興資本控股(01911)12月17日耗資6325.05港元回購1500股 作者 智通財經",
@@ -36,46 +54,28 @@
       "published_at": "2026-12-17T11:59:48+00:00"
     },
     {
-      "title": "華興資本控股(01911.HK)12月17日回購1500股",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93ZjE3YXJnQ3JGVm92RzFLaUlqUTUyWXE2VUxGWUF0MkVqRWNpcWl6blZnRFVVNUpTX2RYU0ZjRXdkNHpXNE9OdGwxM1BHMWFzSjg2NnBNMHg2ZEZkMFQzTmNoLUdsYkxsdGtZ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-17T10:50:20+00:00"
-    },
-    {
-      "title": "華興低溫照明業績年增66%衝主力 明年導入Flip Chip LED技術切入AI伺服器供應鏈",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnNUV6N3BSYXpobzA5NFZlX0QtUTlTTEwzcUpyOGVKcThZNjU1WElpQWR5d3ViQW1fZnZveW84ZHdlVnd2TnVEUjNSR0s4YTc5ZFc4eE5EVFo5MHZrUERqVGkwa0tuUQ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-17T09:07:51+00:00"
-    },
-    {
-      "title": "華興審慎評估光通訊，聚焦接收端技術",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVzlRbW8wRnNVV2J5dlBRU0RGTkFZTkJQRkVUX0dWWTFVMlZLTGR6YjhFM0Yyai1FclIwVUowd0tEMFdhVms5OHZtWmI0d1VhLXJBRERMeVdPZVQ0dGtTeS0wSWFJNm9oZ01rUFozdkRPbE5XR0d1N0ZXbUxTR201ZndrSlVyWjZ1UzRScFVPR2h6bmRyTC1PZER5Sm5ZMHl6eEc0bGFPYXp2ZEZHcktTNUVVRHg0LWRCelVxTjQ0c3Y5eGZGcjA2Vk9qbGpuV3hja1VZX21ZWXdvd1ltT1p0ejBjOHVXenJNWkE5S3Z4bE0wWGtzY0FLWk9DRU5IR1lPcjFBTkgtYXNQREd0S3B5WGd1SVFPaVI2RjRDMw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-17T08:27:57+00:00"
-    },
-    {
       "title": "華興LED元件拓新應用，瞄準伺服器/電源供應器 - 頭條新聞 - 新聞",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3NyN1UxclB1ekdZWnMzS3RuTTZia3hoR1NhVTBzX0ZBeXhNMF9vMjUwc1ZVem4yeDBoZmlDbU1qSHQzblJSQjgtMTZsXzgzbnhzMjBEQjJjdVQ1WnFkSXFMeVJWMmhWb1NOcTh2RHVmd1BaaDVNVnpTaUlFVEgwUVQ3NWRxRDFsVzhnZHVTSFlTdw?oc=5",
       "source": "MoneyDJ理財網",
-      "published_at": "2026-12-17T07:39:00+00:00"
+      "published_at": "2026-12-17T08:00:00+00:00"
+    },
+    {
+      "title": "華興低溫照明業績年增66%衝主力 明年導入Flip Chip LED技術切入AI伺服器供應鏈",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvd2JFblhyTU1LTkdRVHE4X2tnTVZTR0VjZjdVdm1CbUNZV1VJSTltdVF6UFoxalpQZDRJRU1TRFRKRzFDT2pjTGg3ZjJUR2M?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-17T08:00:00+00:00"
     },
     {
       "title": "華興明年營運拚增，低溫照明續擔成長主力",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQZ2xlYlpKaG9KZmludnhfNXoyRXhUbV9tOVRJMjBFc3EyTnBBN0NnTUpnN1RrZno1V3hBM0trUVRhNnpGQ3AxbkNoNkcxRHM1X25sRWdCRWRMOWNlSjh5UGR5QXo0dmRfcjZhYTFzcXAtNF9ka01tNGNNb3E1bWVPV2dwODc3Y0ZqbVd5clJCTDZuVWxEbGIweGhhekszcjVvci1NaWlvX2s1WVBCSGZ6ZUJLWmZxU2FISU9ZbS1kcGxNNTd3WWN1Z2ZKQVhoMUpzVk9LMXhNTklNakg4aVVfM0o3SlY1VGFCLU0wQUZkejRYYVFVd0hlZjVOb3dCMzkzMDFzWEdDMGN0VW5FU1c5ZldLM2pqS1NmUmhpM1h4NDl0Z2ZpYTUxclVDVlp3TmtLd1dxWQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-17T06:51:00+00:00"
+      "published_at": "2026-12-16T08:00:00+00:00"
     },
     {
-      "title": "華興資本控股(01911.HK)12月16日耗資14.34萬港元回購3.48萬股",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9faUlGckdKR1d2WHBBWHF0VTRZUXI5c1ZHZy1oc0VWYXJCVlNLSWRaelRMNTNiUUNuVnlYUXA2bDVickUzNExwUmF2S3NCWHlSVG11MjM4WXVmdFhnOFpGdXp1NWctWUc2dWh3?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-16T09:55:55+00:00"
-    },
-    {
-      "title": "華興:本公司於115/12/17召開法人說明會",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWNk9mM0haNlBVTGotemVaOGFvSEdoS2k2SzVHSk5FZGZ4emJQeE5Mdmd3ZGNXaC1ZM3I2M00xU2hOdWpmRkt4cDVjUmU2RVk?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-16T08:27:06+00:00"
+      "title": "華興審慎評估光通訊，聚焦接收端技術",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVzlRbW8wRnNVV2J5dlBRU0RGTkFZTkJQRkVUX0dWWTFVMlZLTGR6YjhFM0Yyai1FclIwVUowd0tEMFdhVms5OHZtWmI0d1VhLXJBRERMeVdPZVQ0dGtTeS0wSWFJNm9oZ01rUFozdkRPbE5XR0d1N0ZXbUxTR201ZndrSlVyWjZ1UzRScFVPR2h6bmRyTC1PZER5Sm5ZMHl6eEc0bGFPYXp2ZEZHcktTNUVVRHg0LWRCelVxTjQ0c3Y5eGZGcjA2Vk9qbGpuV3hja1VZX21ZWXdvd1ltT1p0ejBjOHVXenJNWkE5S3Z4bE0wWGtzY0FLWk9DRU5IR1lPcjFBTkgtYXNQREd0S3B5WGd1SVFPaVI2RjRDMw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-16T08:00:00+00:00"
     }
   ]
 }
