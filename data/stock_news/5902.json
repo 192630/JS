@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-22T09:40:22.584555+08:00",
+  "updated_at": "2026-12-28T19:58:12.470945+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "5902",
   "name": "德記",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "5902 德記- Oatly以約3千萬美元售出大中華業務、改採授權模式引爭議- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54LUhLR3E2RjRJVERudC1tVF8tTVpfREFFamg3M1h1TU9YaF9jbE93Nzl6QU9rRWhNMjEzRWpET0NFUEg2X29HcGxqbURNYkxhbUtacXJfakI?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-23T13:52:40+00:00"
+    },
+    {
+      "title": "5902 德記- 台灣之光- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TbGFheWNxVXNkWUVIcVNaQVNhajdzN0pKcjB3SkhPVGVkdnNzenh6c2tvb1o2anJIdzlSQXRIWjZ5YU1IRUZuX1ZNdVJ0RUFITmJuaTM3amw?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-23T13:45:34+00:00"
+    }
+  ]
 }
