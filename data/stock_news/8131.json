@@ -1,15 +1,27 @@
 {
-  "updated_at": "2026-12-24T11:30:34.466868+08:00",
+  "updated_at": "2026-12-31T07:49:37.295536+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "8131",
   "name": "福懋科",
-  "count": 1,
+  "count": 3,
   "news": [
+    {
+      "title": "福懋科:公告本公司功能性委員會委員逝世",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaMW4zY3BRamppRkNvRHhSbGNab1JfakhjQVp4VjJYYzRKZGtjR3Z2Wm9WZmRNQW9BQjZSRjB3X29oU2RmdUJvR3A0NUNXM2c?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-29T06:02:07+00:00"
+    },
     {
       "title": "福懋科:公告本公司董事會決議委任薪資報酬委員會成員",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VRjNqa0dHamdyam44WGgzSk1hMHZMRmEweXdVX0llM0s3Sk0wRlA0U2ozMjBqcWowdER4dlFNVUN2enZiUVhvU1h6SWtkb3M?oc=5",
       "source": "鉅亨網",
-      "published_at": "2026-12-18T06:18:50+00:00"
+      "published_at": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "title": "福懋科11月營收11.75億元年增17.12% 1—11月達119.03億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CVGtIcVJRMlJHVmYtUFc5TEdkWV9CenNjYVdndjhldVZKeGR6amxNbU1Kb1g1MzlHeGcxVWVUOUhlbWFSVVhPTEJRQXlKS2c?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-08T08:00:00+00:00"
     }
   ]
 }
