@@ -1,21 +1,57 @@
 {
-  "updated_at": "2026-12-24T19:45:49.137553+08:00",
+  "updated_at": "2026-12-31T23:30:17.041725+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "9917",
   "name": "中保科",
-  "count": 8,
+  "count": 12,
   "news": [
+    {
+      "title": "中保科 推AI門市動線偵測系統 [工商時報]",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU1F1VE9vaThpVFFYTDN3M29YXzdSaHgtUmVyYmtkWG5raWN0MkVVR3VHRHN5RUNiMmJYWW4yZ19VTXh2UGhwNHd6LTF6Z0duZmRzQk14STdkVjBhTXZaLXhERnRKWEdtbDVPQnF6cE43dV9DaG9WNHRnSmxLWlRWUUV2ZnVMQQ?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-31T03:07:13+00:00"
+    },
+    {
+      "title": "《其他股》中保科 推AI門市動線偵測系統",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejNkRTN3SGpjN0dfczh4c0ZBR21ad2k4TzlNejkwZ09QR19hYnJ5SjdtM1k1eWFQWUMyQ05yR3VOWUl5SmJYX0U1a0Vaa3ZBZDdDclV1NHlnMW1jTVVndzZhOVl6Tnd5MXNDMnFaRVYzcmpOOFNsOVJqczRUNzdiSzdYemg5WXhM?oc=5",
+      "source": "富聯網",
+      "published_at": "2026-12-31T00:02:00+00:00"
+    },
+    {
+      "title": "中保科攜手統一超 打造AI智慧門市動線行為偵測",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IUzl1ZndMdXpUdlNUbVQ4cWc5V1BJblhMbDhBTy05c0U0RG4yaVh4QU9qNV8wQnJXVEpSX0V0UVJUZjZvVDNqemdjMWdIbjEtbGpnVEJTNDN6RTFpMFlqSUxSUnNxS2VSTUVwOHRR?oc=5",
+      "source": "中時新聞網",
+      "published_at": "2026-12-29T05:11:11+00:00"
+    },
+    {
+      "title": "中保科旗下立保攜統一超導入AI智慧門市系統",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNMHB2NlBkSk1PYXlEeXJudlV6Q2QtelJKRkJEczc4WGJFbThwV1ppRzZRNGtSa0tLMGZhUEI5U1FOUzhfVndPWjBFV3dZZmR4dW42RzNIcTdiVTVlNnI4OVM1T0F4VjBFRHN0NnpyMmoxUWpUWEhvUW42TjJ5MWZ4ekhxaTV3RzhCWnNad2dBQWR1NnBRaUhWVjl6SEktRUNrbVB5c05RUFQyTDRJZE1zMVI5ek1KOEI4VW5JSUxkeUZXbGFyeHpuS2RqLWdjdF9uSk9JeHZvbTlVUW0xN1dKQUc0NnBpNEZ3b25xdnNJQUZWLUhnMExBczRVamh0SF82VFgwX2FPREtHdHFTSHFNOVp5aUpNU0RpSmhXS19lcWwzZ2drdmdwUHo0NHJnTUNvZ1l3NmU5NA?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-29T02:48:45+00:00"
+    },
+    {
+      "title": "中保科旗下立保科技攜手統一超商 共同導入 AI 智慧門市系統",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rbnI5dkZzOW1ZMUo3N1RtZWlRTElkM3A3UUVuQU9FdEU5bEVfT01hOVkxbzE4N1JUdFEzYllfOThmZzdselB0ZzBUR0VZbTJoekJZcFVDc1A?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-29T02:25:06+00:00"
+    },
+    {
+      "title": "中保科集團攜手統一超導入「AI 智慧門市動線行為偵測系統」",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zRmNvdUVXVXhHUkw1bUFWd3dVUFEwYzIzM3FiU0dUYXhpTmRRZ2F6OG5tLTZhTGN3VFRfSkxBSzhXbmRqMEduQktaUmZ1aDg?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-29T01:54:42+00:00"
+    },
     {
       "title": "中保科搶進數位保全 攜手中華資安 瞄準百億合約商機",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pdGhjU01BMkFQdlJQSmgwRkpmb1JGemY1VzJfVzllLXBUQ0VfZkN2bXVLTnJTY3FnYlVoVmlVR0ZSblItYnVlTU9LZUFEeVJo0gFWQVVfeXFMT2VhZEFxdlZuVHczVTJmcEQ4bUxMdmZlaS1OQk9Eb2l1cGh5MW9RWlRRdkJocjJZV3RqR2dIVTlKLVVqQXhfLUsyTjlOZjBqVVl5SVhJMFE?oc=5",
-      "source": "UDN",
-      "published_at": "2026-12-21T17:19:10+00:00"
+      "source": "udn",
+      "published_at": "2026-12-22T08:00:00+00:00"
     },
     {
-      "title": "中保科(9917) 個股概覽 | 個股 - 股市",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OTFA1RzJxQkVBZlNNQXFaakhVZTZWQzlxVWtodDdsc3FhdEJtWlNpS2JCTmRRejZyVVhkdHp2TnJJYVdvNGJ3eWRrdmVpajBYZkU0?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-16T01:22:19+00:00"
+      "title": "中保科:代子公司史詩科技股份有限公司因簡易合併案致債權人公告",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSVdoSFpDNjBEaHZTSU01YnNLay15bEpLRHV3UTNXQTNSaTJaN2h3N2pGc1Q2N19vVzhfbE8xdEI1ZHlDUlBZcWFhaFgzZVE?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-18T08:00:00+00:00"
     },
     {
       "title": "華南投顧：中保科以AI為發展核心 看好資安需求與成長",
@@ -25,33 +61,21 @@
     },
     {
       "title": "中保科搶攻智慧影像管理",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zd2JzcmdEdVBWZXpxbGRKLU1NNm80V3d6VEl3NzFIV0N3S2FfU2xrQVlKSmpkVGFnQjNpVF9RdXljTkRwZEFUdjhXZEh2bGNa0gFWQVVfeXFMTkUxdEM5SjZRbW1NdnZtVDRmak1GeFRwejFWckJaZWRUNGtLMzQ4R3VSTWUzdThJNlVnRFE4T3Uwb1VEYk1CbzBMMlpQUEIxY0FTYXN3emc?oc=5",
-      "source": "UDN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rc0lIRW5LRFNYRmtZa2lVR1VnUWFLLURCTllCZ1c2LXZwZUlLcmV4UzAyREk0VU03T3BXM1NFS0tUYUJOMUM4VTc1TjlEOU96anQ1WmN5V1pwZ9IBX0FVX3lxTE1mbVQwZi1iRDJ1XzhMQnJVMXZIbFJ5d19kd3VBY191VDJWT1pYdE8yWGtyRkJhek10LU5yNnBFSVVKMjZlcEEyMnl5X1V0RkRITUQ0MV8wMzV1Z29mWTc4?oc=5",
+      "source": "經濟日報",
       "published_at": "2026-12-09T08:00:00+00:00"
     },
     {
       "title": "中保科「中保無限+CARE VIEW」 2027年第1季上市",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpVmlYcTMyZDgtY1BxUE5FVDJZV2R4WWNRZVdzUFFFOXFQZWwzc0FMNk5mdG5FSnZDZl92Zm9oaHhFejhXdzgtdUY4VlA?oc=5",
-      "source": "聚財網",
-      "published_at": "2026-12-08T06:14:09+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fMHQ1T0ZTWFYwUk4zNlVDa1VKY1duUG9zVklKaC1VejJFZ0lZZWRiZ1FJS2VsM1RTTGNTNW56Tko2eFp1aFdqZ2dPNFVRTlY0Vi1IdUlBZnlhd9IBX0FVX3lxTE80SDRZRDRTbmVrTUhSMW1XM2stRURQSEktMjJobUstWmxFMEVMWTMyMjFxaW9oamg0RHBHQWtiVEM0TGd2bjRzODl3RGFUZENmdE9raDNmeE1yemI2TU9J?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-12-08T08:00:00+00:00"
     },
     {
-      "title": "中保科前3季4.94元 中保無限+CARE VIEW Q1上市",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVQxMU8zVDdoSlo5YjZqTG9GeXIwd3lwZGd0VkxnMHBFTzc3bldPZWVvSkJSa2FOQ2FBTGtjM0lGX1Z1MUFwc2lHNTNWbEFUU3JrLVlUdTV6eFU4Zy02VWRnOHZGeFkydjNONUcxdk5aWXhrTUstSmk0YmxJSUFQSHY5NVpfbXBCMEhJZkJzbVNQcVptaXpWODZmNA?oc=5",
-      "source": "自立晚報-",
-      "published_at": "2026-12-07T11:45:07+00:00"
-    },
-    {
-      "title": "中保科前3季EPS 4.94元 智慧影像管理服務明年Q1搶市、保華資安營收飆49%",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aUlEzRGRzUWhCdDVNRzdSa0swOVp2ZExlQmlpdjRfQ212OHQ4NkdFeDVudTFIMHNpVUkwUGlJbHBzb2FNblBQQWk1UDYzTWExSTNVUFJzMlU3M2pGeXRqdURyZmt4Q3RGWlRfeHlVX2Y4TlllWGx0UmRR?oc=5",
-      "source": "BigGo 財經",
-      "published_at": "2026-12-07T08:00:00+00:00"
-    },
-    {
-      "title": "「中保無限+CARE VIEW」及資安服務 將成中保科AI成長新動能",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJRS1Zb29KaXBFU2g5RkVHMUhKcU1VRTM5UmhpeHNWZHFyYlJFSWRjRjN4RFBBR1R0eVUxUVhoM0k0eXBSU2dNWXJncFd3cVE?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-07T08:00:00+00:00"
+      "title": "【即時新聞】中保科(9917)布局AI推智慧影像服務，前三季EPS達4.94元！",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXNmlXSDl6X0tyMnFJc1NiUEN2aDduQkpVMGtvSzRrbldOa2RKOFo0ajZFZFNRTmQ4b3FmYm1HZmR3am9waS1iazJoUmJwNXdWZzRWSFkyUlQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-08T08:00:00+00:00"
     }
   ]
 }
