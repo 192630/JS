@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-25T07:38:28.214124+08:00",
+  "updated_at": "2027-01-01T10:55:37.754211+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "1470",
   "name": "大統新創",
-  "count": 0,
-  "news": []
+  "count": 1,
+  "news": [
+    {
+      "title": "大統新創11月營收0.43億元年減26.89% 1—11月達5.97億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81ZzFfaVBlZ194bFVsR1hxSF9nRWVvVGtxYjlkVVVIbDRRQzlma2VyMHdub3JuaGFLZ0hmWE1fdktYcXZLXy14d244WGtnaGs?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    }
+  ]
 }
