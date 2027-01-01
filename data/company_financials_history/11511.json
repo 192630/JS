@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T01:53:22.086701+08:00",
+  "updated_at": "2027-01-02T00:54:17.204342+08:00",
   "source": "臺灣證券交易所／公開資訊觀測站 Open Data",
   "source_urls": [
     "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
@@ -11,7 +11,6 @@
     "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_fh",
     "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ins",
     "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_mim",
-    "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci",
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_basi",
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_bd",
     "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_fh",
@@ -23213,14 +23212,7 @@
       "cumulative_revenue": 468036.0,
       "last_year_cumulative_revenue": 555280.0,
       "cumulative_yoy_percent": -15.711713009652788,
-      "revenue_note": "部分前月遞延出貨之訂單，已於本月出貨",
-      "profit_period": "115年第3季",
-      "quarter_revenue": 313782.0,
-      "gross_profit": 14650.0,
-      "operating_profit": -208713.0,
-      "net_profit": -222989.0,
-      "parent_net_profit": null,
-      "eps": -3.3
+      "revenue_note": "部分前月遞延出貨之訂單，已於本月出貨"
     },
     "6689": {
       "code": "6689",
