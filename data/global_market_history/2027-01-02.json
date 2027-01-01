@@ -1,0 +1,142 @@
+[
+  {
+    "generated_at": "2027-01-02T03:59:40.853574+08:00",
+    "risk": {
+      "score": 73,
+      "status": "高風險警報",
+      "color": "red"
+    },
+    "indicators": [
+      {
+        "id": "BTC",
+        "name": "比特幣",
+        "unit": "USD",
+        "source": "coingecko",
+        "symbol": "bitcoin",
+        "price": 49056.0,
+        "change_percent": -0.4559358817884457,
+        "data_time": "2027-01-02T03:59:13+08:00",
+        "update_status": "延遲行情／更新頻率依來源",
+        "stale": false,
+        "is_realtime": false
+      },
+      {
+        "id": "ETH",
+        "name": "以太幣",
+        "unit": "USD",
+        "source": "coingecko",
+        "symbol": "ethereum",
+        "price": 1609.9,
+        "change_percent": 1.2792056356741357,
+        "data_time": "2027-01-02T03:59:21+08:00",
+        "update_status": "延遲行情／更新頻率依來源",
+        "stale": false,
+        "is_realtime": false
+      },
+      {
+        "id": "NQ",
+        "name": "納斯達克100期貨",
+        "unit": "USD",
+        "source": "yahoo",
+        "symbol": "NQ=F",
+        "price": 28086.25,
+        "change_percent": -0.19987563293950428,
+        "data_time": "2026-12-30T17:19:38+08:00",
+        "update_status": "資料可能過期",
+        "stale": true,
+        "is_realtime": false
+      },
+      {
+        "id": "SP500",
+        "name": "標普500期貨",
+        "unit": "USD",
+        "source": "yahoo",
+        "symbol": "ES=F",
+        "price": 7456.0,
+        "change_percent": 0.19485318820130348,
+        "data_time": "2026-12-30T17:19:41+08:00",
+        "update_status": "資料可能過期",
+        "stale": true,
+        "is_realtime": false
+      },
+      {
+        "id": "SOX",
+        "name": "費城半導體指數",
+        "unit": "點",
+        "source": "yahoo",
+        "symbol": "^SOX",
+        "price": 9339.921,
+        "change_percent": -4.997818186256711,
+        "data_time": "2027-01-01T06:15:59+08:00",
+        "update_status": "延遲行情／更新頻率依來源",
+        "stale": false,
+        "is_realtime": false
+      },
+      {
+        "id": "VIX",
+        "name": "VIX恐慌指數",
+        "unit": "點",
+        "source": "yahoo",
+        "symbol": "^VIX",
+        "price": 17.69,
+        "change_percent": 14.646791963707075,
+        "data_time": "2027-01-01T05:15:01+08:00",
+        "update_status": "延遲行情／更新頻率依來源",
+        "stale": false,
+        "is_realtime": false
+      },
+      {
+        "id": "WTI",
+        "name": "WTI原油",
+        "unit": "USD",
+        "source": "yahoo",
+        "symbol": "CL=F",
+        "price": 77.89,
+        "change_percent": -4.182556279985245,
+        "data_time": "2026-12-30T17:19:31+08:00",
+        "update_status": "資料可能過期",
+        "stale": true,
+        "is_realtime": false
+      },
+      {
+        "id": "GOLD",
+        "name": "黃金",
+        "unit": "USD",
+        "source": "yahoo",
+        "symbol": "GC=F",
+        "price": 3560.8,
+        "change_percent": -1.5973028242966818,
+        "data_time": "2026-12-30T17:19:43+08:00",
+        "update_status": "資料可能過期",
+        "stale": true,
+        "is_realtime": false
+      },
+      {
+        "id": "DXY",
+        "name": "美元指數",
+        "unit": "點",
+        "source": "yahoo",
+        "symbol": "DX-Y.NYB",
+        "price": 107.447,
+        "change_percent": 0.9840225563909746,
+        "data_time": "2027-01-01T07:00:03+08:00",
+        "update_status": "延遲行情／更新頻率依來源",
+        "stale": false,
+        "is_realtime": false
+      },
+      {
+        "id": "US10Y",
+        "name": "美國10年期公債殖利率",
+        "unit": "%",
+        "source": "yahoo",
+        "symbol": "^TNX",
+        "price": 5.2,
+        "change_percent": 3.420843277645199,
+        "data_time": "2027-01-01T03:59:54+08:00",
+        "update_status": "延遲行情／更新頻率依來源",
+        "stale": false,
+        "is_realtime": false
+      }
+    ]
+  }
+]
