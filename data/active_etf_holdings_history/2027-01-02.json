@@ -2884,7 +2884,9 @@
           "shares": 1160000,
           "weight": 0.3016
         }
-      ]
+      ],
+      "last_fetch_status": "failed",
+      "last_fetch_error": "HTTPSConnectionPool(host='www.capitalfund.com.tw', port=443): Read timed out. (read timeout=30)"
     },
     "00991A": {
       "code": "00991A",
@@ -3327,15 +3329,15 @@
           "weight": 1.05
         },
         {
-          "code": "2301",
-          "name": "光寶科",
-          "shares": 111000,
-          "weight": 1.01
-        },
-        {
           "code": "3081",
           "name": "聯亞",
           "shares": 18000,
+          "weight": 1.01
+        },
+        {
+          "code": "2301",
+          "name": "光寶科",
+          "shares": 111000,
           "weight": 1.01
         },
         {
@@ -3786,7 +3788,7 @@
       "code": "00401A",
       "name": "主動摩根台灣鑫收",
       "issuer": "摩根投信",
-      "holdings_date": "2027-01-01",
+      "holdings_date": "2027-01-02",
       "source": "J.P. Morgan Asset Management Taiwan",
       "status": "success",
       "holding_count": 54,
@@ -6399,14 +6401,15 @@
     }
   },
   "_meta": {
-    "updated_at": "2027-01-02T05:24:30.417573+08:00",
-    "database_version": 5,
+    "updated_at": "2027-01-02T05:33:38.106227+08:00",
+    "database_version": 6,
     "description": "Taiwan active ETF daily holdings database",
     "history_enabled": true,
-    "successful_fetches": 5
+    "successful_fetches": 5,
+    "batch2_successful_fetches": 6
   },
   "_snapshot": {
-    "created_at": "2027-01-02T05:24:30.417573+08:00",
+    "created_at": "2027-01-02T05:33:38.106227+08:00",
     "snapshot_date": "2027-01-02",
     "note": "Each ETF keeps its own official holdings_date"
   }
