@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-25T22:56:52.308279+08:00",
+  "updated_at": "2027-01-02T04:09:07.688597+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2062",
   "name": "橋椿",
-  "count": 0,
-  "news": []
+  "count": 2,
+  "news": [
+    {
+      "title": "橋椿(2062) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pMWRlaUZnTU4zZzJ6djBzb3VGcktEWGc5aDl5ZF9pcjZ4d3NpWVRkMVByaFBEVGxrSzRablI0cmdjRDh4T293NmF4VUxubHFRdGln?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-31T04:41:34+00:00"
+    },
+    {
+      "title": "橋椿11月營收7.01億元年增34% 1—11月達65.23億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12c0JqRU5YaXZZSVJ1c3Zkb3ctZTlLVTJHZUN4WHc0S095T0QwZHpOcnJxclpFSVgwWlBfNWtIdXBQYmljTE4zQ1RjajAzNjQ?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-15T08:00:00+00:00"
+    }
+  ]
 }
