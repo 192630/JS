@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-26T23:00:15.703339+08:00",
+  "updated_at": "2027-01-02T23:33:52.652910+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2911",
   "name": "麗嬰房",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "盤中速報 - 麗嬰房(2911)股價拉至漲停，漲停價5.57元，成交447張",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zRUp6UHI3SXYzNUFzaExWaU9nV0lrZVhGSmhkWHdvQkswT0dQRVBlTktPMk5YWl9wTWRxbXI2dXhYQ3RWUlhJWDBwVjU1WlpjZDhJTkozRWZfcy11UGJyYlY1bUU?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-31T04:55:12+00:00"
+    },
+    {
+      "title": "盤中速報 - 麗嬰房(2911)股價拉至漲停，漲停價5.07元，成交251張",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXSU1lTUZqQkZYZ2huZkF3akZhRGVCRnZ2SGRhYmZYRWw4Rk1jMFQ0T3RjaW9ZY2RnclpxYnZPdXh0N0JYRU53Wmd3Sm51ZG9uY0U4MVFTMXJMUVpDMVdrejk2RnM?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-30T05:21:10+00:00"
+    },
+    {
+      "title": "麗嬰房11月營收1.77億元年減14.85% 1—11月達16.29億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CTXdzUy1fcDMxYVphemt4UUthMDh2Z05MSGw3ZGp1NGh5MDF6VkZTam1ZQ1lrQTZIS010dVFMN1hCd0RsUjlCODBQSVhmU3M?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    }
+  ]
 }
