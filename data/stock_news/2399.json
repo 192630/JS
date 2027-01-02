@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-26T09:24:44.549508+08:00",
+  "updated_at": "2027-01-02T09:21:29.826554+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2399",
   "name": "映泰",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "【12/30 產業即時新聞】加密資產挖礦族群拉回修正，雙鴻重挫拖累散熱族群、映泰逆勢點火抗跌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVlWeGk1NU1fLVU0cUFtZ045aDR5dVE5RzdxTXVnNnhPdS0zb2R4R2JZQUVKMGUzcEVLVFl5VlJKcVY3UzR4bUE0UDdKaFFxWU4tbHBzTVdnQ0NZc1RiYjlUTDRqUUx6YU5GaGRyUzBVQTRuTlRHZjdwQmFBYWNpczZNb0dWUFpUa1N6TEh3?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2026-12-30T01:30:53+00:00"
+    },
+    {
+      "title": "映泰發表新款工業主機板支援三螢幕 搭英特爾搶攻智慧零售與自動化",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55aDFLVVpVdGpWaW96dFVnR3dSd0xXMXR5OWNIUVExLTQ5eU9PX1A3TWROMk1sWldBbHRZNjZLRnRHSUFOQS1Na1kyQTBRbGM?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-28T14:48:45+00:00"
+    },
+    {
+      "title": "映泰11月營收1.57億元年增47.34% 1—11月達19.17億元",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJYUdSNXhEamtnR0ZXbHZ0azNoTzFDQlpyZGhUQlY4dldZeXhTc0wtbkR2aW9EUC1tZ0FhRXVCX2x2bWxvQ2xpb1VlR0pIb3c?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-10T08:00:00+00:00"
+    }
+  ]
 }

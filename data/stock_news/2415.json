@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-26T09:24:49.664600+08:00",
+  "updated_at": "2027-01-02T09:21:34.476621+08:00",
   "source": "Google News RSS search by stock code and name",
   "code": "2415",
   "name": "錩新",
-  "count": 0,
-  "news": []
+  "count": 3,
+  "news": [
+    {
+      "title": "錩新(2415) 個股概覽 | 個股 - 股市",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MSkUwdVpPbXYxU2otQXk4UXVrYjJUNlhNUmV6NTlYWFg5TlZqb2RBdi1CdWJWMFpuUjROVjl5MWFMeXZ3LVFIQkVIZmg0OWhPM21v?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-29T01:39:29+00:00"
+    },
+    {
+      "title": "2415 錩新 - 天天騙 等等又不開盤 - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfRENZMW9Kd1hiYkItVkVCVHNjMWRuNmhQQmhIMkd2bTZTdXNxM3NwZFh2M21IN2VZZnpaOFlwTXpYMnBzQVQ3c1Rkc2pFRm5HYmIxUWppd28?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-29T00:41:18+00:00"
+    },
+    {
+      "title": "2415 錩新- 錩新近期動作很多塑膠部門到底那時轉虧為盈稼動率有上來的話... - 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HbElPdEgzcmpqOHpGMFk4bTI3Q1A4YWlmNy04STlRZU0zdnc2WlRoX2lQaEo2NnkzdVgxRTdQUGVvUTZEMllCdUxhVVNXaGJWc283S0JweTQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-09T08:00:00+00:00"
+    }
+  ]
 }
