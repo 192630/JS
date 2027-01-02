@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T15:53:38.158449+08:00",
+  "generated_at": "2027-01-02T23:27:56.263383+08:00",
   "taiwan_market_phase": "休市",
   "update_status": "部分資料可能過期",
   "risk": {
@@ -17,9 +17,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "bitcoin",
-      "price": 46740.0,
-      "change_percent": -5.305020526215425,
-      "data_time": "2027-01-02T15:53:21+08:00",
+      "price": 46791.0,
+      "change_percent": -4.443613478609612,
+      "data_time": "2027-01-02T22:35:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -30,9 +30,9 @@
       "unit": "USD",
       "source": "coingecko",
       "symbol": "ethereum",
-      "price": 1518.91,
-      "change_percent": -5.001517677739318,
-      "data_time": "2027-01-02T15:53:11+08:00",
+      "price": 1511.72,
+      "change_percent": -6.331213410556434,
+      "data_time": "2027-01-02T22:35:54+08:00",
       "update_status": "延遲行情／更新頻率依來源",
       "stale": false,
       "is_realtime": false
@@ -143,8 +143,8 @@
     }
   ],
   "confirmed_data": [
-    "比特幣 46,740.00，漲跌幅 -5.31%",
-    "以太幣 1,518.91，漲跌幅 -5.00%",
+    "比特幣 46,791.00，漲跌幅 -4.44%",
+    "以太幣 1,511.72，漲跌幅 -6.33%",
     "納斯達克100期貨 28,086.25，漲跌幅 -0.20%",
     "標普500期貨 7,456.00，漲跌幅 +0.19%",
     "費城半導體指數 9,339.92，漲跌幅 -5.00%",
@@ -310,8 +310,13 @@
       "generated_at": "2027-01-02T15:53:38.158449+08:00",
       "score": 85,
       "status": "高風險警報"
+    },
+    {
+      "generated_at": "2027-01-02T23:27:56.263383+08:00",
+      "score": 85,
+      "status": "高風險警報"
     }
   ],
   "risk_change": 0,
-  "risk_history_sample_count": 24
+  "risk_history_sample_count": 25
 }
